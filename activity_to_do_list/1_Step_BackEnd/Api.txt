@@ -49,3 +49,5 @@
     - createCategory = POST /api/categories
     - updateCategory = PATCH /api/categories/3
     - deleteCategory = DELETE /api/categories/3
+
+    tmr we also need to work on the controller's rotue
