@@ -1,0 +1,32 @@
+// DONE: Migration File Implementation
+
+- Schema: // DONE 
+  - Categories (id, parent_category_id, category_name, slug, description, is_active, created_at, updated_at) .
+  - Products (id, category_id, name, brand, description, product_image, status, created_at, updated_at) .
+  - Product_Items (id, product_id, sku, price, original_price, qty_in_stock, product_image, attributes, weight_grams, is_default, created_at, updated_at)
+
+- Relationships: // DONE
+  - Categories -> Categories (Self-referencing 1 -> Many via parent_category_id)
+  - Categories -> Products (1 -> Many via category_id)
+  - Products -> Product_Items (1 -> Many via product_id)
+
+- Create migration files: // DONE
+  - npm run migrate create create-categories -m ./database/migrations
+  - npm run migrate create create-products -m ./database/migrations
+  - npm run migrate create create-product-items -m ./database/migrations
+    // END
+
+// TODO: Create Models, Controllers, and Routes for created relation
+
+- Models:
+  - categoriesSchema
+  - productsSchema
+  - product_itemSchema
+
+- Exports Models
+- Controllers
+  - Create FactoryController
+  - errorControllerHandler
+  - separateControllerTasks
+  - Import to let them able use when route required
+    // END
