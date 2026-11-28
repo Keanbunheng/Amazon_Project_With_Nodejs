@@ -1,4 +1,4 @@
-// DONE: Migration File Implementation
+// DONE: Migration File Implementation (2026-11-28)
 
 - Schema: // DONE 
   - Categories (id, parent_category_id, category_name, slug, description, is_active, created_at, updated_at) .
@@ -18,15 +18,34 @@
 
 // TODO: Create Models, Controllers, and Routes for created relation
 
-- Models:
+- Models: // Done
   - categoriesSchema
   - productsSchema
   - product_itemSchema
 
-- Exports Models
-- Controllers
+- Exports Models // Done
+- Controllers 
   - Create FactoryController
   - errorControllerHandler
   - separateControllerTasks
   - Import to let them able use when route required
     // END
+
+  + CategoriesController // Done but net yet test
+    - getAllCategories = GET /api/categories
+    - getMainCategories = GET /api/categories/main
+    - getSubCategoriesBasedOnMainCategories = {
+        GET /api/categories/3/subcategories
+        /api/categories/:id/subcategories
+    }
+    - getCategoryById = {
+      GET /api/categories/3
+      /api/categories/:id
+    }
+    - getCategoryBySlug = {
+      GET /api/categories/slug/electronics
+      /api/categories/slug/:slug
+    }
+    - createCategory = POST /api/categories
+    - updateCategory = PATCH /api/categories/3
+    - deleteCategory = DELETE /api/categories/3
