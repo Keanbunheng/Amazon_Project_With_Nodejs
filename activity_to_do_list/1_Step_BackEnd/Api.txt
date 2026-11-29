@@ -51,3 +51,34 @@
     - deleteCategory = DELETE /api/categories/3
 
   // Generate Data Seeder // Done (2026-11-29)
+  
+	+ ProductsController
+		- getAllProducts = GET /api/products
+		- getProduct = {
+		  GET /api/products/3
+		  /api/products/:id
+		}
+    - getProductByBrand = {
+      		  GET /api/products/iPhone
+		  /api/products/:brand
+    }
+		- getProductItemOfProduct /api/products/:productId/product-items
+		- createProduct = POST /api/products
+		- updateProduct = PATCH /api/products/3
+		- deleteProduct = DELETE /api/products/3
+
+
+    	+ ProductItemsController
+		- getAllProductItems = GET /api/productItem
+		- getProductItems = {
+		  GET /api/productItem/3
+		  /api/productItem/:id
+		}
+    - getProductItemBySku /api/productItem/:sku
+    - getProductItemByLowPrice /api/productItem/lowPrice
+    - getProductItemByMediumPrice /api/productItem/mediumPrice
+    - getProductItemByHighPrice /api/productItem/highPrice
+
+		- createProductItems = POST /api/productItem
+		- updateProductItems = PATCH /api/productItem/3
+		- deleteProductItems = DELETE /api/productItem/3

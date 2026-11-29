@@ -3,6 +3,7 @@ import { db } from '../../database/db.js';
 import { categories } from '../models/index.js';
 import catchAsync from '../../utils/catchAsync.js';
 import AppError from '../../utils/appError.js';
+import { getAllFactory } from './factoryHandler.js';
 
 function makeSlug(value) {
   return String(value)
@@ -25,26 +26,30 @@ const dataResponse = (res, statusCode, status, data, options = {}) => {
   });
 };
 // GET /api/categories
-const getAllCategories = catchAsync(
-  async function getAllCategories(req, res, next) {
-    const includeInactive = req.query.includeInactive === 'true';
-
-    const rows = await db.query.categories.findMany({
-      where: includeInactive ? undefined : eq(categories.isActive, true),
-      // with: {
-      //   parent: true,
-      //   children: includeInactive
-      //     ? true
-      //     : { where: eq(categories.isActive, true) },
-      // },
-      orderBy: [asc(categories.id)],
-    });
-
-    return dataResponse(res, 200, 'success', rows, {
-      message: 'Categories retrieved successfully.',
-    });
+const getAllCategories = getAllFactory(categories, {
+  resourceName: 'categories',
+  activeOnly: false,
+  columns: {
+    id: categories.id,
+    name: categories.categoryName,
+    slug: categories.slug,
+    parentId: categories.parentCategoryId,
+    isActive: categories.isActive,
+    createdAt: categories.createdAt,
   },
-);
+  filters: {
+    parentId: 'eq',
+    slug: 'eq',
+  },
+  searchCols: [categories.categoryName, categories.slug],
+  sortable: {
+    default: categories.createdAt ?? categories.id,
+    name: categories.categoryName,
+    createdAt: categories.createdAt,
+  },
+  defaultLimit: 20,
+  maxLimit: 100,
+});
 
 // GET /api/categories/main
 const getMainCategories = catchAsync(

@@ -10,11 +10,11 @@ import {
   deleteCategory,
 } from '../app/controllers/categoriesController.js';
 
-const router = express.Router();
+const router = express.Router({ mergeParams: true });
 
 // Filtering
 router.route('/main').get(getMainCategories);
-router.route('/:id/subcategories').get(getSubCategoriesBasedOnMainCategories);
+router.route('/:id/subCategories').get(getSubCategoriesBasedOnMainCategories);
 router.route('/slug/:slug').get(getCategoryBySlug);
 
 router.route('/').get(getAllCategories).post(createCategory);
