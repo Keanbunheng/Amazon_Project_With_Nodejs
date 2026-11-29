@@ -17,7 +17,7 @@ app.use(express.static(`${import.meta.dirname}/public`));
 
 app.use(`/api/v${apiVersion}/categories`, categoriesRoute);
 app.use(`/api/v${apiVersion}/products`, productsRoute);
-app.use(`/api/v${apiVersion}/product_items`, productItemsRoute);
+app.use(`/api/v${apiVersion}/productItem`, productItemsRoute);
 
 app.use((req, res, next) => {
   next(new AppError(`Can't find ${req.originalUrl} on this server!`, 404));
