@@ -1,0 +1,5714 @@
+[
+  {
+    "productId": 1,
+    "sku": "AMZ-01-21-P001-V1",
+    "price": "22.98",
+    "originalPrice": null,
+    "qtyInStock": 16,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-001.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 117,
+    "isDefault": true
+  },
+  {
+    "productId": 1,
+    "sku": "AMZ-01-21-P001-V2",
+    "price": "41.48",
+    "originalPrice": null,
+    "qtyInStock": 33,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-002.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 257,
+    "isDefault": false
+  },
+  {
+    "productId": 2,
+    "sku": "AMZ-01-21-P002-V1",
+    "price": "29.98",
+    "originalPrice": null,
+    "qtyInStock": 27,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-003.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 154,
+    "isDefault": true
+  },
+  {
+    "productId": 2,
+    "sku": "AMZ-01-21-P002-V2",
+    "price": "48.48",
+    "originalPrice": "58.18",
+    "qtyInStock": 44,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-004.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 294,
+    "isDefault": false
+  },
+  {
+    "productId": 3,
+    "sku": "AMZ-01-21-P003-V1",
+    "price": "36.98",
+    "originalPrice": "44.38",
+    "qtyInStock": 38,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-005.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 191,
+    "isDefault": true
+  },
+  {
+    "productId": 3,
+    "sku": "AMZ-01-21-P003-V2",
+    "price": "55.48",
+    "originalPrice": null,
+    "qtyInStock": 55,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-006.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 331,
+    "isDefault": false
+  },
+  {
+    "productId": 4,
+    "sku": "AMZ-01-21-P004-V1",
+    "price": "43.98",
+    "originalPrice": null,
+    "qtyInStock": 49,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-007.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 228,
+    "isDefault": true
+  },
+  {
+    "productId": 4,
+    "sku": "AMZ-01-21-P004-V2",
+    "price": "62.48",
+    "originalPrice": null,
+    "qtyInStock": 66,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-008.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 368,
+    "isDefault": false
+  },
+  {
+    "productId": 5,
+    "sku": "AMZ-01-22-P005-V1",
+    "price": "50.98",
+    "originalPrice": null,
+    "qtyInStock": 60,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-009.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 265,
+    "isDefault": true
+  },
+  {
+    "productId": 5,
+    "sku": "AMZ-01-22-P005-V2",
+    "price": "69.48",
+    "originalPrice": "83.38",
+    "qtyInStock": 77,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-010.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 405,
+    "isDefault": false
+  },
+  {
+    "productId": 6,
+    "sku": "AMZ-01-22-P006-V1",
+    "price": "57.98",
+    "originalPrice": "69.58",
+    "qtyInStock": 71,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-011.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 302,
+    "isDefault": true
+  },
+  {
+    "productId": 6,
+    "sku": "AMZ-01-22-P006-V2",
+    "price": "76.48",
+    "originalPrice": null,
+    "qtyInStock": 88,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-012.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 442,
+    "isDefault": false
+  },
+  {
+    "productId": 7,
+    "sku": "AMZ-01-22-P007-V1",
+    "price": "64.98",
+    "originalPrice": null,
+    "qtyInStock": 82,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-013.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 339,
+    "isDefault": true
+  },
+  {
+    "productId": 7,
+    "sku": "AMZ-01-22-P007-V2",
+    "price": "83.48",
+    "originalPrice": null,
+    "qtyInStock": 99,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-014.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 479,
+    "isDefault": false
+  },
+  {
+    "productId": 8,
+    "sku": "AMZ-01-22-P008-V1",
+    "price": "71.98",
+    "originalPrice": null,
+    "qtyInStock": 93,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-015.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 376,
+    "isDefault": true
+  },
+  {
+    "productId": 8,
+    "sku": "AMZ-01-22-P008-V2",
+    "price": "90.48",
+    "originalPrice": "108.58",
+    "qtyInStock": 110,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-016.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 516,
+    "isDefault": false
+  },
+  {
+    "productId": 9,
+    "sku": "AMZ-01-23-P009-V1",
+    "price": "78.98",
+    "originalPrice": "94.78",
+    "qtyInStock": 104,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-017.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 413,
+    "isDefault": true
+  },
+  {
+    "productId": 9,
+    "sku": "AMZ-01-23-P009-V2",
+    "price": "97.48",
+    "originalPrice": null,
+    "qtyInStock": 121,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-018.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 553,
+    "isDefault": false
+  },
+  {
+    "productId": 10,
+    "sku": "AMZ-01-23-P010-V1",
+    "price": "85.98",
+    "originalPrice": null,
+    "qtyInStock": 115,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-019.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 450,
+    "isDefault": true
+  },
+  {
+    "productId": 10,
+    "sku": "AMZ-01-23-P010-V2",
+    "price": "104.48",
+    "originalPrice": null,
+    "qtyInStock": 12,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-020.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 590,
+    "isDefault": false
+  },
+  {
+    "productId": 11,
+    "sku": "AMZ-01-23-P011-V1",
+    "price": "92.98",
+    "originalPrice": null,
+    "qtyInStock": 6,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-021.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 487,
+    "isDefault": true
+  },
+  {
+    "productId": 11,
+    "sku": "AMZ-01-23-P011-V2",
+    "price": "111.48",
+    "originalPrice": "133.78",
+    "qtyInStock": 23,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-022.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 627,
+    "isDefault": false
+  },
+  {
+    "productId": 12,
+    "sku": "AMZ-01-23-P012-V1",
+    "price": "99.98",
+    "originalPrice": "119.98",
+    "qtyInStock": 17,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-023.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 524,
+    "isDefault": true
+  },
+  {
+    "productId": 12,
+    "sku": "AMZ-01-23-P012-V2",
+    "price": "118.48",
+    "originalPrice": null,
+    "qtyInStock": 34,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-024.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 664,
+    "isDefault": false
+  },
+  {
+    "productId": 13,
+    "sku": "AMZ-02-24-P013-V1",
+    "price": "106.98",
+    "originalPrice": null,
+    "qtyInStock": 28,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-025.jpg",
+    "attributes": {
+      "color": "white",
+      "capacity": "512GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 561,
+    "isDefault": true
+  },
+  {
+    "productId": 13,
+    "sku": "AMZ-02-24-P013-V2",
+    "price": "125.48",
+    "originalPrice": null,
+    "qtyInStock": 45,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-026.jpg",
+    "attributes": {
+      "color": "silver",
+      "capacity": "1TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 701,
+    "isDefault": false
+  },
+  {
+    "productId": 14,
+    "sku": "AMZ-02-24-P014-V1",
+    "price": "113.98",
+    "originalPrice": null,
+    "qtyInStock": 39,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-027.jpg",
+    "attributes": {
+      "color": "silver",
+      "capacity": "1TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 598,
+    "isDefault": true
+  },
+  {
+    "productId": 14,
+    "sku": "AMZ-02-24-P014-V2",
+    "price": "132.48",
+    "originalPrice": "158.98",
+    "qtyInStock": 56,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-028.jpg",
+    "attributes": {
+      "color": "navy",
+      "capacity": "2TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 738,
+    "isDefault": false
+  },
+  {
+    "productId": 15,
+    "sku": "AMZ-02-24-P015-V1",
+    "price": "120.98",
+    "originalPrice": "145.18",
+    "qtyInStock": 50,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-029.jpg",
+    "attributes": {
+      "color": "navy",
+      "capacity": "2TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 635,
+    "isDefault": true
+  },
+  {
+    "productId": 15,
+    "sku": "AMZ-02-24-P015-V2",
+    "price": "139.48",
+    "originalPrice": null,
+    "qtyInStock": 67,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-030.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "capacity": "256GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 775,
+    "isDefault": false
+  },
+  {
+    "productId": 16,
+    "sku": "AMZ-02-24-P016-V1",
+    "price": "127.98",
+    "originalPrice": null,
+    "qtyInStock": 61,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-031.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "capacity": "256GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 672,
+    "isDefault": true
+  },
+  {
+    "productId": 16,
+    "sku": "AMZ-02-24-P016-V2",
+    "price": "146.48",
+    "originalPrice": null,
+    "qtyInStock": 78,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-032.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "capacity": "512GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 812,
+    "isDefault": false
+  },
+  {
+    "productId": 17,
+    "sku": "AMZ-02-25-P017-V1",
+    "price": "134.98",
+    "originalPrice": null,
+    "qtyInStock": 72,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-033.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "capacity": "512GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 709,
+    "isDefault": true
+  },
+  {
+    "productId": 17,
+    "sku": "AMZ-02-25-P017-V2",
+    "price": "153.48",
+    "originalPrice": "184.18",
+    "qtyInStock": 89,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-034.jpg",
+    "attributes": {
+      "color": "black",
+      "capacity": "1TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 849,
+    "isDefault": false
+  },
+  {
+    "productId": 18,
+    "sku": "AMZ-02-25-P018-V1",
+    "price": "141.98",
+    "originalPrice": "170.38",
+    "qtyInStock": 83,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-035.jpg",
+    "attributes": {
+      "color": "black",
+      "capacity": "1TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 746,
+    "isDefault": true
+  },
+  {
+    "productId": 18,
+    "sku": "AMZ-02-25-P018-V2",
+    "price": "160.48",
+    "originalPrice": null,
+    "qtyInStock": 100,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-036.jpg",
+    "attributes": {
+      "color": "white",
+      "capacity": "2TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 886,
+    "isDefault": false
+  },
+  {
+    "productId": 19,
+    "sku": "AMZ-02-25-P019-V1",
+    "price": "148.98",
+    "originalPrice": null,
+    "qtyInStock": 94,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-037.jpg",
+    "attributes": {
+      "color": "white",
+      "capacity": "2TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 783,
+    "isDefault": true
+  },
+  {
+    "productId": 19,
+    "sku": "AMZ-02-25-P019-V2",
+    "price": "167.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-038.jpg",
+    "attributes": {
+      "color": "silver",
+      "capacity": "256GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 923,
+    "isDefault": false
+  },
+  {
+    "productId": 20,
+    "sku": "AMZ-02-25-P020-V1",
+    "price": "155.98",
+    "originalPrice": null,
+    "qtyInStock": 105,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-039.jpg",
+    "attributes": {
+      "color": "silver",
+      "capacity": "256GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 820,
+    "isDefault": true
+  },
+  {
+    "productId": 20,
+    "sku": "AMZ-02-25-P020-V2",
+    "price": "174.48",
+    "originalPrice": "209.38",
+    "qtyInStock": 122,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-040.jpg",
+    "attributes": {
+      "color": "navy",
+      "capacity": "512GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 960,
+    "isDefault": false
+  },
+  {
+    "productId": 21,
+    "sku": "AMZ-02-26-P021-V1",
+    "price": "162.98",
+    "originalPrice": "195.58",
+    "qtyInStock": 116,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-041.jpg",
+    "attributes": {
+      "color": "navy",
+      "capacity": "512GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 857,
+    "isDefault": true
+  },
+  {
+    "productId": 21,
+    "sku": "AMZ-02-26-P021-V2",
+    "price": "181.48",
+    "originalPrice": null,
+    "qtyInStock": 13,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-042.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "capacity": "1TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 997,
+    "isDefault": false
+  },
+  {
+    "productId": 22,
+    "sku": "AMZ-02-26-P022-V1",
+    "price": "169.98",
+    "originalPrice": null,
+    "qtyInStock": 7,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-043.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "capacity": "1TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 894,
+    "isDefault": true
+  },
+  {
+    "productId": 22,
+    "sku": "AMZ-02-26-P022-V2",
+    "price": "188.48",
+    "originalPrice": null,
+    "qtyInStock": 24,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-044.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "capacity": "2TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1034,
+    "isDefault": false
+  },
+  {
+    "productId": 23,
+    "sku": "AMZ-02-26-P023-V1",
+    "price": "176.98",
+    "originalPrice": null,
+    "qtyInStock": 18,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-045.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "capacity": "2TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 931,
+    "isDefault": true
+  },
+  {
+    "productId": 23,
+    "sku": "AMZ-02-26-P023-V2",
+    "price": "195.48",
+    "originalPrice": "234.58",
+    "qtyInStock": 35,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-046.jpg",
+    "attributes": {
+      "color": "black",
+      "capacity": "256GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1071,
+    "isDefault": false
+  },
+  {
+    "productId": 24,
+    "sku": "AMZ-02-26-P024-V1",
+    "price": "183.98",
+    "originalPrice": "220.78",
+    "qtyInStock": 29,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-047.jpg",
+    "attributes": {
+      "color": "black",
+      "capacity": "256GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 968,
+    "isDefault": true
+  },
+  {
+    "productId": 24,
+    "sku": "AMZ-02-26-P024-V2",
+    "price": "202.48",
+    "originalPrice": null,
+    "qtyInStock": 46,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-048.jpg",
+    "attributes": {
+      "color": "white",
+      "capacity": "512GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1108,
+    "isDefault": false
+  },
+  {
+    "productId": 25,
+    "sku": "AMZ-02-27-P025-V1",
+    "price": "190.98",
+    "originalPrice": null,
+    "qtyInStock": 40,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-049.jpg",
+    "attributes": {
+      "color": "white",
+      "capacity": "512GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 1005,
+    "isDefault": true
+  },
+  {
+    "productId": 25,
+    "sku": "AMZ-02-27-P025-V2",
+    "price": "209.48",
+    "originalPrice": null,
+    "qtyInStock": 57,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-050.jpg",
+    "attributes": {
+      "color": "silver",
+      "capacity": "1TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1145,
+    "isDefault": false
+  },
+  {
+    "productId": 26,
+    "sku": "AMZ-02-27-P026-V1",
+    "price": "197.98",
+    "originalPrice": null,
+    "qtyInStock": 51,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-051.jpg",
+    "attributes": {
+      "color": "silver",
+      "capacity": "1TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 1042,
+    "isDefault": true
+  },
+  {
+    "productId": 26,
+    "sku": "AMZ-02-27-P026-V2",
+    "price": "216.48",
+    "originalPrice": "259.78",
+    "qtyInStock": 68,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-052.jpg",
+    "attributes": {
+      "color": "navy",
+      "capacity": "2TB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1182,
+    "isDefault": false
+  },
+  {
+    "productId": 27,
+    "sku": "AMZ-02-27-P027-V1",
+    "price": "204.98",
+    "originalPrice": "245.98",
+    "qtyInStock": 62,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-053.jpg",
+    "attributes": {
+      "color": "navy",
+      "capacity": "2TB",
+      "edition": "Standard"
+    },
+    "weightGrams": 1079,
+    "isDefault": true
+  },
+  {
+    "productId": 27,
+    "sku": "AMZ-02-27-P027-V2",
+    "price": "223.48",
+    "originalPrice": null,
+    "qtyInStock": 79,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-054.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "capacity": "256GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1219,
+    "isDefault": false
+  },
+  {
+    "productId": 28,
+    "sku": "AMZ-02-27-P028-V1",
+    "price": "211.98",
+    "originalPrice": null,
+    "qtyInStock": 73,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-055.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "capacity": "256GB",
+      "edition": "Standard"
+    },
+    "weightGrams": 1116,
+    "isDefault": true
+  },
+  {
+    "productId": 28,
+    "sku": "AMZ-02-27-P028-V2",
+    "price": "230.48",
+    "originalPrice": null,
+    "qtyInStock": 90,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-056.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "capacity": "512GB",
+      "edition": "Plus"
+    },
+    "weightGrams": 1256,
+    "isDefault": false
+  },
+  {
+    "productId": 29,
+    "sku": "AMZ-03-28-P029-V1",
+    "price": "218.98",
+    "originalPrice": null,
+    "qtyInStock": 84,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-057.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1153,
+    "isDefault": true
+  },
+  {
+    "productId": 29,
+    "sku": "AMZ-03-28-P029-V2",
+    "price": "237.48",
+    "originalPrice": "284.98",
+    "qtyInStock": 101,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-058.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1293,
+    "isDefault": false
+  },
+  {
+    "productId": 30,
+    "sku": "AMZ-03-28-P030-V1",
+    "price": "225.98",
+    "originalPrice": "271.18",
+    "qtyInStock": 95,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-059.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1190,
+    "isDefault": true
+  },
+  {
+    "productId": 30,
+    "sku": "AMZ-03-28-P030-V2",
+    "price": "244.48",
+    "originalPrice": null,
+    "qtyInStock": 112,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-060.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1330,
+    "isDefault": false
+  },
+  {
+    "productId": 31,
+    "sku": "AMZ-03-28-P031-V1",
+    "price": "232.98",
+    "originalPrice": null,
+    "qtyInStock": 106,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-061.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1227,
+    "isDefault": true
+  },
+  {
+    "productId": 31,
+    "sku": "AMZ-03-28-P031-V2",
+    "price": "251.48",
+    "originalPrice": null,
+    "qtyInStock": 123,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-062.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1367,
+    "isDefault": false
+  },
+  {
+    "productId": 32,
+    "sku": "AMZ-03-28-P032-V1",
+    "price": "239.98",
+    "originalPrice": null,
+    "qtyInStock": 117,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-063.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1264,
+    "isDefault": true
+  },
+  {
+    "productId": 32,
+    "sku": "AMZ-03-28-P032-V2",
+    "price": "258.48",
+    "originalPrice": "310.18",
+    "qtyInStock": 14,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-064.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1404,
+    "isDefault": false
+  },
+  {
+    "productId": 33,
+    "sku": "AMZ-03-29-P033-V1",
+    "price": "246.98",
+    "originalPrice": "296.38",
+    "qtyInStock": 8,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-065.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1301,
+    "isDefault": true
+  },
+  {
+    "productId": 33,
+    "sku": "AMZ-03-29-P033-V2",
+    "price": "265.48",
+    "originalPrice": null,
+    "qtyInStock": 25,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-066.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1441,
+    "isDefault": false
+  },
+  {
+    "productId": 34,
+    "sku": "AMZ-03-29-P034-V1",
+    "price": "253.98",
+    "originalPrice": null,
+    "qtyInStock": 19,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-067.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1338,
+    "isDefault": true
+  },
+  {
+    "productId": 34,
+    "sku": "AMZ-03-29-P034-V2",
+    "price": "272.48",
+    "originalPrice": null,
+    "qtyInStock": 36,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-068.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1478,
+    "isDefault": false
+  },
+  {
+    "productId": 35,
+    "sku": "AMZ-03-29-P035-V1",
+    "price": "260.98",
+    "originalPrice": null,
+    "qtyInStock": 30,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-069.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1375,
+    "isDefault": true
+  },
+  {
+    "productId": 35,
+    "sku": "AMZ-03-29-P035-V2",
+    "price": "279.48",
+    "originalPrice": "335.38",
+    "qtyInStock": 47,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-070.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1515,
+    "isDefault": false
+  },
+  {
+    "productId": 36,
+    "sku": "AMZ-03-29-P036-V1",
+    "price": "267.98",
+    "originalPrice": "321.58",
+    "qtyInStock": 41,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-071.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1412,
+    "isDefault": true
+  },
+  {
+    "productId": 36,
+    "sku": "AMZ-03-29-P036-V2",
+    "price": "286.48",
+    "originalPrice": null,
+    "qtyInStock": 58,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-072.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1552,
+    "isDefault": false
+  },
+  {
+    "productId": 37,
+    "sku": "AMZ-04-30-P037-V1",
+    "price": "274.98",
+    "originalPrice": null,
+    "qtyInStock": 52,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-073.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1449,
+    "isDefault": true
+  },
+  {
+    "productId": 37,
+    "sku": "AMZ-04-30-P037-V2",
+    "price": "293.48",
+    "originalPrice": null,
+    "qtyInStock": 69,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-074.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1589,
+    "isDefault": false
+  },
+  {
+    "productId": 38,
+    "sku": "AMZ-04-30-P038-V1",
+    "price": "281.98",
+    "originalPrice": null,
+    "qtyInStock": 63,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-075.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1486,
+    "isDefault": true
+  },
+  {
+    "productId": 38,
+    "sku": "AMZ-04-30-P038-V2",
+    "price": "15.48",
+    "originalPrice": "18.58",
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-076.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1626,
+    "isDefault": false
+  },
+  {
+    "productId": 39,
+    "sku": "AMZ-04-30-P039-V1",
+    "price": "288.98",
+    "originalPrice": "346.78",
+    "qtyInStock": 74,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-077.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1523,
+    "isDefault": true
+  },
+  {
+    "productId": 39,
+    "sku": "AMZ-04-30-P039-V2",
+    "price": "22.48",
+    "originalPrice": null,
+    "qtyInStock": 91,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-078.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1663,
+    "isDefault": false
+  },
+  {
+    "productId": 40,
+    "sku": "AMZ-04-30-P040-V1",
+    "price": "295.98",
+    "originalPrice": null,
+    "qtyInStock": 85,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-079.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1560,
+    "isDefault": true
+  },
+  {
+    "productId": 40,
+    "sku": "AMZ-04-30-P040-V2",
+    "price": "29.48",
+    "originalPrice": null,
+    "qtyInStock": 102,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-080.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1700,
+    "isDefault": false
+  },
+  {
+    "productId": 41,
+    "sku": "AMZ-04-31-P041-V1",
+    "price": "17.98",
+    "originalPrice": null,
+    "qtyInStock": 96,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-081.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1597,
+    "isDefault": true
+  },
+  {
+    "productId": 41,
+    "sku": "AMZ-04-31-P041-V2",
+    "price": "36.48",
+    "originalPrice": "43.78",
+    "qtyInStock": 113,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-082.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1737,
+    "isDefault": false
+  },
+  {
+    "productId": 42,
+    "sku": "AMZ-04-31-P042-V1",
+    "price": "24.98",
+    "originalPrice": "29.98",
+    "qtyInStock": 107,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-083.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1634,
+    "isDefault": true
+  },
+  {
+    "productId": 42,
+    "sku": "AMZ-04-31-P042-V2",
+    "price": "43.48",
+    "originalPrice": null,
+    "qtyInStock": 124,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-084.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1774,
+    "isDefault": false
+  },
+  {
+    "productId": 43,
+    "sku": "AMZ-04-31-P043-V1",
+    "price": "31.98",
+    "originalPrice": null,
+    "qtyInStock": 118,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-085.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1671,
+    "isDefault": true
+  },
+  {
+    "productId": 43,
+    "sku": "AMZ-04-31-P043-V2",
+    "price": "50.48",
+    "originalPrice": null,
+    "qtyInStock": 15,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-086.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1811,
+    "isDefault": false
+  },
+  {
+    "productId": 44,
+    "sku": "AMZ-04-31-P044-V1",
+    "price": "38.98",
+    "originalPrice": null,
+    "qtyInStock": 9,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-087.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1708,
+    "isDefault": true
+  },
+  {
+    "productId": 44,
+    "sku": "AMZ-04-31-P044-V2",
+    "price": "57.48",
+    "originalPrice": "68.98",
+    "qtyInStock": 26,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-088.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1848,
+    "isDefault": false
+  },
+  {
+    "productId": 45,
+    "sku": "AMZ-04-32-P045-V1",
+    "price": "45.98",
+    "originalPrice": "55.18",
+    "qtyInStock": 20,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-089.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1745,
+    "isDefault": true
+  },
+  {
+    "productId": 45,
+    "sku": "AMZ-04-32-P045-V2",
+    "price": "64.48",
+    "originalPrice": null,
+    "qtyInStock": 37,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-090.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1885,
+    "isDefault": false
+  },
+  {
+    "productId": 46,
+    "sku": "AMZ-04-32-P046-V1",
+    "price": "52.98",
+    "originalPrice": null,
+    "qtyInStock": 31,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-091.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1782,
+    "isDefault": true
+  },
+  {
+    "productId": 46,
+    "sku": "AMZ-04-32-P046-V2",
+    "price": "71.48",
+    "originalPrice": null,
+    "qtyInStock": 48,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-092.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1922,
+    "isDefault": false
+  },
+  {
+    "productId": 47,
+    "sku": "AMZ-04-32-P047-V1",
+    "price": "59.98",
+    "originalPrice": null,
+    "qtyInStock": 42,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-093.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1819,
+    "isDefault": true
+  },
+  {
+    "productId": 47,
+    "sku": "AMZ-04-32-P047-V2",
+    "price": "78.48",
+    "originalPrice": "94.18",
+    "qtyInStock": 59,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-094.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1959,
+    "isDefault": false
+  },
+  {
+    "productId": 48,
+    "sku": "AMZ-04-32-P048-V1",
+    "price": "66.98",
+    "originalPrice": "80.38",
+    "qtyInStock": 53,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-095.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1856,
+    "isDefault": true
+  },
+  {
+    "productId": 48,
+    "sku": "AMZ-04-32-P048-V2",
+    "price": "85.48",
+    "originalPrice": null,
+    "qtyInStock": 70,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-096.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1996,
+    "isDefault": false
+  },
+  {
+    "productId": 49,
+    "sku": "AMZ-05-33-P049-V1",
+    "price": "73.98",
+    "originalPrice": null,
+    "qtyInStock": 64,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-097.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1893,
+    "isDefault": true
+  },
+  {
+    "productId": 49,
+    "sku": "AMZ-05-33-P049-V2",
+    "price": "92.48",
+    "originalPrice": null,
+    "qtyInStock": 81,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-098.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2033,
+    "isDefault": false
+  },
+  {
+    "productId": 50,
+    "sku": "AMZ-05-33-P050-V1",
+    "price": "80.98",
+    "originalPrice": null,
+    "qtyInStock": 75,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-099.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1930,
+    "isDefault": true
+  },
+  {
+    "productId": 50,
+    "sku": "AMZ-05-33-P050-V2",
+    "price": "99.48",
+    "originalPrice": "119.38",
+    "qtyInStock": 92,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-100.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2070,
+    "isDefault": false
+  },
+  {
+    "productId": 51,
+    "sku": "AMZ-05-33-P051-V1",
+    "price": "87.98",
+    "originalPrice": "105.58",
+    "qtyInStock": 86,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-101.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1967,
+    "isDefault": true
+  },
+  {
+    "productId": 51,
+    "sku": "AMZ-05-33-P051-V2",
+    "price": "106.48",
+    "originalPrice": null,
+    "qtyInStock": 103,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-102.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2107,
+    "isDefault": false
+  },
+  {
+    "productId": 52,
+    "sku": "AMZ-05-33-P052-V1",
+    "price": "94.98",
+    "originalPrice": null,
+    "qtyInStock": 97,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-103.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2004,
+    "isDefault": true
+  },
+  {
+    "productId": 52,
+    "sku": "AMZ-05-33-P052-V2",
+    "price": "113.48",
+    "originalPrice": null,
+    "qtyInStock": 114,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-104.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2144,
+    "isDefault": false
+  },
+  {
+    "productId": 53,
+    "sku": "AMZ-05-34-P053-V1",
+    "price": "101.98",
+    "originalPrice": null,
+    "qtyInStock": 108,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-105.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 2041,
+    "isDefault": true
+  },
+  {
+    "productId": 53,
+    "sku": "AMZ-05-34-P053-V2",
+    "price": "120.48",
+    "originalPrice": "144.58",
+    "qtyInStock": 5,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-106.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2181,
+    "isDefault": false
+  },
+  {
+    "productId": 54,
+    "sku": "AMZ-05-34-P054-V1",
+    "price": "108.98",
+    "originalPrice": "130.78",
+    "qtyInStock": 119,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-107.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 2078,
+    "isDefault": true
+  },
+  {
+    "productId": 54,
+    "sku": "AMZ-05-34-P054-V2",
+    "price": "127.48",
+    "originalPrice": null,
+    "qtyInStock": 16,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-108.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2218,
+    "isDefault": false
+  },
+  {
+    "productId": 55,
+    "sku": "AMZ-05-34-P055-V1",
+    "price": "115.98",
+    "originalPrice": null,
+    "qtyInStock": 10,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-109.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 2115,
+    "isDefault": true
+  },
+  {
+    "productId": 55,
+    "sku": "AMZ-05-34-P055-V2",
+    "price": "134.48",
+    "originalPrice": null,
+    "qtyInStock": 27,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-110.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2255,
+    "isDefault": false
+  },
+  {
+    "productId": 56,
+    "sku": "AMZ-05-34-P056-V1",
+    "price": "122.98",
+    "originalPrice": null,
+    "qtyInStock": 21,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-111.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2152,
+    "isDefault": true
+  },
+  {
+    "productId": 56,
+    "sku": "AMZ-05-34-P056-V2",
+    "price": "141.48",
+    "originalPrice": "169.78",
+    "qtyInStock": 38,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-112.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2292,
+    "isDefault": false
+  },
+  {
+    "productId": 57,
+    "sku": "AMZ-05-35-P057-V1",
+    "price": "129.98",
+    "originalPrice": "155.98",
+    "qtyInStock": 32,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-113.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2189,
+    "isDefault": true
+  },
+  {
+    "productId": 57,
+    "sku": "AMZ-05-35-P057-V2",
+    "price": "148.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-114.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2329,
+    "isDefault": false
+  },
+  {
+    "productId": 58,
+    "sku": "AMZ-05-35-P058-V1",
+    "price": "136.98",
+    "originalPrice": null,
+    "qtyInStock": 43,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-115.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2226,
+    "isDefault": true
+  },
+  {
+    "productId": 58,
+    "sku": "AMZ-05-35-P058-V2",
+    "price": "155.48",
+    "originalPrice": null,
+    "qtyInStock": 60,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-116.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2366,
+    "isDefault": false
+  },
+  {
+    "productId": 59,
+    "sku": "AMZ-05-35-P059-V1",
+    "price": "143.98",
+    "originalPrice": null,
+    "qtyInStock": 54,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-117.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 2263,
+    "isDefault": true
+  },
+  {
+    "productId": 59,
+    "sku": "AMZ-05-35-P059-V2",
+    "price": "162.48",
+    "originalPrice": "194.98",
+    "qtyInStock": 71,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-118.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2403,
+    "isDefault": false
+  },
+  {
+    "productId": 60,
+    "sku": "AMZ-05-35-P060-V1",
+    "price": "150.98",
+    "originalPrice": "181.18",
+    "qtyInStock": 65,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-119.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 2300,
+    "isDefault": true
+  },
+  {
+    "productId": 60,
+    "sku": "AMZ-05-35-P060-V2",
+    "price": "169.48",
+    "originalPrice": null,
+    "qtyInStock": 82,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-120.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2440,
+    "isDefault": false
+  },
+  {
+    "productId": 61,
+    "sku": "AMZ-06-36-P061-V1",
+    "price": "157.98",
+    "originalPrice": null,
+    "qtyInStock": 76,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-121.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 2337,
+    "isDefault": true
+  },
+  {
+    "productId": 61,
+    "sku": "AMZ-06-36-P061-V2",
+    "price": "176.48",
+    "originalPrice": null,
+    "qtyInStock": 93,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-122.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2477,
+    "isDefault": false
+  },
+  {
+    "productId": 62,
+    "sku": "AMZ-06-36-P062-V1",
+    "price": "164.98",
+    "originalPrice": null,
+    "qtyInStock": 87,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-123.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2374,
+    "isDefault": true
+  },
+  {
+    "productId": 62,
+    "sku": "AMZ-06-36-P062-V2",
+    "price": "183.48",
+    "originalPrice": "220.18",
+    "qtyInStock": 104,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-124.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 114,
+    "isDefault": false
+  },
+  {
+    "productId": 63,
+    "sku": "AMZ-06-36-P063-V1",
+    "price": "171.98",
+    "originalPrice": "206.38",
+    "qtyInStock": 98,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-125.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2411,
+    "isDefault": true
+  },
+  {
+    "productId": 63,
+    "sku": "AMZ-06-36-P063-V2",
+    "price": "190.48",
+    "originalPrice": null,
+    "qtyInStock": 115,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-126.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 151,
+    "isDefault": false
+  },
+  {
+    "productId": 64,
+    "sku": "AMZ-06-36-P064-V1",
+    "price": "178.98",
+    "originalPrice": null,
+    "qtyInStock": 109,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-127.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2448,
+    "isDefault": true
+  },
+  {
+    "productId": 64,
+    "sku": "AMZ-06-36-P064-V2",
+    "price": "197.48",
+    "originalPrice": null,
+    "qtyInStock": 6,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-128.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 188,
+    "isDefault": false
+  },
+  {
+    "productId": 65,
+    "sku": "AMZ-06-37-P065-V1",
+    "price": "185.98",
+    "originalPrice": null,
+    "qtyInStock": 120,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-129.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 85,
+    "isDefault": true
+  },
+  {
+    "productId": 65,
+    "sku": "AMZ-06-37-P065-V2",
+    "price": "204.48",
+    "originalPrice": "245.38",
+    "qtyInStock": 17,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-130.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 225,
+    "isDefault": false
+  },
+  {
+    "productId": 66,
+    "sku": "AMZ-06-37-P066-V1",
+    "price": "192.98",
+    "originalPrice": "231.58",
+    "qtyInStock": 11,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-131.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 122,
+    "isDefault": true
+  },
+  {
+    "productId": 66,
+    "sku": "AMZ-06-37-P066-V2",
+    "price": "211.48",
+    "originalPrice": null,
+    "qtyInStock": 28,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-132.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 262,
+    "isDefault": false
+  },
+  {
+    "productId": 67,
+    "sku": "AMZ-06-37-P067-V1",
+    "price": "199.98",
+    "originalPrice": null,
+    "qtyInStock": 22,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-133.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 159,
+    "isDefault": true
+  },
+  {
+    "productId": 67,
+    "sku": "AMZ-06-37-P067-V2",
+    "price": "218.48",
+    "originalPrice": null,
+    "qtyInStock": 39,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-134.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 299,
+    "isDefault": false
+  },
+  {
+    "productId": 68,
+    "sku": "AMZ-06-37-P068-V1",
+    "price": "206.98",
+    "originalPrice": null,
+    "qtyInStock": 33,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-135.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 196,
+    "isDefault": true
+  },
+  {
+    "productId": 68,
+    "sku": "AMZ-06-37-P068-V2",
+    "price": "225.48",
+    "originalPrice": "270.58",
+    "qtyInStock": 50,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-136.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 336,
+    "isDefault": false
+  },
+  {
+    "productId": 69,
+    "sku": "AMZ-06-38-P069-V1",
+    "price": "213.98",
+    "originalPrice": "256.78",
+    "qtyInStock": 44,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-137.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 233,
+    "isDefault": true
+  },
+  {
+    "productId": 69,
+    "sku": "AMZ-06-38-P069-V2",
+    "price": "232.48",
+    "originalPrice": null,
+    "qtyInStock": 61,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-138.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 373,
+    "isDefault": false
+  },
+  {
+    "productId": 70,
+    "sku": "AMZ-06-38-P070-V1",
+    "price": "220.98",
+    "originalPrice": null,
+    "qtyInStock": 55,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-139.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 270,
+    "isDefault": true
+  },
+  {
+    "productId": 70,
+    "sku": "AMZ-06-38-P070-V2",
+    "price": "239.48",
+    "originalPrice": null,
+    "qtyInStock": 72,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-140.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 410,
+    "isDefault": false
+  },
+  {
+    "productId": 71,
+    "sku": "AMZ-06-38-P071-V1",
+    "price": "227.98",
+    "originalPrice": null,
+    "qtyInStock": 66,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-141.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 307,
+    "isDefault": true
+  },
+  {
+    "productId": 71,
+    "sku": "AMZ-06-38-P071-V2",
+    "price": "246.48",
+    "originalPrice": "295.78",
+    "qtyInStock": 83,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-142.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 447,
+    "isDefault": false
+  },
+  {
+    "productId": 72,
+    "sku": "AMZ-06-38-P072-V1",
+    "price": "234.98",
+    "originalPrice": "281.98",
+    "qtyInStock": 77,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-143.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 344,
+    "isDefault": true
+  },
+  {
+    "productId": 72,
+    "sku": "AMZ-06-38-P072-V2",
+    "price": "253.48",
+    "originalPrice": null,
+    "qtyInStock": 94,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-144.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 484,
+    "isDefault": false
+  },
+  {
+    "productId": 73,
+    "sku": "AMZ-07-39-P073-V1",
+    "price": "241.98",
+    "originalPrice": null,
+    "qtyInStock": 88,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-145.jpg",
+    "attributes": {
+      "color": "white",
+      "size": "M",
+      "fit": "Regular"
+    },
+    "weightGrams": 381,
+    "isDefault": true
+  },
+  {
+    "productId": 73,
+    "sku": "AMZ-07-39-P073-V2",
+    "price": "260.48",
+    "originalPrice": null,
+    "qtyInStock": 105,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-146.jpg",
+    "attributes": {
+      "color": "navy",
+      "size": "L",
+      "fit": "Regular"
+    },
+    "weightGrams": 521,
+    "isDefault": false
+  },
+  {
+    "productId": 74,
+    "sku": "AMZ-07-39-P074-V1",
+    "price": "248.98",
+    "originalPrice": null,
+    "qtyInStock": 99,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-147.jpg",
+    "attributes": {
+      "color": "silver",
+      "size": "L",
+      "fit": "Regular"
+    },
+    "weightGrams": 418,
+    "isDefault": true
+  },
+  {
+    "productId": 74,
+    "sku": "AMZ-07-39-P074-V2",
+    "price": "267.48",
+    "originalPrice": "320.98",
+    "qtyInStock": 116,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-148.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "size": "XL",
+      "fit": "Regular"
+    },
+    "weightGrams": 558,
+    "isDefault": false
+  },
+  {
+    "productId": 75,
+    "sku": "AMZ-07-39-P075-V1",
+    "price": "255.98",
+    "originalPrice": "307.18",
+    "qtyInStock": 110,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-149.jpg",
+    "attributes": {
+      "color": "navy",
+      "size": "XL",
+      "fit": "Regular"
+    },
+    "weightGrams": 455,
+    "isDefault": true
+  },
+  {
+    "productId": 75,
+    "sku": "AMZ-07-39-P075-V2",
+    "price": "274.48",
+    "originalPrice": null,
+    "qtyInStock": 7,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-150.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "size": "S",
+      "fit": "Regular"
+    },
+    "weightGrams": 595,
+    "isDefault": false
+  },
+  {
+    "productId": 76,
+    "sku": "AMZ-07-39-P076-V1",
+    "price": "262.98",
+    "originalPrice": null,
+    "qtyInStock": 121,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-151.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "size": "S",
+      "fit": "Regular"
+    },
+    "weightGrams": 492,
+    "isDefault": true
+  },
+  {
+    "productId": 76,
+    "sku": "AMZ-07-39-P076-V2",
+    "price": "281.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-152.jpg",
+    "attributes": {
+      "color": "black",
+      "size": "M",
+      "fit": "Regular"
+    },
+    "weightGrams": 632,
+    "isDefault": false
+  },
+  {
+    "productId": 77,
+    "sku": "AMZ-07-40-P077-V1",
+    "price": "269.98",
+    "originalPrice": null,
+    "qtyInStock": 12,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-153.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "size": "M",
+      "fit": "Regular"
+    },
+    "weightGrams": 529,
+    "isDefault": true
+  },
+  {
+    "productId": 77,
+    "sku": "AMZ-07-40-P077-V2",
+    "price": "288.48",
+    "originalPrice": "346.18",
+    "qtyInStock": 29,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-154.jpg",
+    "attributes": {
+      "color": "white",
+      "size": "L",
+      "fit": "Regular"
+    },
+    "weightGrams": 669,
+    "isDefault": false
+  },
+  {
+    "productId": 78,
+    "sku": "AMZ-07-40-P078-V1",
+    "price": "276.98",
+    "originalPrice": "332.38",
+    "qtyInStock": 23,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-155.jpg",
+    "attributes": {
+      "color": "black",
+      "size": "L",
+      "fit": "Regular"
+    },
+    "weightGrams": 566,
+    "isDefault": true
+  },
+  {
+    "productId": 78,
+    "sku": "AMZ-07-40-P078-V2",
+    "price": "295.48",
+    "originalPrice": null,
+    "qtyInStock": 40,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-156.jpg",
+    "attributes": {
+      "color": "silver",
+      "size": "XL",
+      "fit": "Regular"
+    },
+    "weightGrams": 706,
+    "isDefault": false
+  },
+  {
+    "productId": 79,
+    "sku": "AMZ-07-40-P079-V1",
+    "price": "283.98",
+    "originalPrice": null,
+    "qtyInStock": 34,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-157.jpg",
+    "attributes": {
+      "color": "white",
+      "size": "XL",
+      "fit": "Regular"
+    },
+    "weightGrams": 603,
+    "isDefault": true
+  },
+  {
+    "productId": 79,
+    "sku": "AMZ-07-40-P079-V2",
+    "price": "17.48",
+    "originalPrice": null,
+    "qtyInStock": 51,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-158.jpg",
+    "attributes": {
+      "color": "navy",
+      "size": "S",
+      "fit": "Regular"
+    },
+    "weightGrams": 743,
+    "isDefault": false
+  },
+  {
+    "productId": 80,
+    "sku": "AMZ-07-40-P080-V1",
+    "price": "290.98",
+    "originalPrice": null,
+    "qtyInStock": 45,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-159.jpg",
+    "attributes": {
+      "color": "silver",
+      "size": "S",
+      "fit": "Regular"
+    },
+    "weightGrams": 640,
+    "isDefault": true
+  },
+  {
+    "productId": 80,
+    "sku": "AMZ-07-40-P080-V2",
+    "price": "24.48",
+    "originalPrice": "29.38",
+    "qtyInStock": 62,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-160.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "size": "M",
+      "fit": "Regular"
+    },
+    "weightGrams": 780,
+    "isDefault": false
+  },
+  {
+    "productId": 81,
+    "sku": "AMZ-07-41-P081-V1",
+    "price": "297.98",
+    "originalPrice": "357.58",
+    "qtyInStock": 56,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-161.jpg",
+    "attributes": {
+      "color": "navy",
+      "size": "M",
+      "fit": "Regular"
+    },
+    "weightGrams": 677,
+    "isDefault": true
+  },
+  {
+    "productId": 81,
+    "sku": "AMZ-07-41-P081-V2",
+    "price": "31.48",
+    "originalPrice": null,
+    "qtyInStock": 73,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-162.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "size": "L",
+      "fit": "Regular"
+    },
+    "weightGrams": 817,
+    "isDefault": false
+  },
+  {
+    "productId": 82,
+    "sku": "AMZ-07-41-P082-V1",
+    "price": "19.98",
+    "originalPrice": null,
+    "qtyInStock": 67,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-163.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "size": "L",
+      "fit": "Regular"
+    },
+    "weightGrams": 714,
+    "isDefault": true
+  },
+  {
+    "productId": 82,
+    "sku": "AMZ-07-41-P082-V2",
+    "price": "38.48",
+    "originalPrice": null,
+    "qtyInStock": 84,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-164.jpg",
+    "attributes": {
+      "color": "black",
+      "size": "XL",
+      "fit": "Regular"
+    },
+    "weightGrams": 854,
+    "isDefault": false
+  },
+  {
+    "productId": 83,
+    "sku": "AMZ-07-41-P083-V1",
+    "price": "26.98",
+    "originalPrice": null,
+    "qtyInStock": 78,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-165.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "size": "XL",
+      "fit": "Regular"
+    },
+    "weightGrams": 751,
+    "isDefault": true
+  },
+  {
+    "productId": 83,
+    "sku": "AMZ-07-41-P083-V2",
+    "price": "45.48",
+    "originalPrice": "54.58",
+    "qtyInStock": 95,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-166.jpg",
+    "attributes": {
+      "color": "white",
+      "size": "S",
+      "fit": "Regular"
+    },
+    "weightGrams": 891,
+    "isDefault": false
+  },
+  {
+    "productId": 84,
+    "sku": "AMZ-07-41-P084-V1",
+    "price": "33.98",
+    "originalPrice": "40.78",
+    "qtyInStock": 89,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-167.jpg",
+    "attributes": {
+      "color": "black",
+      "size": "S",
+      "fit": "Regular"
+    },
+    "weightGrams": 788,
+    "isDefault": true
+  },
+  {
+    "productId": 84,
+    "sku": "AMZ-07-41-P084-V2",
+    "price": "52.48",
+    "originalPrice": null,
+    "qtyInStock": 106,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-168.jpg",
+    "attributes": {
+      "color": "silver",
+      "size": "M",
+      "fit": "Regular"
+    },
+    "weightGrams": 928,
+    "isDefault": false
+  },
+  {
+    "productId": 85,
+    "sku": "AMZ-08-42-P085-V1",
+    "price": "40.98",
+    "originalPrice": null,
+    "qtyInStock": 100,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-169.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 825,
+    "isDefault": true
+  },
+  {
+    "productId": 85,
+    "sku": "AMZ-08-42-P085-V2",
+    "price": "59.48",
+    "originalPrice": null,
+    "qtyInStock": 117,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-170.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 965,
+    "isDefault": false
+  },
+  {
+    "productId": 86,
+    "sku": "AMZ-08-42-P086-V1",
+    "price": "47.98",
+    "originalPrice": null,
+    "qtyInStock": 111,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-171.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 862,
+    "isDefault": true
+  },
+  {
+    "productId": 86,
+    "sku": "AMZ-08-42-P086-V2",
+    "price": "66.48",
+    "originalPrice": "79.78",
+    "qtyInStock": 8,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-172.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1002,
+    "isDefault": false
+  },
+  {
+    "productId": 87,
+    "sku": "AMZ-08-42-P087-V1",
+    "price": "54.98",
+    "originalPrice": "65.98",
+    "qtyInStock": 122,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-173.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 899,
+    "isDefault": true
+  },
+  {
+    "productId": 87,
+    "sku": "AMZ-08-42-P087-V2",
+    "price": "73.48",
+    "originalPrice": null,
+    "qtyInStock": 19,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-174.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1039,
+    "isDefault": false
+  },
+  {
+    "productId": 88,
+    "sku": "AMZ-08-42-P088-V1",
+    "price": "61.98",
+    "originalPrice": null,
+    "qtyInStock": 13,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-175.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 936,
+    "isDefault": true
+  },
+  {
+    "productId": 88,
+    "sku": "AMZ-08-42-P088-V2",
+    "price": "80.48",
+    "originalPrice": null,
+    "qtyInStock": 30,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-176.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1076,
+    "isDefault": false
+  },
+  {
+    "productId": 89,
+    "sku": "AMZ-08-43-P089-V1",
+    "price": "68.98",
+    "originalPrice": null,
+    "qtyInStock": 24,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-177.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 973,
+    "isDefault": true
+  },
+  {
+    "productId": 89,
+    "sku": "AMZ-08-43-P089-V2",
+    "price": "87.48",
+    "originalPrice": "104.98",
+    "qtyInStock": 41,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-178.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1113,
+    "isDefault": false
+  },
+  {
+    "productId": 90,
+    "sku": "AMZ-08-43-P090-V1",
+    "price": "75.98",
+    "originalPrice": "91.18",
+    "qtyInStock": 35,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-179.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1010,
+    "isDefault": true
+  },
+  {
+    "productId": 90,
+    "sku": "AMZ-08-43-P090-V2",
+    "price": "94.48",
+    "originalPrice": null,
+    "qtyInStock": 52,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-180.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1150,
+    "isDefault": false
+  },
+  {
+    "productId": 91,
+    "sku": "AMZ-08-43-P091-V1",
+    "price": "82.98",
+    "originalPrice": null,
+    "qtyInStock": 46,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-181.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1047,
+    "isDefault": true
+  },
+  {
+    "productId": 91,
+    "sku": "AMZ-08-43-P091-V2",
+    "price": "101.48",
+    "originalPrice": null,
+    "qtyInStock": 63,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-182.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1187,
+    "isDefault": false
+  },
+  {
+    "productId": 92,
+    "sku": "AMZ-08-43-P092-V1",
+    "price": "89.98",
+    "originalPrice": null,
+    "qtyInStock": 57,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-183.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1084,
+    "isDefault": true
+  },
+  {
+    "productId": 92,
+    "sku": "AMZ-08-43-P092-V2",
+    "price": "108.48",
+    "originalPrice": "130.18",
+    "qtyInStock": 74,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-184.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1224,
+    "isDefault": false
+  },
+  {
+    "productId": 93,
+    "sku": "AMZ-09-44-P093-V1",
+    "price": "96.98",
+    "originalPrice": "116.38",
+    "qtyInStock": 68,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-185.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1121,
+    "isDefault": true
+  },
+  {
+    "productId": 93,
+    "sku": "AMZ-09-44-P093-V2",
+    "price": "115.48",
+    "originalPrice": null,
+    "qtyInStock": 85,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-186.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1261,
+    "isDefault": false
+  },
+  {
+    "productId": 94,
+    "sku": "AMZ-09-44-P094-V1",
+    "price": "103.98",
+    "originalPrice": null,
+    "qtyInStock": 79,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-187.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1158,
+    "isDefault": true
+  },
+  {
+    "productId": 94,
+    "sku": "AMZ-09-44-P094-V2",
+    "price": "122.48",
+    "originalPrice": null,
+    "qtyInStock": 96,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-188.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1298,
+    "isDefault": false
+  },
+  {
+    "productId": 95,
+    "sku": "AMZ-09-44-P095-V1",
+    "price": "110.98",
+    "originalPrice": null,
+    "qtyInStock": 90,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-189.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1195,
+    "isDefault": true
+  },
+  {
+    "productId": 95,
+    "sku": "AMZ-09-44-P095-V2",
+    "price": "129.48",
+    "originalPrice": "155.38",
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-190.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1335,
+    "isDefault": false
+  },
+  {
+    "productId": 96,
+    "sku": "AMZ-09-44-P096-V1",
+    "price": "117.98",
+    "originalPrice": "141.58",
+    "qtyInStock": 101,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-191.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1232,
+    "isDefault": true
+  },
+  {
+    "productId": 96,
+    "sku": "AMZ-09-44-P096-V2",
+    "price": "136.48",
+    "originalPrice": null,
+    "qtyInStock": 118,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-192.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1372,
+    "isDefault": false
+  },
+  {
+    "productId": 97,
+    "sku": "AMZ-09-45-P097-V1",
+    "price": "124.98",
+    "originalPrice": null,
+    "qtyInStock": 112,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-193.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1269,
+    "isDefault": true
+  },
+  {
+    "productId": 97,
+    "sku": "AMZ-09-45-P097-V2",
+    "price": "143.48",
+    "originalPrice": null,
+    "qtyInStock": 9,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-194.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1409,
+    "isDefault": false
+  },
+  {
+    "productId": 98,
+    "sku": "AMZ-09-45-P098-V1",
+    "price": "131.98",
+    "originalPrice": null,
+    "qtyInStock": 123,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-195.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1306,
+    "isDefault": true
+  },
+  {
+    "productId": 98,
+    "sku": "AMZ-09-45-P098-V2",
+    "price": "150.48",
+    "originalPrice": "180.58",
+    "qtyInStock": 20,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-196.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1446,
+    "isDefault": false
+  },
+  {
+    "productId": 99,
+    "sku": "AMZ-09-45-P099-V1",
+    "price": "138.98",
+    "originalPrice": "166.78",
+    "qtyInStock": 14,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-197.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1343,
+    "isDefault": true
+  },
+  {
+    "productId": 99,
+    "sku": "AMZ-09-45-P099-V2",
+    "price": "157.48",
+    "originalPrice": null,
+    "qtyInStock": 31,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-198.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1483,
+    "isDefault": false
+  },
+  {
+    "productId": 100,
+    "sku": "AMZ-09-45-P100-V1",
+    "price": "145.98",
+    "originalPrice": null,
+    "qtyInStock": 25,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-199.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1380,
+    "isDefault": true
+  },
+  {
+    "productId": 100,
+    "sku": "AMZ-09-45-P100-V2",
+    "price": "164.48",
+    "originalPrice": null,
+    "qtyInStock": 42,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-200.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1520,
+    "isDefault": false
+  },
+  {
+    "productId": 101,
+    "sku": "AMZ-10-46-P101-V1",
+    "price": "152.98",
+    "originalPrice": null,
+    "qtyInStock": 36,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-201.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1417,
+    "isDefault": true
+  },
+  {
+    "productId": 101,
+    "sku": "AMZ-10-46-P101-V2",
+    "price": "171.48",
+    "originalPrice": "205.78",
+    "qtyInStock": 53,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-202.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1557,
+    "isDefault": false
+  },
+  {
+    "productId": 102,
+    "sku": "AMZ-10-46-P102-V1",
+    "price": "159.98",
+    "originalPrice": "191.98",
+    "qtyInStock": 47,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-203.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1454,
+    "isDefault": true
+  },
+  {
+    "productId": 102,
+    "sku": "AMZ-10-46-P102-V2",
+    "price": "178.48",
+    "originalPrice": null,
+    "qtyInStock": 64,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-204.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1594,
+    "isDefault": false
+  },
+  {
+    "productId": 103,
+    "sku": "AMZ-10-46-P103-V1",
+    "price": "166.98",
+    "originalPrice": null,
+    "qtyInStock": 58,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-205.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1491,
+    "isDefault": true
+  },
+  {
+    "productId": 103,
+    "sku": "AMZ-10-46-P103-V2",
+    "price": "185.48",
+    "originalPrice": null,
+    "qtyInStock": 75,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-206.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1631,
+    "isDefault": false
+  },
+  {
+    "productId": 104,
+    "sku": "AMZ-10-46-P104-V1",
+    "price": "173.98",
+    "originalPrice": null,
+    "qtyInStock": 69,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-207.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1528,
+    "isDefault": true
+  },
+  {
+    "productId": 104,
+    "sku": "AMZ-10-46-P104-V2",
+    "price": "192.48",
+    "originalPrice": "230.98",
+    "qtyInStock": 86,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-208.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1668,
+    "isDefault": false
+  },
+  {
+    "productId": 105,
+    "sku": "AMZ-10-47-P105-V1",
+    "price": "180.98",
+    "originalPrice": "217.18",
+    "qtyInStock": 80,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-209.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1565,
+    "isDefault": true
+  },
+  {
+    "productId": 105,
+    "sku": "AMZ-10-47-P105-V2",
+    "price": "199.48",
+    "originalPrice": null,
+    "qtyInStock": 97,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-210.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1705,
+    "isDefault": false
+  },
+  {
+    "productId": 106,
+    "sku": "AMZ-10-47-P106-V1",
+    "price": "187.98",
+    "originalPrice": null,
+    "qtyInStock": 91,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-211.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1602,
+    "isDefault": true
+  },
+  {
+    "productId": 106,
+    "sku": "AMZ-10-47-P106-V2",
+    "price": "206.48",
+    "originalPrice": null,
+    "qtyInStock": 108,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-212.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1742,
+    "isDefault": false
+  },
+  {
+    "productId": 107,
+    "sku": "AMZ-10-47-P107-V1",
+    "price": "194.98",
+    "originalPrice": null,
+    "qtyInStock": 102,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-213.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1639,
+    "isDefault": true
+  },
+  {
+    "productId": 107,
+    "sku": "AMZ-10-47-P107-V2",
+    "price": "213.48",
+    "originalPrice": "256.18",
+    "qtyInStock": 119,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-214.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1779,
+    "isDefault": false
+  },
+  {
+    "productId": 108,
+    "sku": "AMZ-10-47-P108-V1",
+    "price": "201.98",
+    "originalPrice": "242.38",
+    "qtyInStock": 113,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-215.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1676,
+    "isDefault": true
+  },
+  {
+    "productId": 108,
+    "sku": "AMZ-10-47-P108-V2",
+    "price": "220.48",
+    "originalPrice": null,
+    "qtyInStock": 10,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-216.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1816,
+    "isDefault": false
+  },
+  {
+    "productId": 109,
+    "sku": "AMZ-10-48-P109-V1",
+    "price": "208.98",
+    "originalPrice": null,
+    "qtyInStock": 124,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-217.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1713,
+    "isDefault": true
+  },
+  {
+    "productId": 109,
+    "sku": "AMZ-10-48-P109-V2",
+    "price": "227.48",
+    "originalPrice": null,
+    "qtyInStock": 21,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-218.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1853,
+    "isDefault": false
+  },
+  {
+    "productId": 110,
+    "sku": "AMZ-10-48-P110-V1",
+    "price": "215.98",
+    "originalPrice": null,
+    "qtyInStock": 15,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-219.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1750,
+    "isDefault": true
+  },
+  {
+    "productId": 110,
+    "sku": "AMZ-10-48-P110-V2",
+    "price": "234.48",
+    "originalPrice": "281.38",
+    "qtyInStock": 32,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-220.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1890,
+    "isDefault": false
+  },
+  {
+    "productId": 111,
+    "sku": "AMZ-10-48-P111-V1",
+    "price": "222.98",
+    "originalPrice": "267.58",
+    "qtyInStock": 26,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-221.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1787,
+    "isDefault": true
+  },
+  {
+    "productId": 111,
+    "sku": "AMZ-10-48-P111-V2",
+    "price": "241.48",
+    "originalPrice": null,
+    "qtyInStock": 43,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-222.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1927,
+    "isDefault": false
+  },
+  {
+    "productId": 112,
+    "sku": "AMZ-10-48-P112-V1",
+    "price": "229.98",
+    "originalPrice": null,
+    "qtyInStock": 37,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-223.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1824,
+    "isDefault": true
+  },
+  {
+    "productId": 112,
+    "sku": "AMZ-10-48-P112-V2",
+    "price": "248.48",
+    "originalPrice": null,
+    "qtyInStock": 54,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-224.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1964,
+    "isDefault": false
+  },
+  {
+    "productId": 113,
+    "sku": "AMZ-11-49-P113-V1",
+    "price": "236.98",
+    "originalPrice": null,
+    "qtyInStock": 48,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-225.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1861,
+    "isDefault": true
+  },
+  {
+    "productId": 113,
+    "sku": "AMZ-11-49-P113-V2",
+    "price": "255.48",
+    "originalPrice": "306.58",
+    "qtyInStock": 65,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-226.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2001,
+    "isDefault": false
+  },
+  {
+    "productId": 114,
+    "sku": "AMZ-11-49-P114-V1",
+    "price": "243.98",
+    "originalPrice": "292.78",
+    "qtyInStock": 59,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-227.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1898,
+    "isDefault": true
+  },
+  {
+    "productId": 114,
+    "sku": "AMZ-11-49-P114-V2",
+    "price": "262.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-228.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2038,
+    "isDefault": false
+  },
+  {
+    "productId": 115,
+    "sku": "AMZ-11-49-P115-V1",
+    "price": "250.98",
+    "originalPrice": null,
+    "qtyInStock": 70,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-229.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1935,
+    "isDefault": true
+  },
+  {
+    "productId": 115,
+    "sku": "AMZ-11-49-P115-V2",
+    "price": "269.48",
+    "originalPrice": null,
+    "qtyInStock": 87,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-230.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2075,
+    "isDefault": false
+  },
+  {
+    "productId": 116,
+    "sku": "AMZ-11-49-P116-V1",
+    "price": "257.98",
+    "originalPrice": null,
+    "qtyInStock": 81,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-231.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1972,
+    "isDefault": true
+  },
+  {
+    "productId": 116,
+    "sku": "AMZ-11-49-P116-V2",
+    "price": "276.48",
+    "originalPrice": "331.78",
+    "qtyInStock": 98,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-232.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2112,
+    "isDefault": false
+  },
+  {
+    "productId": 117,
+    "sku": "AMZ-11-50-P117-V1",
+    "price": "264.98",
+    "originalPrice": "317.98",
+    "qtyInStock": 92,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-233.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2009,
+    "isDefault": true
+  },
+  {
+    "productId": 117,
+    "sku": "AMZ-11-50-P117-V2",
+    "price": "283.48",
+    "originalPrice": null,
+    "qtyInStock": 109,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-234.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2149,
+    "isDefault": false
+  },
+  {
+    "productId": 118,
+    "sku": "AMZ-11-50-P118-V1",
+    "price": "271.98",
+    "originalPrice": null,
+    "qtyInStock": 103,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-235.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2046,
+    "isDefault": true
+  },
+  {
+    "productId": 118,
+    "sku": "AMZ-11-50-P118-V2",
+    "price": "290.48",
+    "originalPrice": null,
+    "qtyInStock": 120,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-236.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2186,
+    "isDefault": false
+  },
+  {
+    "productId": 119,
+    "sku": "AMZ-11-50-P119-V1",
+    "price": "278.98",
+    "originalPrice": null,
+    "qtyInStock": 114,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-237.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 2083,
+    "isDefault": true
+  },
+  {
+    "productId": 119,
+    "sku": "AMZ-11-50-P119-V2",
+    "price": "297.48",
+    "originalPrice": "356.98",
+    "qtyInStock": 11,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-238.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2223,
+    "isDefault": false
+  },
+  {
+    "productId": 120,
+    "sku": "AMZ-11-50-P120-V1",
+    "price": "285.98",
+    "originalPrice": "343.18",
+    "qtyInStock": 5,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-239.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 2120,
+    "isDefault": true
+  },
+  {
+    "productId": 120,
+    "sku": "AMZ-11-50-P120-V2",
+    "price": "19.48",
+    "originalPrice": null,
+    "qtyInStock": 22,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-240.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2260,
+    "isDefault": false
+  },
+  {
+    "productId": 121,
+    "sku": "AMZ-12-51-P121-V1",
+    "price": "292.98",
+    "originalPrice": null,
+    "qtyInStock": 16,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-241.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 2157,
+    "isDefault": true
+  },
+  {
+    "productId": 121,
+    "sku": "AMZ-12-51-P121-V2",
+    "price": "26.48",
+    "originalPrice": null,
+    "qtyInStock": 33,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-242.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2297,
+    "isDefault": false
+  },
+  {
+    "productId": 122,
+    "sku": "AMZ-12-51-P122-V1",
+    "price": "299.98",
+    "originalPrice": null,
+    "qtyInStock": 27,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-243.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2194,
+    "isDefault": true
+  },
+  {
+    "productId": 122,
+    "sku": "AMZ-12-51-P122-V2",
+    "price": "33.48",
+    "originalPrice": "40.18",
+    "qtyInStock": 44,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-244.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2334,
+    "isDefault": false
+  },
+  {
+    "productId": 123,
+    "sku": "AMZ-12-51-P123-V1",
+    "price": "21.98",
+    "originalPrice": "26.38",
+    "qtyInStock": 38,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-245.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2231,
+    "isDefault": true
+  },
+  {
+    "productId": 123,
+    "sku": "AMZ-12-51-P123-V2",
+    "price": "40.48",
+    "originalPrice": null,
+    "qtyInStock": 55,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-246.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2371,
+    "isDefault": false
+  },
+  {
+    "productId": 124,
+    "sku": "AMZ-12-51-P124-V1",
+    "price": "28.98",
+    "originalPrice": null,
+    "qtyInStock": 49,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-247.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2268,
+    "isDefault": true
+  },
+  {
+    "productId": 124,
+    "sku": "AMZ-12-51-P124-V2",
+    "price": "47.48",
+    "originalPrice": null,
+    "qtyInStock": 66,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-248.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2408,
+    "isDefault": false
+  },
+  {
+    "productId": 125,
+    "sku": "AMZ-12-52-P125-V1",
+    "price": "35.98",
+    "originalPrice": null,
+    "qtyInStock": 60,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-249.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 2305,
+    "isDefault": true
+  },
+  {
+    "productId": 125,
+    "sku": "AMZ-12-52-P125-V2",
+    "price": "54.48",
+    "originalPrice": "65.38",
+    "qtyInStock": 77,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-250.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2445,
+    "isDefault": false
+  },
+  {
+    "productId": 126,
+    "sku": "AMZ-12-52-P126-V1",
+    "price": "42.98",
+    "originalPrice": "51.58",
+    "qtyInStock": 71,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-251.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 2342,
+    "isDefault": true
+  },
+  {
+    "productId": 126,
+    "sku": "AMZ-12-52-P126-V2",
+    "price": "61.48",
+    "originalPrice": null,
+    "qtyInStock": 88,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-252.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 82,
+    "isDefault": false
+  },
+  {
+    "productId": 127,
+    "sku": "AMZ-12-52-P127-V1",
+    "price": "49.98",
+    "originalPrice": null,
+    "qtyInStock": 82,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-253.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 2379,
+    "isDefault": true
+  },
+  {
+    "productId": 127,
+    "sku": "AMZ-12-52-P127-V2",
+    "price": "68.48",
+    "originalPrice": null,
+    "qtyInStock": 99,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-254.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 119,
+    "isDefault": false
+  },
+  {
+    "productId": 128,
+    "sku": "AMZ-12-52-P128-V1",
+    "price": "56.98",
+    "originalPrice": null,
+    "qtyInStock": 93,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-255.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2416,
+    "isDefault": true
+  },
+  {
+    "productId": 128,
+    "sku": "AMZ-12-52-P128-V2",
+    "price": "75.48",
+    "originalPrice": "90.58",
+    "qtyInStock": 110,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-256.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 156,
+    "isDefault": false
+  },
+  {
+    "productId": 129,
+    "sku": "AMZ-13-53-P129-V1",
+    "price": "63.98",
+    "originalPrice": "76.78",
+    "qtyInStock": 104,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-257.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2453,
+    "isDefault": true
+  },
+  {
+    "productId": 129,
+    "sku": "AMZ-13-53-P129-V2",
+    "price": "82.48",
+    "originalPrice": null,
+    "qtyInStock": 121,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-258.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 193,
+    "isDefault": false
+  },
+  {
+    "productId": 130,
+    "sku": "AMZ-13-53-P130-V1",
+    "price": "70.98",
+    "originalPrice": null,
+    "qtyInStock": 115,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-259.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 90,
+    "isDefault": true
+  },
+  {
+    "productId": 130,
+    "sku": "AMZ-13-53-P130-V2",
+    "price": "89.48",
+    "originalPrice": null,
+    "qtyInStock": 12,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-260.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 230,
+    "isDefault": false
+  },
+  {
+    "productId": 131,
+    "sku": "AMZ-13-53-P131-V1",
+    "price": "77.98",
+    "originalPrice": null,
+    "qtyInStock": 6,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-261.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 127,
+    "isDefault": true
+  },
+  {
+    "productId": 131,
+    "sku": "AMZ-13-53-P131-V2",
+    "price": "96.48",
+    "originalPrice": "115.78",
+    "qtyInStock": 23,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-262.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 267,
+    "isDefault": false
+  },
+  {
+    "productId": 132,
+    "sku": "AMZ-13-53-P132-V1",
+    "price": "84.98",
+    "originalPrice": "101.98",
+    "qtyInStock": 17,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-263.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 164,
+    "isDefault": true
+  },
+  {
+    "productId": 132,
+    "sku": "AMZ-13-53-P132-V2",
+    "price": "103.48",
+    "originalPrice": null,
+    "qtyInStock": 34,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-264.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 304,
+    "isDefault": false
+  },
+  {
+    "productId": 133,
+    "sku": "AMZ-13-54-P133-V1",
+    "price": "91.98",
+    "originalPrice": null,
+    "qtyInStock": 28,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-265.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 201,
+    "isDefault": true
+  },
+  {
+    "productId": 133,
+    "sku": "AMZ-13-54-P133-V2",
+    "price": "110.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-266.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 341,
+    "isDefault": false
+  },
+  {
+    "productId": 134,
+    "sku": "AMZ-13-54-P134-V1",
+    "price": "98.98",
+    "originalPrice": null,
+    "qtyInStock": 39,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-267.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 238,
+    "isDefault": true
+  },
+  {
+    "productId": 134,
+    "sku": "AMZ-13-54-P134-V2",
+    "price": "117.48",
+    "originalPrice": "140.98",
+    "qtyInStock": 56,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-268.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 378,
+    "isDefault": false
+  },
+  {
+    "productId": 135,
+    "sku": "AMZ-13-54-P135-V1",
+    "price": "105.98",
+    "originalPrice": "127.18",
+    "qtyInStock": 50,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-269.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 275,
+    "isDefault": true
+  },
+  {
+    "productId": 135,
+    "sku": "AMZ-13-54-P135-V2",
+    "price": "124.48",
+    "originalPrice": null,
+    "qtyInStock": 67,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-270.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 415,
+    "isDefault": false
+  },
+  {
+    "productId": 136,
+    "sku": "AMZ-13-54-P136-V1",
+    "price": "112.98",
+    "originalPrice": null,
+    "qtyInStock": 61,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-271.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 312,
+    "isDefault": true
+  },
+  {
+    "productId": 136,
+    "sku": "AMZ-13-54-P136-V2",
+    "price": "131.48",
+    "originalPrice": null,
+    "qtyInStock": 78,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-272.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 452,
+    "isDefault": false
+  },
+  {
+    "productId": 137,
+    "sku": "AMZ-13-55-P137-V1",
+    "price": "119.98",
+    "originalPrice": null,
+    "qtyInStock": 72,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-273.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 349,
+    "isDefault": true
+  },
+  {
+    "productId": 137,
+    "sku": "AMZ-13-55-P137-V2",
+    "price": "138.48",
+    "originalPrice": "166.18",
+    "qtyInStock": 89,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-274.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 489,
+    "isDefault": false
+  },
+  {
+    "productId": 138,
+    "sku": "AMZ-13-55-P138-V1",
+    "price": "126.98",
+    "originalPrice": "152.38",
+    "qtyInStock": 83,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-275.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 386,
+    "isDefault": true
+  },
+  {
+    "productId": 138,
+    "sku": "AMZ-13-55-P138-V2",
+    "price": "145.48",
+    "originalPrice": null,
+    "qtyInStock": 100,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-276.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 526,
+    "isDefault": false
+  },
+  {
+    "productId": 139,
+    "sku": "AMZ-13-55-P139-V1",
+    "price": "133.98",
+    "originalPrice": null,
+    "qtyInStock": 94,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-277.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 423,
+    "isDefault": true
+  },
+  {
+    "productId": 139,
+    "sku": "AMZ-13-55-P139-V2",
+    "price": "152.48",
+    "originalPrice": null,
+    "qtyInStock": 111,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-278.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 563,
+    "isDefault": false
+  },
+  {
+    "productId": 140,
+    "sku": "AMZ-13-55-P140-V1",
+    "price": "140.98",
+    "originalPrice": null,
+    "qtyInStock": 105,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-279.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 460,
+    "isDefault": true
+  },
+  {
+    "productId": 140,
+    "sku": "AMZ-13-55-P140-V2",
+    "price": "159.48",
+    "originalPrice": "191.38",
+    "qtyInStock": 122,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-280.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 600,
+    "isDefault": false
+  },
+  {
+    "productId": 141,
+    "sku": "AMZ-14-56-P141-V1",
+    "price": "147.98",
+    "originalPrice": "177.58",
+    "qtyInStock": 116,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-281.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 497,
+    "isDefault": true
+  },
+  {
+    "productId": 141,
+    "sku": "AMZ-14-56-P141-V2",
+    "price": "166.48",
+    "originalPrice": null,
+    "qtyInStock": 13,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-282.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 637,
+    "isDefault": false
+  },
+  {
+    "productId": 142,
+    "sku": "AMZ-14-56-P142-V1",
+    "price": "154.98",
+    "originalPrice": null,
+    "qtyInStock": 7,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-283.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 534,
+    "isDefault": true
+  },
+  {
+    "productId": 142,
+    "sku": "AMZ-14-56-P142-V2",
+    "price": "173.48",
+    "originalPrice": null,
+    "qtyInStock": 24,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-284.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 674,
+    "isDefault": false
+  },
+  {
+    "productId": 143,
+    "sku": "AMZ-14-56-P143-V1",
+    "price": "161.98",
+    "originalPrice": null,
+    "qtyInStock": 18,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-285.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 571,
+    "isDefault": true
+  },
+  {
+    "productId": 143,
+    "sku": "AMZ-14-56-P143-V2",
+    "price": "180.48",
+    "originalPrice": "216.58",
+    "qtyInStock": 35,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-286.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 711,
+    "isDefault": false
+  },
+  {
+    "productId": 144,
+    "sku": "AMZ-14-56-P144-V1",
+    "price": "168.98",
+    "originalPrice": "202.78",
+    "qtyInStock": 29,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-287.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 608,
+    "isDefault": true
+  },
+  {
+    "productId": 144,
+    "sku": "AMZ-14-56-P144-V2",
+    "price": "187.48",
+    "originalPrice": null,
+    "qtyInStock": 46,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-288.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 748,
+    "isDefault": false
+  },
+  {
+    "productId": 145,
+    "sku": "AMZ-14-57-P145-V1",
+    "price": "175.98",
+    "originalPrice": null,
+    "qtyInStock": 40,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-289.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 645,
+    "isDefault": true
+  },
+  {
+    "productId": 145,
+    "sku": "AMZ-14-57-P145-V2",
+    "price": "194.48",
+    "originalPrice": null,
+    "qtyInStock": 57,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-290.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 785,
+    "isDefault": false
+  },
+  {
+    "productId": 146,
+    "sku": "AMZ-14-57-P146-V1",
+    "price": "182.98",
+    "originalPrice": null,
+    "qtyInStock": 51,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-291.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 682,
+    "isDefault": true
+  },
+  {
+    "productId": 146,
+    "sku": "AMZ-14-57-P146-V2",
+    "price": "201.48",
+    "originalPrice": "241.78",
+    "qtyInStock": 68,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-292.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 822,
+    "isDefault": false
+  },
+  {
+    "productId": 147,
+    "sku": "AMZ-14-57-P147-V1",
+    "price": "189.98",
+    "originalPrice": "227.98",
+    "qtyInStock": 62,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-293.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 719,
+    "isDefault": true
+  },
+  {
+    "productId": 147,
+    "sku": "AMZ-14-57-P147-V2",
+    "price": "208.48",
+    "originalPrice": null,
+    "qtyInStock": 79,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-294.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 859,
+    "isDefault": false
+  },
+  {
+    "productId": 148,
+    "sku": "AMZ-14-57-P148-V1",
+    "price": "196.98",
+    "originalPrice": null,
+    "qtyInStock": 73,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-295.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 756,
+    "isDefault": true
+  },
+  {
+    "productId": 148,
+    "sku": "AMZ-14-57-P148-V2",
+    "price": "215.48",
+    "originalPrice": null,
+    "qtyInStock": 90,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-296.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 896,
+    "isDefault": false
+  },
+  {
+    "productId": 149,
+    "sku": "AMZ-15-58-P149-V1",
+    "price": "203.98",
+    "originalPrice": null,
+    "qtyInStock": 84,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-297.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 793,
+    "isDefault": true
+  },
+  {
+    "productId": 149,
+    "sku": "AMZ-15-58-P149-V2",
+    "price": "222.48",
+    "originalPrice": "266.98",
+    "qtyInStock": 101,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-298.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 933,
+    "isDefault": false
+  },
+  {
+    "productId": 150,
+    "sku": "AMZ-15-58-P150-V1",
+    "price": "210.98",
+    "originalPrice": "253.18",
+    "qtyInStock": 95,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-299.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 830,
+    "isDefault": true
+  },
+  {
+    "productId": 150,
+    "sku": "AMZ-15-58-P150-V2",
+    "price": "229.48",
+    "originalPrice": null,
+    "qtyInStock": 112,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-300.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 970,
+    "isDefault": false
+  },
+  {
+    "productId": 151,
+    "sku": "AMZ-15-58-P151-V1",
+    "price": "217.98",
+    "originalPrice": null,
+    "qtyInStock": 106,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-301.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 867,
+    "isDefault": true
+  },
+  {
+    "productId": 151,
+    "sku": "AMZ-15-58-P151-V2",
+    "price": "236.48",
+    "originalPrice": null,
+    "qtyInStock": 123,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-302.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1007,
+    "isDefault": false
+  },
+  {
+    "productId": 152,
+    "sku": "AMZ-15-58-P152-V1",
+    "price": "224.98",
+    "originalPrice": null,
+    "qtyInStock": 117,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-303.jpg",
+    "attributes": {
+      "color": "silver",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 904,
+    "isDefault": true
+  },
+  {
+    "productId": 152,
+    "sku": "AMZ-15-58-P152-V2",
+    "price": "243.48",
+    "originalPrice": "292.18",
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-304.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1044,
+    "isDefault": false
+  },
+  {
+    "productId": 153,
+    "sku": "AMZ-15-59-P153-V1",
+    "price": "231.98",
+    "originalPrice": "278.38",
+    "qtyInStock": 8,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-305.jpg",
+    "attributes": {
+      "color": "navy",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 941,
+    "isDefault": true
+  },
+  {
+    "productId": 153,
+    "sku": "AMZ-15-59-P153-V2",
+    "price": "250.48",
+    "originalPrice": null,
+    "qtyInStock": 25,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-306.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1081,
+    "isDefault": false
+  },
+  {
+    "productId": 154,
+    "sku": "AMZ-15-59-P154-V1",
+    "price": "238.98",
+    "originalPrice": null,
+    "qtyInStock": 19,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-307.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 978,
+    "isDefault": true
+  },
+  {
+    "productId": 154,
+    "sku": "AMZ-15-59-P154-V2",
+    "price": "257.48",
+    "originalPrice": null,
+    "qtyInStock": 36,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-308.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1118,
+    "isDefault": false
+  },
+  {
+    "productId": 155,
+    "sku": "AMZ-15-59-P155-V1",
+    "price": "245.98",
+    "originalPrice": null,
+    "qtyInStock": 30,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-309.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "connectivity": "Dual-Mode",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1015,
+    "isDefault": true
+  },
+  {
+    "productId": 155,
+    "sku": "AMZ-15-59-P155-V2",
+    "price": "264.48",
+    "originalPrice": "317.38",
+    "qtyInStock": 47,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-310.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1155,
+    "isDefault": false
+  },
+  {
+    "productId": 156,
+    "sku": "AMZ-15-59-P156-V1",
+    "price": "252.98",
+    "originalPrice": "303.58",
+    "qtyInStock": 41,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-311.jpg",
+    "attributes": {
+      "color": "black",
+      "connectivity": "Wireless / Bluetooth",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1052,
+    "isDefault": true
+  },
+  {
+    "productId": 156,
+    "sku": "AMZ-15-59-P156-V2",
+    "price": "271.48",
+    "originalPrice": null,
+    "qtyInStock": 58,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-312.jpg",
+    "attributes": {
+      "color": "white",
+      "connectivity": "Wired USB-C",
+      "warranty": "1 Year"
+    },
+    "weightGrams": 1192,
+    "isDefault": false
+  },
+  {
+    "productId": 157,
+    "sku": "AMZ-16-60-P157-V1",
+    "price": "259.98",
+    "originalPrice": null,
+    "qtyInStock": 52,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-313.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1089,
+    "isDefault": true
+  },
+  {
+    "productId": 157,
+    "sku": "AMZ-16-60-P157-V2",
+    "price": "278.48",
+    "originalPrice": null,
+    "qtyInStock": 69,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-314.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1229,
+    "isDefault": false
+  },
+  {
+    "productId": 158,
+    "sku": "AMZ-16-60-P158-V1",
+    "price": "266.98",
+    "originalPrice": null,
+    "qtyInStock": 63,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-315.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1126,
+    "isDefault": true
+  },
+  {
+    "productId": 158,
+    "sku": "AMZ-16-60-P158-V2",
+    "price": "285.48",
+    "originalPrice": "342.58",
+    "qtyInStock": 80,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-316.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1266,
+    "isDefault": false
+  },
+  {
+    "productId": 159,
+    "sku": "AMZ-16-60-P159-V1",
+    "price": "273.98",
+    "originalPrice": "328.78",
+    "qtyInStock": 74,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-317.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1163,
+    "isDefault": true
+  },
+  {
+    "productId": 159,
+    "sku": "AMZ-16-60-P159-V2",
+    "price": "292.48",
+    "originalPrice": null,
+    "qtyInStock": 91,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-318.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1303,
+    "isDefault": false
+  },
+  {
+    "productId": 160,
+    "sku": "AMZ-16-60-P160-V1",
+    "price": "280.98",
+    "originalPrice": null,
+    "qtyInStock": 85,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-319.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1200,
+    "isDefault": true
+  },
+  {
+    "productId": 160,
+    "sku": "AMZ-16-60-P160-V2",
+    "price": "299.48",
+    "originalPrice": null,
+    "qtyInStock": 102,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-320.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1340,
+    "isDefault": false
+  },
+  {
+    "productId": 161,
+    "sku": "AMZ-16-61-P161-V1",
+    "price": "287.98",
+    "originalPrice": null,
+    "qtyInStock": 96,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-321.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1237,
+    "isDefault": true
+  },
+  {
+    "productId": 161,
+    "sku": "AMZ-16-61-P161-V2",
+    "price": "21.48",
+    "originalPrice": "25.78",
+    "qtyInStock": 113,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-322.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1377,
+    "isDefault": false
+  },
+  {
+    "productId": 162,
+    "sku": "AMZ-16-61-P162-V1",
+    "price": "294.98",
+    "originalPrice": "353.98",
+    "qtyInStock": 107,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-323.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1274,
+    "isDefault": true
+  },
+  {
+    "productId": 162,
+    "sku": "AMZ-16-61-P162-V2",
+    "price": "28.48",
+    "originalPrice": null,
+    "qtyInStock": 124,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-324.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1414,
+    "isDefault": false
+  },
+  {
+    "productId": 163,
+    "sku": "AMZ-16-61-P163-V1",
+    "price": "16.98",
+    "originalPrice": null,
+    "qtyInStock": 118,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-325.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1311,
+    "isDefault": true
+  },
+  {
+    "productId": 163,
+    "sku": "AMZ-16-61-P163-V2",
+    "price": "35.48",
+    "originalPrice": null,
+    "qtyInStock": 15,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-326.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1451,
+    "isDefault": false
+  },
+  {
+    "productId": 164,
+    "sku": "AMZ-16-61-P164-V1",
+    "price": "23.98",
+    "originalPrice": null,
+    "qtyInStock": 9,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-327.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1348,
+    "isDefault": true
+  },
+  {
+    "productId": 164,
+    "sku": "AMZ-16-61-P164-V2",
+    "price": "42.48",
+    "originalPrice": "50.98",
+    "qtyInStock": 26,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-328.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1488,
+    "isDefault": false
+  },
+  {
+    "productId": 165,
+    "sku": "AMZ-16-62-P165-V1",
+    "price": "30.98",
+    "originalPrice": "37.18",
+    "qtyInStock": 20,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-329.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1385,
+    "isDefault": true
+  },
+  {
+    "productId": 165,
+    "sku": "AMZ-16-62-P165-V2",
+    "price": "49.48",
+    "originalPrice": null,
+    "qtyInStock": 37,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-330.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1525,
+    "isDefault": false
+  },
+  {
+    "productId": 166,
+    "sku": "AMZ-16-62-P166-V1",
+    "price": "37.98",
+    "originalPrice": null,
+    "qtyInStock": 31,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-331.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1422,
+    "isDefault": true
+  },
+  {
+    "productId": 166,
+    "sku": "AMZ-16-62-P166-V2",
+    "price": "56.48",
+    "originalPrice": null,
+    "qtyInStock": 48,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-332.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1562,
+    "isDefault": false
+  },
+  {
+    "productId": 167,
+    "sku": "AMZ-16-62-P167-V1",
+    "price": "44.98",
+    "originalPrice": null,
+    "qtyInStock": 42,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-333.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1459,
+    "isDefault": true
+  },
+  {
+    "productId": 167,
+    "sku": "AMZ-16-62-P167-V2",
+    "price": "63.48",
+    "originalPrice": "76.18",
+    "qtyInStock": 59,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-334.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1599,
+    "isDefault": false
+  },
+  {
+    "productId": 168,
+    "sku": "AMZ-16-62-P168-V1",
+    "price": "51.98",
+    "originalPrice": "62.38",
+    "qtyInStock": 53,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-335.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1496,
+    "isDefault": true
+  },
+  {
+    "productId": 168,
+    "sku": "AMZ-16-62-P168-V2",
+    "price": "70.48",
+    "originalPrice": null,
+    "qtyInStock": 70,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-336.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1636,
+    "isDefault": false
+  },
+  {
+    "productId": 169,
+    "sku": "AMZ-17-63-P169-V1",
+    "price": "58.98",
+    "originalPrice": null,
+    "qtyInStock": 64,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-337.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1533,
+    "isDefault": true
+  },
+  {
+    "productId": 169,
+    "sku": "AMZ-17-63-P169-V2",
+    "price": "77.48",
+    "originalPrice": null,
+    "qtyInStock": 81,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-338.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1673,
+    "isDefault": false
+  },
+  {
+    "productId": 170,
+    "sku": "AMZ-17-63-P170-V1",
+    "price": "65.98",
+    "originalPrice": null,
+    "qtyInStock": 75,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-339.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1570,
+    "isDefault": true
+  },
+  {
+    "productId": 170,
+    "sku": "AMZ-17-63-P170-V2",
+    "price": "84.48",
+    "originalPrice": "101.38",
+    "qtyInStock": 92,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-340.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1710,
+    "isDefault": false
+  },
+  {
+    "productId": 171,
+    "sku": "AMZ-17-63-P171-V1",
+    "price": "72.98",
+    "originalPrice": "87.58",
+    "qtyInStock": 86,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-341.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1607,
+    "isDefault": true
+  },
+  {
+    "productId": 171,
+    "sku": "AMZ-17-63-P171-V2",
+    "price": "91.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-342.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1747,
+    "isDefault": false
+  },
+  {
+    "productId": 172,
+    "sku": "AMZ-17-63-P172-V1",
+    "price": "79.98",
+    "originalPrice": null,
+    "qtyInStock": 97,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-343.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1644,
+    "isDefault": true
+  },
+  {
+    "productId": 172,
+    "sku": "AMZ-17-63-P172-V2",
+    "price": "98.48",
+    "originalPrice": null,
+    "qtyInStock": 114,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-344.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1784,
+    "isDefault": false
+  },
+  {
+    "productId": 173,
+    "sku": "AMZ-17-64-P173-V1",
+    "price": "86.98",
+    "originalPrice": null,
+    "qtyInStock": 108,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-345.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1681,
+    "isDefault": true
+  },
+  {
+    "productId": 173,
+    "sku": "AMZ-17-64-P173-V2",
+    "price": "105.48",
+    "originalPrice": "126.58",
+    "qtyInStock": 5,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-346.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1821,
+    "isDefault": false
+  },
+  {
+    "productId": 174,
+    "sku": "AMZ-17-64-P174-V1",
+    "price": "93.98",
+    "originalPrice": "112.78",
+    "qtyInStock": 119,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-347.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1718,
+    "isDefault": true
+  },
+  {
+    "productId": 174,
+    "sku": "AMZ-17-64-P174-V2",
+    "price": "112.48",
+    "originalPrice": null,
+    "qtyInStock": 16,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-348.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1858,
+    "isDefault": false
+  },
+  {
+    "productId": 175,
+    "sku": "AMZ-17-64-P175-V1",
+    "price": "100.98",
+    "originalPrice": null,
+    "qtyInStock": 10,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-349.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1755,
+    "isDefault": true
+  },
+  {
+    "productId": 175,
+    "sku": "AMZ-17-64-P175-V2",
+    "price": "119.48",
+    "originalPrice": null,
+    "qtyInStock": 27,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-350.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1895,
+    "isDefault": false
+  },
+  {
+    "productId": 176,
+    "sku": "AMZ-17-64-P176-V1",
+    "price": "107.98",
+    "originalPrice": null,
+    "qtyInStock": 21,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-351.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 1792,
+    "isDefault": true
+  },
+  {
+    "productId": 176,
+    "sku": "AMZ-17-64-P176-V2",
+    "price": "126.48",
+    "originalPrice": "151.78",
+    "qtyInStock": 38,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-352.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1932,
+    "isDefault": false
+  },
+  {
+    "productId": 177,
+    "sku": "AMZ-18-65-P177-V1",
+    "price": "114.98",
+    "originalPrice": "137.98",
+    "qtyInStock": 32,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-353.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 1829,
+    "isDefault": true
+  },
+  {
+    "productId": 177,
+    "sku": "AMZ-18-65-P177-V2",
+    "price": "133.48",
+    "originalPrice": null,
+    "qtyInStock": 49,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-354.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 1969,
+    "isDefault": false
+  },
+  {
+    "productId": 178,
+    "sku": "AMZ-18-65-P178-V1",
+    "price": "121.98",
+    "originalPrice": null,
+    "qtyInStock": 43,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-355.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 1866,
+    "isDefault": true
+  },
+  {
+    "productId": 178,
+    "sku": "AMZ-18-65-P178-V2",
+    "price": "140.48",
+    "originalPrice": null,
+    "qtyInStock": 60,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-356.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2006,
+    "isDefault": false
+  },
+  {
+    "productId": 179,
+    "sku": "AMZ-18-65-P179-V1",
+    "price": "128.98",
+    "originalPrice": null,
+    "qtyInStock": 54,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-357.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 1903,
+    "isDefault": true
+  },
+  {
+    "productId": 179,
+    "sku": "AMZ-18-65-P179-V2",
+    "price": "147.48",
+    "originalPrice": "176.98",
+    "qtyInStock": 71,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-358.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2043,
+    "isDefault": false
+  },
+  {
+    "productId": 180,
+    "sku": "AMZ-18-65-P180-V1",
+    "price": "135.98",
+    "originalPrice": "163.18",
+    "qtyInStock": 65,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-359.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 1940,
+    "isDefault": true
+  },
+  {
+    "productId": 180,
+    "sku": "AMZ-18-65-P180-V2",
+    "price": "154.48",
+    "originalPrice": null,
+    "qtyInStock": 82,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-360.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2080,
+    "isDefault": false
+  },
+  {
+    "productId": 181,
+    "sku": "AMZ-18-66-P181-V1",
+    "price": "142.98",
+    "originalPrice": null,
+    "qtyInStock": 76,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-361.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 1977,
+    "isDefault": true
+  },
+  {
+    "productId": 181,
+    "sku": "AMZ-18-66-P181-V2",
+    "price": "161.48",
+    "originalPrice": null,
+    "qtyInStock": 93,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-362.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2117,
+    "isDefault": false
+  },
+  {
+    "productId": 182,
+    "sku": "AMZ-18-66-P182-V1",
+    "price": "149.98",
+    "originalPrice": null,
+    "qtyInStock": 87,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-363.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2014,
+    "isDefault": true
+  },
+  {
+    "productId": 182,
+    "sku": "AMZ-18-66-P182-V2",
+    "price": "168.48",
+    "originalPrice": "202.18",
+    "qtyInStock": 104,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-364.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2154,
+    "isDefault": false
+  },
+  {
+    "productId": 183,
+    "sku": "AMZ-18-66-P183-V1",
+    "price": "156.98",
+    "originalPrice": "188.38",
+    "qtyInStock": 98,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-365.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2051,
+    "isDefault": true
+  },
+  {
+    "productId": 183,
+    "sku": "AMZ-18-66-P183-V2",
+    "price": "175.48",
+    "originalPrice": null,
+    "qtyInStock": 115,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-366.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2191,
+    "isDefault": false
+  },
+  {
+    "productId": 184,
+    "sku": "AMZ-18-66-P184-V1",
+    "price": "163.98",
+    "originalPrice": null,
+    "qtyInStock": 109,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-367.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2088,
+    "isDefault": true
+  },
+  {
+    "productId": 184,
+    "sku": "AMZ-18-66-P184-V2",
+    "price": "182.48",
+    "originalPrice": null,
+    "qtyInStock": 6,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-368.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2228,
+    "isDefault": false
+  },
+  {
+    "productId": 185,
+    "sku": "AMZ-19-67-P185-V1",
+    "price": "170.98",
+    "originalPrice": null,
+    "qtyInStock": 120,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-369.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 2125,
+    "isDefault": true
+  },
+  {
+    "productId": 185,
+    "sku": "AMZ-19-67-P185-V2",
+    "price": "189.48",
+    "originalPrice": "227.38",
+    "qtyInStock": 17,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-370.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2265,
+    "isDefault": false
+  },
+  {
+    "productId": 186,
+    "sku": "AMZ-19-67-P186-V1",
+    "price": "177.98",
+    "originalPrice": "213.58",
+    "qtyInStock": 11,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-371.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 2162,
+    "isDefault": true
+  },
+  {
+    "productId": 186,
+    "sku": "AMZ-19-67-P186-V2",
+    "price": "196.48",
+    "originalPrice": null,
+    "qtyInStock": 28,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-372.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2302,
+    "isDefault": false
+  },
+  {
+    "productId": 187,
+    "sku": "AMZ-19-67-P187-V1",
+    "price": "184.98",
+    "originalPrice": null,
+    "qtyInStock": 22,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-373.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 2199,
+    "isDefault": true
+  },
+  {
+    "productId": 187,
+    "sku": "AMZ-19-67-P187-V2",
+    "price": "203.48",
+    "originalPrice": null,
+    "qtyInStock": 39,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-374.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2339,
+    "isDefault": false
+  },
+  {
+    "productId": 188,
+    "sku": "AMZ-19-67-P188-V1",
+    "price": "191.98",
+    "originalPrice": null,
+    "qtyInStock": 33,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-375.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2236,
+    "isDefault": true
+  },
+  {
+    "productId": 188,
+    "sku": "AMZ-19-67-P188-V2",
+    "price": "210.48",
+    "originalPrice": "252.58",
+    "qtyInStock": 50,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-376.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2376,
+    "isDefault": false
+  },
+  {
+    "productId": 189,
+    "sku": "AMZ-19-68-P189-V1",
+    "price": "198.98",
+    "originalPrice": "238.78",
+    "qtyInStock": 44,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-377.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 2273,
+    "isDefault": true
+  },
+  {
+    "productId": 189,
+    "sku": "AMZ-19-68-P189-V2",
+    "price": "217.48",
+    "originalPrice": null,
+    "qtyInStock": 61,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-378.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2413,
+    "isDefault": false
+  },
+  {
+    "productId": 190,
+    "sku": "AMZ-19-68-P190-V1",
+    "price": "205.98",
+    "originalPrice": null,
+    "qtyInStock": 55,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-379.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 2310,
+    "isDefault": true
+  },
+  {
+    "productId": 190,
+    "sku": "AMZ-19-68-P190-V2",
+    "price": "224.48",
+    "originalPrice": null,
+    "qtyInStock": 0,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-380.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 2450,
+    "isDefault": false
+  },
+  {
+    "productId": 191,
+    "sku": "AMZ-19-68-P191-V1",
+    "price": "212.98",
+    "originalPrice": null,
+    "qtyInStock": 66,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-381.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 2347,
+    "isDefault": true
+  },
+  {
+    "productId": 191,
+    "sku": "AMZ-19-68-P191-V2",
+    "price": "231.48",
+    "originalPrice": "277.78",
+    "qtyInStock": 83,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-382.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 87,
+    "isDefault": false
+  },
+  {
+    "productId": 192,
+    "sku": "AMZ-19-68-P192-V1",
+    "price": "219.98",
+    "originalPrice": "263.98",
+    "qtyInStock": 77,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-383.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 2384,
+    "isDefault": true
+  },
+  {
+    "productId": 192,
+    "sku": "AMZ-19-68-P192-V2",
+    "price": "238.48",
+    "originalPrice": null,
+    "qtyInStock": 94,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-384.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 124,
+    "isDefault": false
+  },
+  {
+    "productId": 193,
+    "sku": "AMZ-20-69-P193-V1",
+    "price": "226.98",
+    "originalPrice": null,
+    "qtyInStock": 88,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-385.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 2421,
+    "isDefault": true
+  },
+  {
+    "productId": 193,
+    "sku": "AMZ-20-69-P193-V2",
+    "price": "245.48",
+    "originalPrice": null,
+    "qtyInStock": 105,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-386.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 161,
+    "isDefault": false
+  },
+  {
+    "productId": 194,
+    "sku": "AMZ-20-69-P194-V1",
+    "price": "233.98",
+    "originalPrice": null,
+    "qtyInStock": 99,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-387.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 2458,
+    "isDefault": true
+  },
+  {
+    "productId": 194,
+    "sku": "AMZ-20-69-P194-V2",
+    "price": "252.48",
+    "originalPrice": "302.98",
+    "qtyInStock": 116,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-388.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 198,
+    "isDefault": false
+  },
+  {
+    "productId": 195,
+    "sku": "AMZ-20-69-P195-V1",
+    "price": "240.98",
+    "originalPrice": "289.18",
+    "qtyInStock": 110,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-389.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "Single"
+    },
+    "weightGrams": 95,
+    "isDefault": true
+  },
+  {
+    "productId": 195,
+    "sku": "AMZ-20-69-P195-V2",
+    "price": "259.48",
+    "originalPrice": null,
+    "qtyInStock": 7,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-390.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 235,
+    "isDefault": false
+  },
+  {
+    "productId": 196,
+    "sku": "AMZ-20-69-P196-V1",
+    "price": "247.98",
+    "originalPrice": null,
+    "qtyInStock": 121,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-391.jpg",
+    "attributes": {
+      "color": "slate_gray",
+      "packSize": "Single"
+    },
+    "weightGrams": 132,
+    "isDefault": true
+  },
+  {
+    "productId": 196,
+    "sku": "AMZ-20-69-P196-V2",
+    "price": "266.48",
+    "originalPrice": null,
+    "qtyInStock": 18,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-392.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 272,
+    "isDefault": false
+  },
+  {
+    "productId": 197,
+    "sku": "AMZ-20-70-P197-V1",
+    "price": "254.98",
+    "originalPrice": null,
+    "qtyInStock": 12,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-393.jpg",
+    "attributes": {
+      "color": "forest_green",
+      "packSize": "Single"
+    },
+    "weightGrams": 169,
+    "isDefault": true
+  },
+  {
+    "productId": 197,
+    "sku": "AMZ-20-70-P197-V2",
+    "price": "273.48",
+    "originalPrice": "328.18",
+    "qtyInStock": 29,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-394.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 309,
+    "isDefault": false
+  },
+  {
+    "productId": 198,
+    "sku": "AMZ-20-70-P198-V1",
+    "price": "261.98",
+    "originalPrice": "314.38",
+    "qtyInStock": 23,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-395.jpg",
+    "attributes": {
+      "color": "black",
+      "packSize": "Single"
+    },
+    "weightGrams": 206,
+    "isDefault": true
+  },
+  {
+    "productId": 198,
+    "sku": "AMZ-20-70-P198-V2",
+    "price": "280.48",
+    "originalPrice": null,
+    "qtyInStock": 40,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-396.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 346,
+    "isDefault": false
+  },
+  {
+    "productId": 199,
+    "sku": "AMZ-20-70-P199-V1",
+    "price": "268.98",
+    "originalPrice": null,
+    "qtyInStock": 34,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-397.jpg",
+    "attributes": {
+      "color": "white",
+      "packSize": "Single"
+    },
+    "weightGrams": 243,
+    "isDefault": true
+  },
+  {
+    "productId": 199,
+    "sku": "AMZ-20-70-P199-V2",
+    "price": "287.48",
+    "originalPrice": null,
+    "qtyInStock": 51,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-398.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 383,
+    "isDefault": false
+  },
+  {
+    "productId": 200,
+    "sku": "AMZ-20-70-P200-V1",
+    "price": "275.98",
+    "originalPrice": null,
+    "qtyInStock": 45,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-399.jpg",
+    "attributes": {
+      "color": "silver",
+      "packSize": "Single"
+    },
+    "weightGrams": 280,
+    "isDefault": true
+  },
+  {
+    "productId": 200,
+    "sku": "AMZ-20-70-P200-V2",
+    "price": "294.48",
+    "originalPrice": "353.38",
+    "qtyInStock": 62,
+    "productImage": "https://cdn.example.com/amazon-seed/items/item-400.jpg",
+    "attributes": {
+      "color": "navy",
+      "packSize": "2-Pack"
+    },
+    "weightGrams": 420,
+    "isDefault": false
+  }
+]

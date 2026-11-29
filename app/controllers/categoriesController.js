@@ -2,6 +2,7 @@ import { and, asc, eq, isNull } from 'drizzle-orm';
 import { db } from '../../database/db.js';
 import { categories } from '../models/index.js';
 import catchAsync from '../../utils/catchAsync.js';
+import AppError from '../../utils/appError.js';
 
 function makeSlug(value) {
   return String(value)
@@ -15,7 +16,14 @@ function parsePositiveInt(value) {
   const num = Number(value);
   return Number.isInteger(num) && num > 0 ? num : null;
 }
-
+const dataResponse = (res, statusCode, status, data, options = {}) => {
+  return res.status(statusCode).json({
+    status,
+    ...(options.message && { message: options.message }),
+    ...(Array.isArray(data) && { results: data.length }),
+    data,
+  });
+};
 // GET /api/categories
 const getAllCategories = catchAsync(
   async function getAllCategories(req, res, next) {
@@ -23,19 +31,17 @@ const getAllCategories = catchAsync(
 
     const rows = await db.query.categories.findMany({
       where: includeInactive ? undefined : eq(categories.isActive, true),
-      with: {
-        parent: true,
-        children: includeInactive
-          ? true
-          : { where: eq(categories.isActive, true) },
-      },
+      // with: {
+      //   parent: true,
+      //   children: includeInactive
+      //     ? true
+      //     : { where: eq(categories.isActive, true) },
+      // },
       orderBy: [asc(categories.id)],
     });
 
-    res.status(200).json({
-      status: 'success',
-      results: rows.length,
-      data: rows,
+    return dataResponse(res, 200, 'success', rows, {
+      message: 'Categories retrieved successfully.',
     });
   },
 );
@@ -60,10 +66,8 @@ const getMainCategories = catchAsync(
       orderBy: [asc(categories.categoryName)],
     });
 
-    res.status(200).json({
-      status: 'success',
-      results: rows.length,
-      data: rows,
+    return dataResponse(res, 200, 'success', rows, {
+      message: 'Main categories retrieved successfully.',
     });
   },
 );
@@ -73,10 +77,7 @@ const getSubCategoriesBasedOnMainCategories = catchAsync(
   async function getSubCategoriesBasedOnMainCategories(req, res, next) {
     const parentId = parsePositiveInt(req.params.id);
     if (!parentId) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'Invalid category id',
-      });
+      next(new AppError('Invalid category id.', 400));
     }
 
     const includeInactive = req.query.includeInactive === 'true';
@@ -88,16 +89,12 @@ const getSubCategoriesBasedOnMainCategories = catchAsync(
 
     const rows = await db.query.categories.findMany({
       where: and(...conditions),
-      with: {
-        parent: true,
-      },
+
       orderBy: [asc(categories.categoryName)],
     });
 
-    res.status(200).json({
-      status: 'success',
-      results: rows.length,
-      data: rows,
+    return dataResponse(res, 200, 'success', rows, {
+      message: 'Subcategories retrieved successfully.',
     });
   },
 );
@@ -107,10 +104,7 @@ const getCategoryById = catchAsync(
   async function getCategoryById(req, res, next) {
     const id = parsePositiveInt(req.params.id);
     if (!id) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'Invalid category id',
-      });
+      next(new AppError('Invalid category id.', 400));
     }
 
     const activeOnly = req.query.activeOnly === 'true';
@@ -126,15 +120,11 @@ const getCategoryById = catchAsync(
     });
 
     if (!category) {
-      return res.status(404).json({
-        status: 'fail',
-        message: 'Category not found',
-      });
+      next(new AppError('Category not found', 404));
     }
 
-    res.status(200).json({
-      status: 'success',
-      data: category,
+    return dataResponse(res, 200, 'success', category, {
+      message: 'Category retrieved successfully.',
     });
   },
 );
@@ -146,10 +136,7 @@ const getCategoryBySlug = catchAsync(
       .trim()
       .toLowerCase();
     if (!slug) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'Category slug is required',
-      });
+      next(new AppError('Category slug is required', 400));
     }
 
     const includeInactive = req.query.includeInactive === 'true';
@@ -170,15 +157,11 @@ const getCategoryBySlug = catchAsync(
     });
 
     if (!category) {
-      return res.status(404).json({
-        status: 'fail',
-        message: 'Category not found',
-      });
+      next(new AppError('Category not found', 404));
     }
 
-    res.status(200).json({
-      status: 'success',
-      data: category,
+    return dataResponse(res, 200, 'success', category, {
+      message: 'Category retrieved successfully.',
     });
   },
 );
@@ -191,10 +174,7 @@ const createCategory = catchAsync(
 
     const resolvedName = categoryName.trim();
     if (!resolvedName) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'categoryName is required',
-      });
+      next(new AppError('categoryName is required', 400));
     }
 
     const rawParentId = parentCategoryId ?? null;
@@ -202,10 +182,7 @@ const createCategory = catchAsync(
     if (rawParentId !== null && rawParentId !== '') {
       resolvedParentId = parsePositiveInt(rawParentId);
       if (!resolvedParentId) {
-        return res.status(400).json({
-          status: 'fail',
-          message: 'Invalid parentCategoryId',
-        });
+        next(new AppError('Invalid parentCategoryId', 400));
       }
 
       const [parentExists] = await db
@@ -215,19 +192,13 @@ const createCategory = catchAsync(
         .limit(1);
 
       if (!parentExists) {
-        return res.status(400).json({
-          status: 'fail',
-          message: 'Parent category does not exist',
-        });
+        next(new AppError('Parent category does not exist', 400));
       }
     }
 
     const resolvedSlug = makeSlug(slug || resolvedName);
     if (!resolvedSlug) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'Could not generate a valid slug',
-      });
+      next(new AppError('Could not generate a valid slug', 400));
     }
 
     const [created] = await db
@@ -241,9 +212,8 @@ const createCategory = catchAsync(
       })
       .returning();
 
-    res.status(201).json({
-      status: 'success',
-      data: created,
+    return dataResponse(res, 201, 'success', created, {
+      message: 'Category created successfully.',
     });
   },
 );
@@ -253,10 +223,7 @@ const updateCategory = catchAsync(
   async function updateCategory(req, res, next) {
     const id = parsePositiveInt(req.params.id);
     if (!id) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'Invalid category id',
-      });
+      next(new AppError('Invalid category id', 400));
     }
 
     const { categoryName, parentCategoryId, slug, description, isActive } =
@@ -270,10 +237,7 @@ const updateCategory = catchAsync(
     if (nextName !== undefined) {
       const trimmed = String(nextName).trim();
       if (!trimmed) {
-        return res.status(400).json({
-          status: 'fail',
-          message: 'categoryName cannot be empty',
-        });
+        next(new AppError('categoryName cannot be empty', 400));
       }
       updates.categoryName = trimmed;
       if (slug === undefined) {
@@ -284,10 +248,7 @@ const updateCategory = catchAsync(
     if (slug !== undefined) {
       const nextSlug = makeSlug(slug);
       if (!nextSlug) {
-        return res.status(400).json({
-          status: 'fail',
-          message: 'Invalid slug',
-        });
+        next(new AppError('Invalid slug', 400));
       }
       updates.slug = nextSlug;
     }
@@ -300,16 +261,10 @@ const updateCategory = catchAsync(
       } else {
         const parsedParent = parsePositiveInt(rawParent);
         if (!parsedParent) {
-          return res.status(400).json({
-            status: 'fail',
-            message: 'Invalid parentCategoryId',
-          });
+          next(new AppError('Invalid parentCategoryId', 400));
         }
         if (parsedParent === id) {
-          return res.status(400).json({
-            status: 'fail',
-            message: 'A category cannot be its own parent',
-          });
+          next(new AppError('A category cannot be its own parent', 400));
         }
 
         const [parentExists] = await db
@@ -319,10 +274,7 @@ const updateCategory = catchAsync(
           .limit(1);
 
         if (!parentExists) {
-          return res.status(400).json({
-            status: 'fail',
-            message: 'Parent category does not exist',
-          });
+          next(new AppError('', 400));
         }
 
         updates.parentCategoryId = parsedParent;
@@ -345,15 +297,11 @@ const updateCategory = catchAsync(
       .returning();
 
     if (!updated) {
-      return res.status(404).json({
-        status: 'fail',
-        message: 'Category not found',
-      });
+      next(new AppError('Category not found', 404));
     }
 
-    res.status(200).json({
-      status: 'success',
-      data: updated,
+    return dataResponse(res, 200, 'success', updated, {
+      message: 'Category updated successfully.',
     });
   },
 );
@@ -363,10 +311,7 @@ const deleteCategory = catchAsync(
   async function deleteCategory(req, res, next) {
     const id = parsePositiveInt(req.params.id);
     if (!id) {
-      return res.status(400).json({
-        status: 'fail',
-        message: 'Invalid category id',
-      });
+      next(new AppError('Invalid category id', 400));
     }
 
     const [deactivated] = await db
@@ -379,16 +324,11 @@ const deleteCategory = catchAsync(
       .returning();
 
     if (!deactivated) {
-      return res.status(404).json({
-        status: 'fail',
-        message: 'Category not found',
-      });
+      next(new AppError('Category not found', 404));
     }
 
-    res.status(200).json({
-      status: 'success',
-      message: 'Category deactivated',
-      data: deactivated,
+    return dataResponse(res, 200, 'success', deactivated, {
+      message: 'Category deactivated successfully.',
     });
   },
 );

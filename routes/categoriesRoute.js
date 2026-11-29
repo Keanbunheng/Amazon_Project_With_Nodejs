@@ -12,6 +12,17 @@ import {
 
 const router = express.Router();
 
+// Filtering
+router.route('/main').get(getMainCategories);
+router.route('/:id/subcategories').get(getSubCategoriesBasedOnMainCategories);
+router.route('/slug/:slug').get(getCategoryBySlug);
+
 router.route('/').get(getAllCategories).post(createCategory);
+
+router
+  .route('/:id')
+  .get(getCategoryById)
+  .patch(updateCategory)
+  .delete(deleteCategory);
 
 export default router;

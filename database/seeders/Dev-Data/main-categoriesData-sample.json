@@ -1,0 +1,142 @@
+[
+  {
+    "parentCategoryId": null,
+    "categoryName": "Electronics",
+    "slug": "electronics",
+    "description": "Consumer electronics, devices, home entertainment, and everyday tech gear",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Computers & Accessories",
+    "slug": "computers-accessories",
+    "description": "Laptops, desktops, monitors, storage drives, peripherals, and networking",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Smart Home",
+    "slug": "smart-home",
+    "description": "Connected lighting, smart speakers, security cameras, plugs, and home automation",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Home & Kitchen",
+    "slug": "home-kitchen",
+    "description": "Cookware, small appliances, bedding, organization, and household essentials",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Beauty & Personal Care",
+    "slug": "beauty-personal-care",
+    "description": "Skincare, haircare, grooming tools, cosmetics, and wellness essentials",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Sports & Outdoors",
+    "slug": "sports-outdoors",
+    "description": "Cycling, fitness equipment, camping gear, athletic apparel, and hydration",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Clothing, Shoes & Jewelry",
+    "slug": "clothing-shoes-jewelry",
+    "description": "Everyday apparel, footwear, outerwear, watches, and fine or fashion jewelry",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Automotive",
+    "slug": "automotive",
+    "description": "Car care, dash cams, floor mats, tire inflators, tools, and vehicle accessories",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Toys & Games",
+    "slug": "toys-games",
+    "description": "Building sets, board games, action figures, STEM kits, and outdoor play",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Books & Audible",
+    "slug": "books-audible",
+    "description": "Fiction, non-fiction, computer science, business, study guides, and reference",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Pet Supplies",
+    "slug": "pet-supplies",
+    "description": "Food, treats, collars, beds, grooming supplies, and toys for dogs and cats",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Health & Household",
+    "slug": "health-household",
+    "description": "Vitamins, first aid, cleaning supplies, laundry care, air filters, and paper goods",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Office Products",
+    "slug": "office-products",
+    "description": "Ergonomic chairs, standing desks, printers, notebooks, pens, and desk organizers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Video Games",
+    "slug": "video-games",
+    "description": "Consoles, controllers, headsets, gaming accessories, and physical game titles",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Musical Instruments & Pro Audio",
+    "slug": "musical-instruments-pro-audio",
+    "description": "Keyboards, guitars, studio microphones, audio interfaces, and headphones",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Tools & Home Improvement",
+    "slug": "tools-home-improvement",
+    "description": "Power drills, screwdrivers, work lights, hardware, smart locks, and paint supplies",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Baby & Toddler",
+    "slug": "baby-toddler",
+    "description": "Strollers, car seats, bottles, diapers, monitors, and developmental toys",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Grocery & Gourmet Food",
+    "slug": "grocery-gourmet-food",
+    "description": "Coffee, tea, snacks, pantry staples, oils, spices, and specialty foods",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Luggage & Travel Gear",
+    "slug": "luggage-travel-gear",
+    "description": "Carry-on suitcases, travel backpacks, packing cubes, adapters, and neck pillows",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": null,
+    "categoryName": "Camera & Photo",
+    "slug": "camera-photo",
+    "description": "Mirrorless cameras, lenses, tripods, gimbals, SD cards, and camera bags",
+    "isActive": true
+  }
+]

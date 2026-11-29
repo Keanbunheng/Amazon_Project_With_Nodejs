@@ -1,0 +1,362 @@
+{
+  "communities": {
+    "0": [
+      "package",
+      "package_author",
+      "package_bugs",
+      "package_bugs_url",
+      "package_dependencies",
+      "package_dependencies_bcryptjs",
+      "package_dependencies_drizzle_orm",
+      "package_dependencies_express_rate_limit",
+      "package_dependencies_express_xss_sanitizer",
+      "package_dependencies_helmet",
+      "package_dependencies_hpp",
+      "package_dependencies_jsonwebtoken",
+      "package_dependencies_mailtrap",
+      "package_dependencies_morgan",
+      "package_dependencies_node_pg_migrate",
+      "package_dependencies_nodemailer",
+      "package_dependencies_pg",
+      "package_dependencies_slugify",
+      "package_description",
+      "package_engines",
+      "package_engines_node",
+      "package_homepage",
+      "package_keywords",
+      "package_license",
+      "package_main",
+      "package_name",
+      "package_type",
+      "package_version",
+      "ref_bcryptjs",
+      "ref_express_rate_limit",
+      "ref_express_xss_sanitizer",
+      "ref_helmet",
+      "ref_hpp",
+      "ref_jsonwebtoken",
+      "ref_mailtrap",
+      "ref_morgan",
+      "ref_node_pg_migrate",
+      "ref_nodemailer",
+      "ref_pg",
+      "ref_slugify"
+    ],
+    "1": [
+      "package_devdependencies",
+      "package_devdependencies_cross_env",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_config_airbnb",
+      "package_devdependencies_eslint_config_prettier",
+      "package_devdependencies_eslint_plugin_import",
+      "package_devdependencies_eslint_plugin_jsx_a11y",
+      "package_devdependencies_eslint_plugin_n",
+      "package_devdependencies_eslint_plugin_node",
+      "package_devdependencies_eslint_plugin_prettier",
+      "package_devdependencies_eslint_plugin_react",
+      "package_devdependencies_eslint_plugin_react_hooks",
+      "package_devdependencies_nodemon",
+      "package_devdependencies_prettier",
+      "ref_cross_env",
+      "ref_eslint",
+      "ref_eslint_config_airbnb",
+      "ref_eslint_config_prettier",
+      "ref_eslint_plugin_import",
+      "ref_eslint_plugin_jsx_a11y",
+      "ref_eslint_plugin_n",
+      "ref_eslint_plugin_node",
+      "ref_eslint_plugin_prettier",
+      "ref_eslint_plugin_react",
+      "ref_eslint_plugin_react_hooks",
+      "ref_nodemon",
+      "ref_prettier"
+    ],
+    "2": [
+      "app",
+      "app_app",
+      "app_controllers_errorcontrollerhandler",
+      "app_controllers_errorcontrollerhandler_senderrordev",
+      "app_controllers_errorcontrollerhandler_senderrorprod",
+      "database_db",
+      "database_db_db",
+      "database_db_pool",
+      "package_dependencies_express",
+      "ref_express",
+      "routes_categoriesroute_router",
+      "routes_productitemroute",
+      "routes_productitemroute_router",
+      "routes_productsroute",
+      "routes_productsroute_router",
+      "server",
+      "server_server",
+      "utils_apperror"
+    ],
+    "3": [
+      "eslintrc_rules",
+      "eslintrc_rules_class_methods_use_this",
+      "eslintrc_rules_consistent_return",
+      "eslintrc_rules_eqeqeq",
+      "eslintrc_rules_func_names",
+      "eslintrc_rules_import_extensions",
+      "eslintrc_rules_no_console",
+      "eslintrc_rules_no_param_reassign",
+      "eslintrc_rules_no_process_exit",
+      "eslintrc_rules_no_return_await",
+      "eslintrc_rules_no_undef",
+      "eslintrc_rules_no_underscore_dangle",
+      "eslintrc_rules_no_unused_vars",
+      "eslintrc_rules_object_shorthand",
+      "eslintrc_rules_prefer_destructuring",
+      "eslintrc_rules_prettier_prettier",
+      "eslintrc_rules_spaced_comment"
+    ],
+    "4": [
+      "app_controllers_categoriescontroller",
+      "app_controllers_categoriescontroller_createcategory",
+      "app_controllers_categoriescontroller_dataresponse",
+      "app_controllers_categoriescontroller_deletecategory",
+      "app_controllers_categoriescontroller_getallcategories",
+      "app_controllers_categoriescontroller_getcategorybyid",
+      "app_controllers_categoriescontroller_getcategorybyslug",
+      "app_controllers_categoriescontroller_getmaincategories",
+      "app_controllers_categoriescontroller_getsubcategoriesbasedonmaincategories",
+      "app_controllers_categoriescontroller_makeslug",
+      "app_controllers_categoriescontroller_parsepositiveint",
+      "app_controllers_categoriescontroller_updatecategory",
+      "routes_categoriesroute",
+      "utils_apperror_apperror",
+      "utils_apperror_apperror_constructor",
+      "utils_catchasync"
+    ],
+    "5": [
+      "database_migrations_1795859902955_create_categories",
+      "database_migrations_1795859902955_create_categories_down",
+      "database_migrations_1795859902955_create_categories_shorthands",
+      "database_migrations_1795859902955_create_categories_up",
+      "database_migrations_1795859999537_create_products",
+      "database_migrations_1795859999537_create_products_down",
+      "database_migrations_1795859999537_create_products_shorthands",
+      "database_migrations_1795859999537_create_products_up",
+      "database_migrations_1795860021384_create_product_items",
+      "database_migrations_1795860021384_create_product_items_down",
+      "database_migrations_1795860021384_create_product_items_shorthands",
+      "database_migrations_1795860021384_create_product_items_up",
+      "node_pg_migrate"
+    ],
+    "6": [
+      "eslintrc",
+      "eslintrc_env",
+      "eslintrc_env_es2022",
+      "eslintrc_env_es6",
+      "eslintrc_env_node",
+      "eslintrc_extends",
+      "eslintrc_parseroptions",
+      "eslintrc_parseroptions_ecmaversion",
+      "eslintrc_parseroptions_sourcetype",
+      "eslintrc_plugins",
+      "ref_airbnb",
+      "ref_plugin_node_recommended",
+      "ref_plugin_prettier_recommended"
+    ],
+    "7": [
+      "app_models_categoriesmodel",
+      "app_models_categoriesmodel_categories",
+      "app_models_index",
+      "app_models_productitemmodel",
+      "app_models_productitemmodel_productitems",
+      "app_models_productsmodel",
+      "app_models_productsmodel_products",
+      "app_models_relations",
+      "app_models_relations_categoriesrelations",
+      "app_models_relations_productitemsrelations",
+      "app_models_relations_productsrelations",
+      "ref_drizzle_orm"
+    ],
+    "8": [
+      "database_migration_exec",
+      "database_migration_exec_args",
+      "database_migration_exec_binpath",
+      "database_migration_exec_migrationsdir",
+      "package_dependencies_dotenv",
+      "ref_dotenv",
+      "ref_node_child_process",
+      "ref_node_path",
+      "ref_node_process"
+    ],
+    "9": [
+      "package_scripts",
+      "package_scripts_migrate_create",
+      "package_scripts_migrate_db",
+      "package_scripts_start",
+      "package_scripts_start_prod"
+    ],
+    "10": [
+      "package_repository",
+      "package_repository_type",
+      "package_repository_url"
+    ],
+    "11": [
+      "app_controllers_factorycontroller"
+    ]
+  },
+  "cohesion": {
+    "0": 0.06538461538461539,
+    "1": 0.07407407407407407,
+    "2": 0.1568627450980392,
+    "3": 0.11764705882352941,
+    "4": 0.36666666666666664,
+    "5": 0.15384615384615385,
+    "6": 0.15384615384615385,
+    "7": 0.45454545454545453,
+    "8": 0.2222222222222222,
+    "9": 0.4,
+    "10": 0.6666666666666666,
+    "11": 1.0
+  },
+  "gods": [
+    {
+      "id": "eslintrc_rules",
+      "label": "rules",
+      "degree": 17
+    },
+    {
+      "id": "utils_apperror_apperror",
+      "label": "AppError",
+      "degree": 11
+    },
+    {
+      "id": "app_controllers_categoriescontroller_dataresponse",
+      "label": "dataResponse()",
+      "degree": 9
+    },
+    {
+      "id": "ref_drizzle_orm",
+      "label": "drizzle-orm",
+      "degree": 8
+    },
+    {
+      "id": "app_controllers_categoriescontroller_parsepositiveint",
+      "label": "parsePositiveInt()",
+      "degree": 6
+    },
+    {
+      "id": "ref_express",
+      "label": "express",
+      "degree": 6
+    },
+    {
+      "id": "app_controllers_categoriescontroller_createcategory",
+      "label": "createCategory",
+      "degree": 6
+    },
+    {
+      "id": "app_controllers_categoriescontroller_updatecategory",
+      "label": "updateCategory",
+      "degree": 6
+    },
+    {
+      "id": "app_controllers_categoriescontroller_deletecategory",
+      "label": "deleteCategory",
+      "degree": 5
+    },
+    {
+      "id": "app_controllers_categoriescontroller_getcategorybyid",
+      "label": "getCategoryById",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "createCategory",
+      "target": "AppError",
+      "source_files": [
+        "app/controllers/categoriesController.js",
+        "utils/appError.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "deleteCategory",
+      "target": "AppError",
+      "source_files": [
+        "app/controllers/categoriesController.js",
+        "utils/appError.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "getCategoryById",
+      "target": "AppError",
+      "source_files": [
+        "app/controllers/categoriesController.js",
+        "utils/appError.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "getCategoryBySlug",
+      "target": "AppError",
+      "source_files": [
+        "app/controllers/categoriesController.js",
+        "utils/appError.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "getSubCategoriesBasedOnMainCategories",
+      "target": "AppError",
+      "source_files": [
+        "app/controllers/categoriesController.js",
+        "utils/appError.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `drizzle-orm` connect `Community 7` to `Community 0`, `Community 2`, `Community 4`?",
+      "why": "High betweenness centrality (0.119) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended` to the rest of the system?",
+      "why": "3 weakly-connected nodes found - possible missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.06538461538461539 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `express` connect `Community 2` to `Community 0`, `Community 4`?",
+      "why": "High betweenness centrality (0.071) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07407407407407407 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `dotenv` connect `Community 8` to `Community 0`, `Community 2`?",
+      "why": "High betweenness centrality (0.069) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 3` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

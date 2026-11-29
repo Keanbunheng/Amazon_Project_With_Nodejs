@@ -25,13 +25,13 @@
 
 - Exports Models // Done
 - Controllers 
-  - Create FactoryController
-  - errorControllerHandler
-  - separateControllerTasks
+  - Create FactoryController 
+  - errorControllerHandler // Done (2026-11-29)
+  - separateControllerTasks ( Categories ) // Done
   - Import to let them able use when route required
     // END
 
-  + CategoriesController // Done but net yet test
+  + CategoriesController // Done and Tested (2026-11-29)
     - getAllCategories = GET /api/categories
     - getMainCategories = GET /api/categories/main
     - getSubCategoriesBasedOnMainCategories = {
@@ -50,4 +50,4 @@
     - updateCategory = PATCH /api/categories/3
     - deleteCategory = DELETE /api/categories/3
 
-    tmr we also need to work on the controller's rotue
+  // Generate Data Seeder // Done (2026-11-29)

@@ -1,7 +1,7 @@
 import express from 'express';
 import morgan from 'morgan';
 import AppError from './utils/appError.js';
-import globalErrorHandler from './app/controllers/errorControllerHandler.js';
+import globalErrorHandler from './app/controllers/errorControllerhandler.js';
 import categoriesRoute from './routes/categoriesRoute.js';
 import productsRoute from './routes/productsRoute.js';
 import productItemsRoute from './routes/productItemRoute.js';
@@ -13,7 +13,7 @@ app.use(express.urlencoded({ extended: true }));
 if (process.env.NODE_ENV === 'development') {
   app.use(morgan('dev'));
 }
-// app.use(express.static(`${__dirname}/public`));
+app.use(express.static(`${import.meta.dirname}/public`));
 
 app.use(`/api/v${apiVersion}/categories`, categoriesRoute);
 app.use(`/api/v${apiVersion}/products`, productsRoute);

@@ -1,0 +1,352 @@
+[
+  {
+    "parentCategoryId": 1,
+    "categoryName": "Headphones & Earbuds",
+    "slug": "headphones-earbuds",
+    "description": "Over-ear headphones, wireless earbuds, and noise-cancelling audio",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 1,
+    "categoryName": "Television & Video",
+    "slug": "television-video",
+    "description": "4K smart TVs, streaming sticks, soundbars, and media players",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 1,
+    "categoryName": "Power Banks & Chargers",
+    "slug": "power-banks-chargers",
+    "description": "USB-C PD wall chargers, GaN adapters, cables, and portable battery packs",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 2,
+    "categoryName": "Laptops",
+    "slug": "laptops",
+    "description": "Ultrabooks, creator laptops, gaming notebooks, and productivity machines",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 2,
+    "categoryName": "Monitors",
+    "slug": "monitors",
+    "description": "IPS, ultrawide, high-refresh gaming, and USB-C external displays",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 2,
+    "categoryName": "Keyboards & Mice",
+    "slug": "keyboards-mice",
+    "description": "Mechanical keyboards, wireless mice, vertical/ergonomic mice, and desk mats",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 2,
+    "categoryName": "SSDs & External Storage",
+    "slug": "ssds-external-storage",
+    "description": "NVMe enclosures, portable SSDs, flash drives, and microSD cards",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 3,
+    "categoryName": "Smart Speakers & Displays",
+    "slug": "smart-speakers-displays",
+    "description": "Voice assistants and smart home control hubs",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 3,
+    "categoryName": "Security Cameras & Doorbells",
+    "slug": "security-cameras-doorbells",
+    "description": "Indoor/outdoor Wi-Fi cameras and smart video doorbells",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 4,
+    "categoryName": "Kitchen Appliances",
+    "slug": "kitchen-appliances",
+    "description": "Air fryers, electric kettles, blenders, and coffee makers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 4,
+    "categoryName": "Cookware & Bakeware",
+    "slug": "cookware-bakeware",
+    "description": "Non-stick skillets, stainless pots, Dutch ovens, and baking sheets",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 4,
+    "categoryName": "Home Organization",
+    "slug": "home-organization",
+    "description": "Storage bins, closet organizers, shelving units, and drawer dividers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 5,
+    "categoryName": "Skincare",
+    "slug": "skincare",
+    "description": "Cleansers, moisturizers, serums, and broad-spectrum sunscreens",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 5,
+    "categoryName": "Hair Care & Styling",
+    "slug": "hair-care-styling",
+    "description": "Shampoos, conditioners, hair dryers, and styling tools",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 5,
+    "categoryName": "Electric Shavers & Trimmers",
+    "slug": "electric-shavers-trimmers",
+    "description": "Beard trimmers, foil shavers, and electric toothbrushes",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 6,
+    "categoryName": "Cycling Gear",
+    "slug": "cycling-gear",
+    "description": "Bike lights, pumps, locks, helmets, and chain care essentials",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 6,
+    "categoryName": "Fitness & Strength",
+    "slug": "fitness-strength",
+    "description": "Resistance bands, dumbbells, yoga mats, and jump ropes",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 6,
+    "categoryName": "Camping & Hiking",
+    "slug": "camping-hiking",
+    "description": "Tents, sleeping pads, headlamps, and trekking gear",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 7,
+    "categoryName": "Men's Apparel",
+    "slug": "men-s-apparel",
+    "description": "T-shirts, hoodies, chinos, jackets, and everyday basics",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 7,
+    "categoryName": "Women's Apparel",
+    "slug": "women-s-apparel",
+    "description": "Tops, dresses, activewear, cardigans, and outerwear",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 7,
+    "categoryName": "Running & Casual Shoes",
+    "slug": "running-casual-shoes",
+    "description": "Lightweight trainers, walking sneakers, and slip-on shoes",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 8,
+    "categoryName": "Dash Cameras & Electronics",
+    "slug": "dash-cameras-electronics",
+    "description": "1080p/4K dash cams, car mounts, and portable jump starters",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 8,
+    "categoryName": "Car Care & Maintenance",
+    "slug": "car-care-maintenance",
+    "description": "Microfiber towels, interior cleaners, tire inflators, and wash kits",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 9,
+    "categoryName": "Building Sets & STEM",
+    "slug": "building-sets-stem",
+    "description": "Modular brick sets, robotics kits, and engineering puzzles",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 9,
+    "categoryName": "Board & Card Games",
+    "slug": "board-card-games",
+    "description": "Strategy board games, party card games, and family tabletop games",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 10,
+    "categoryName": "Computer Science & Programming",
+    "slug": "computer-science-programming",
+    "description": "Algorithms, systems design, databases, and software engineering books",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 10,
+    "categoryName": "Business & Productivity",
+    "slug": "business-productivity",
+    "description": "Management, habits, finance, and personal effectiveness titles",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 10,
+    "categoryName": "Science Fiction & Fantasy",
+    "slug": "science-fiction-fantasy",
+    "description": "Classic and modern speculative fiction novels and series",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 11,
+    "categoryName": "Dog Supplies",
+    "slug": "dog-supplies",
+    "description": "Harnesses, leashes, chew toys, slow feeders, and dog beds",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 11,
+    "categoryName": "Cat Supplies",
+    "slug": "cat-supplies",
+    "description": "Litter boxes, scratching posts, interactive toys, and cat trees",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 12,
+    "categoryName": "Vitamins & Supplements",
+    "slug": "vitamins-supplements",
+    "description": "Omega-3, vitamin D, magnesium, and daily multivitamins",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 12,
+    "categoryName": "Air Purifiers & Cleaning",
+    "slug": "air-purifiers-cleaning",
+    "description": "HEPA air purifiers, multi-surface cleaners, and eco detergents",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 13,
+    "categoryName": "Ergonomic Chairs & Desks",
+    "slug": "ergonomic-chairs-desks",
+    "description": "Mesh task chairs, monitor arms, footrests, and desk risers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 13,
+    "categoryName": "Notebooks & Writing",
+    "slug": "notebooks-writing",
+    "description": "Dot-grid journals, gel pens, highlighters, and planners",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 13,
+    "categoryName": "Desk Accessories & Cables",
+    "slug": "desk-accessories-cables",
+    "description": "Cable sleeves, laptop stands, document trays, and surge protectors",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 14,
+    "categoryName": "Gaming Controllers & Joysticks",
+    "slug": "gaming-controllers-joysticks",
+    "description": "Wireless gamepads, hall-effect controllers, and charging docks",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 14,
+    "categoryName": "Gaming Headsets",
+    "slug": "gaming-headsets",
+    "description": "Low-latency wireless and wired headsets with boom microphones",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 15,
+    "categoryName": "Studio Microphones & Interfaces",
+    "slug": "studio-microphones-interfaces",
+    "description": "USB/XLR condenser mics, dynamic mics, and audio interfaces",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 15,
+    "categoryName": "MIDI Controllers & Keyboards",
+    "slug": "midi-controllers-keyboards",
+    "description": "Compact MIDI keyboards, synth pads, and sustain pedals",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 16,
+    "categoryName": "Cordless Power Tools",
+    "slug": "cordless-power-tools",
+    "description": "Lithium-ion drill drivers, impact drivers, and rotary tools",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 16,
+    "categoryName": "Hand Tools & Precision Kits",
+    "slug": "hand-tools-precision-kits",
+    "description": "Ratchet sets, torque drivers, hex keys, and electronics repair kits",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 16,
+    "categoryName": "Work Lights & Measuring",
+    "slug": "work-lights-measuring",
+    "description": "LED work lights, laser distance measures, and digital calipers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 17,
+    "categoryName": "Feeding & Bottles",
+    "slug": "feeding-bottles",
+    "description": "Anti-colic baby bottles, bottle warmers, and silicone bibs",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 17,
+    "categoryName": "Baby Gear & Safety",
+    "slug": "baby-gear-safety",
+    "description": "Baby carriers, outlet covers, bath thermometers, and carriers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 18,
+    "categoryName": "Coffee & Tea",
+    "slug": "coffee-tea",
+    "description": "Whole-bean coffee, pour-over filters, matcha, and herbal teas",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 18,
+    "categoryName": "Pantry & Snacks",
+    "slug": "pantry-snacks",
+    "description": "Olive oil, nut butters, roasted nuts, and dark chocolate",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 19,
+    "categoryName": "Travel Backpacks & Carry-Ons",
+    "slug": "travel-backpacks-carry-ons",
+    "description": "Cabin backpacks, hard-shell spinners, and weekender bags",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 19,
+    "categoryName": "Travel Organizers & Adapters",
+    "slug": "travel-organizers-adapters",
+    "description": "Universal power adapters, packing cubes, and passport wallets",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 20,
+    "categoryName": "Tripods & Camera Gimbals",
+    "slug": "tripods-camera-gimbals",
+    "description": "Carbon/aluminum tripods, ball heads, and 3-axis stabilizers",
+    "isActive": true
+  },
+  {
+    "parentCategoryId": 20,
+    "categoryName": "Memory Cards & Camera Bags",
+    "slug": "memory-cards-camera-bags",
+    "description": "UHS-II SD cards, weather-sealed sling bags, and lens cloths",
+    "isActive": true
+  }
+]

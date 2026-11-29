@@ -1,0 +1,1602 @@
+[
+  {
+    "categoryId": 21,
+    "name": "Keychron Headphones Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Headphones Pro Gen 1 in Headphones & Earbuds \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-001.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 21,
+    "name": "ASUS Headphones Essential Series 102",
+    "brand": "ASUS",
+    "description": "ASUS Headphones Essential Series 102 in Headphones & Earbuds \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-002.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 21,
+    "name": "OXO Compact Headphones X4",
+    "brand": "OXO",
+    "description": "OXO Compact Headphones X4 in Headphones & Earbuds \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-003.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 21,
+    "name": "Hydro Flask Ultra Headphones Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Headphones Edition in Headphones & Earbuds \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-004.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 22,
+    "name": "Hydro Flask Television Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Television Pro Gen 1 in Television & Video \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-005.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 22,
+    "name": "LEGO Television Essential Series 106",
+    "brand": "LEGO",
+    "description": "LEGO Television Essential Series 106 in Television & Video \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-006.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 22,
+    "name": "Levoit Compact Television X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Television X4 in Television & Video \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-007.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 22,
+    "name": "Focusrite Ultra Television Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Television Edition in Television & Video \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-008.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 23,
+    "name": "Focusrite Power Banks Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Power Banks Pro Gen 1 in Power Banks & Chargers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-009.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 23,
+    "name": "Bellroy Power Banks Essential Series 110",
+    "brand": "Bellroy",
+    "description": "Bellroy Power Banks Essential Series 110 in Power Banks & Chargers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-010.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 23,
+    "name": "Spigen Compact Power Banks X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Power Banks X4 in Power Banks & Chargers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-011.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 23,
+    "name": "Keychron Ultra Power Banks Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Power Banks Edition in Power Banks & Chargers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-012.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 24,
+    "name": "Keychron Laptops Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Laptops Pro Gen 1 in Laptops \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-013.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 24,
+    "name": "ASUS Laptops Essential Series 114",
+    "brand": "ASUS",
+    "description": "ASUS Laptops Essential Series 114 in Laptops \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-014.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 24,
+    "name": "OXO Compact Laptops X4",
+    "brand": "OXO",
+    "description": "OXO Compact Laptops X4 in Laptops \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-015.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 24,
+    "name": "Hydro Flask Ultra Laptops Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Laptops Edition in Laptops \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-016.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 25,
+    "name": "Hydro Flask Monitors Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Monitors Pro Gen 1 in Monitors \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-017.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 25,
+    "name": "LEGO Monitors Essential Series 118",
+    "brand": "LEGO",
+    "description": "LEGO Monitors Essential Series 118 in Monitors \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-018.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 25,
+    "name": "Levoit Compact Monitors X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Monitors X4 in Monitors \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-019.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 25,
+    "name": "Focusrite Ultra Monitors Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Monitors Edition in Monitors \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-020.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 26,
+    "name": "Focusrite Keyboards Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Keyboards Pro Gen 1 in Keyboards & Mice \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-021.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 26,
+    "name": "Bellroy Keyboards Essential Series 122",
+    "brand": "Bellroy",
+    "description": "Bellroy Keyboards Essential Series 122 in Keyboards & Mice \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-022.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 26,
+    "name": "Spigen Compact Keyboards X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Keyboards X4 in Keyboards & Mice \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-023.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 26,
+    "name": "Keychron Ultra Keyboards Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Keyboards Edition in Keyboards & Mice \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-024.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 27,
+    "name": "Keychron SSDs Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron SSDs Pro Gen 1 in SSDs & External Storage \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-025.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 27,
+    "name": "ASUS SSDs Essential Series 126",
+    "brand": "ASUS",
+    "description": "ASUS SSDs Essential Series 126 in SSDs & External Storage \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-026.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 27,
+    "name": "OXO Compact SSDs X4",
+    "brand": "OXO",
+    "description": "OXO Compact SSDs X4 in SSDs & External Storage \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-027.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 27,
+    "name": "Hydro Flask Ultra SSDs Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra SSDs Edition in SSDs & External Storage \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-028.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 28,
+    "name": "Hydro Flask Smart Speakers Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Smart Speakers Pro Gen 1 in Smart Speakers & Displays \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-029.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 28,
+    "name": "LEGO Smart Speakers Essential Series 130",
+    "brand": "LEGO",
+    "description": "LEGO Smart Speakers Essential Series 130 in Smart Speakers & Displays \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-030.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 28,
+    "name": "Levoit Compact Smart Speakers X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Smart Speakers X4 in Smart Speakers & Displays \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-031.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 28,
+    "name": "Focusrite Ultra Smart Speakers Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Smart Speakers Edition in Smart Speakers & Displays \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-032.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 29,
+    "name": "Focusrite Security Cameras Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Security Cameras Pro Gen 1 in Security Cameras & Doorbells \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-033.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 29,
+    "name": "Bellroy Security Cameras Essential Series 134",
+    "brand": "Bellroy",
+    "description": "Bellroy Security Cameras Essential Series 134 in Security Cameras & Doorbells \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-034.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 29,
+    "name": "Spigen Compact Security Cameras X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Security Cameras X4 in Security Cameras & Doorbells \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-035.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 29,
+    "name": "Keychron Ultra Security Cameras Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Security Cameras Edition in Security Cameras & Doorbells \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-036.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 30,
+    "name": "Keychron Kitchen Appliances Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Kitchen Appliances Pro Gen 1 in Kitchen Appliances \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-037.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 30,
+    "name": "ASUS Kitchen Appliances Essential Series 138",
+    "brand": "ASUS",
+    "description": "ASUS Kitchen Appliances Essential Series 138 in Kitchen Appliances \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-038.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 30,
+    "name": "OXO Compact Kitchen Appliances X4",
+    "brand": "OXO",
+    "description": "OXO Compact Kitchen Appliances X4 in Kitchen Appliances \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-039.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 30,
+    "name": "Hydro Flask Ultra Kitchen Appliances Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Kitchen Appliances Edition in Kitchen Appliances \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-040.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 31,
+    "name": "Hydro Flask Cookware Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Cookware Pro Gen 1 in Cookware & Bakeware \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-041.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 31,
+    "name": "LEGO Cookware Essential Series 142",
+    "brand": "LEGO",
+    "description": "LEGO Cookware Essential Series 142 in Cookware & Bakeware \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-042.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 31,
+    "name": "Levoit Compact Cookware X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Cookware X4 in Cookware & Bakeware \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-043.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 31,
+    "name": "Focusrite Ultra Cookware Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Cookware Edition in Cookware & Bakeware \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-044.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 32,
+    "name": "Focusrite Home Organization Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Home Organization Pro Gen 1 in Home Organization \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-045.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 32,
+    "name": "Bellroy Home Organization Essential Series 146",
+    "brand": "Bellroy",
+    "description": "Bellroy Home Organization Essential Series 146 in Home Organization \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-046.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 32,
+    "name": "Spigen Compact Home Organization X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Home Organization X4 in Home Organization \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-047.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 32,
+    "name": "Keychron Ultra Home Organization Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Home Organization Edition in Home Organization \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-048.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 33,
+    "name": "Keychron Skincare Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Skincare Pro Gen 1 in Skincare \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-049.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 33,
+    "name": "ASUS Skincare Essential Series 150",
+    "brand": "ASUS",
+    "description": "ASUS Skincare Essential Series 150 in Skincare \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-050.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 33,
+    "name": "OXO Compact Skincare X4",
+    "brand": "OXO",
+    "description": "OXO Compact Skincare X4 in Skincare \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-051.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 33,
+    "name": "Hydro Flask Ultra Skincare Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Skincare Edition in Skincare \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-052.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 34,
+    "name": "Hydro Flask Hair Care Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Hair Care Pro Gen 1 in Hair Care & Styling \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-053.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 34,
+    "name": "LEGO Hair Care Essential Series 154",
+    "brand": "LEGO",
+    "description": "LEGO Hair Care Essential Series 154 in Hair Care & Styling \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-054.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 34,
+    "name": "Levoit Compact Hair Care X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Hair Care X4 in Hair Care & Styling \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-055.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 34,
+    "name": "Focusrite Ultra Hair Care Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Hair Care Edition in Hair Care & Styling \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-056.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 35,
+    "name": "Focusrite Electric Shavers Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Electric Shavers Pro Gen 1 in Electric Shavers & Trimmers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-057.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 35,
+    "name": "Bellroy Electric Shavers Essential Series 158",
+    "brand": "Bellroy",
+    "description": "Bellroy Electric Shavers Essential Series 158 in Electric Shavers & Trimmers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-058.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 35,
+    "name": "Spigen Compact Electric Shavers X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Electric Shavers X4 in Electric Shavers & Trimmers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-059.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 35,
+    "name": "Keychron Ultra Electric Shavers Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Electric Shavers Edition in Electric Shavers & Trimmers \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-060.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 36,
+    "name": "Keychron Cycling Gear Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Cycling Gear Pro Gen 1 in Cycling Gear \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-061.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 36,
+    "name": "ASUS Cycling Gear Essential Series 162",
+    "brand": "ASUS",
+    "description": "ASUS Cycling Gear Essential Series 162 in Cycling Gear \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-062.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 36,
+    "name": "OXO Compact Cycling Gear X4",
+    "brand": "OXO",
+    "description": "OXO Compact Cycling Gear X4 in Cycling Gear \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-063.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 36,
+    "name": "Hydro Flask Ultra Cycling Gear Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Cycling Gear Edition in Cycling Gear \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-064.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 37,
+    "name": "Hydro Flask Fitness Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Fitness Pro Gen 1 in Fitness & Strength \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-065.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 37,
+    "name": "LEGO Fitness Essential Series 166",
+    "brand": "LEGO",
+    "description": "LEGO Fitness Essential Series 166 in Fitness & Strength \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-066.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 37,
+    "name": "Levoit Compact Fitness X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Fitness X4 in Fitness & Strength \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-067.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 37,
+    "name": "Focusrite Ultra Fitness Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Fitness Edition in Fitness & Strength \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-068.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 38,
+    "name": "Focusrite Camping Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Camping Pro Gen 1 in Camping & Hiking \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-069.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 38,
+    "name": "Bellroy Camping Essential Series 170",
+    "brand": "Bellroy",
+    "description": "Bellroy Camping Essential Series 170 in Camping & Hiking \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-070.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 38,
+    "name": "Spigen Compact Camping X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Camping X4 in Camping & Hiking \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-071.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 38,
+    "name": "Keychron Ultra Camping Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Camping Edition in Camping & Hiking \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-072.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 39,
+    "name": "Keychron Men's Apparel Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Men's Apparel Pro Gen 1 in Men's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-073.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 39,
+    "name": "ASUS Men's Apparel Essential Series 174",
+    "brand": "ASUS",
+    "description": "ASUS Men's Apparel Essential Series 174 in Men's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-074.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 39,
+    "name": "OXO Compact Men's Apparel X4",
+    "brand": "OXO",
+    "description": "OXO Compact Men's Apparel X4 in Men's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-075.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 39,
+    "name": "Hydro Flask Ultra Men's Apparel Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Men's Apparel Edition in Men's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-076.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 40,
+    "name": "Hydro Flask Women's Apparel Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Women's Apparel Pro Gen 1 in Women's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-077.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 40,
+    "name": "LEGO Women's Apparel Essential Series 178",
+    "brand": "LEGO",
+    "description": "LEGO Women's Apparel Essential Series 178 in Women's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-078.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 40,
+    "name": "Levoit Compact Women's Apparel X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Women's Apparel X4 in Women's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-079.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 40,
+    "name": "Focusrite Ultra Women's Apparel Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Women's Apparel Edition in Women's Apparel \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-080.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 41,
+    "name": "Focusrite Running Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Running Pro Gen 1 in Running & Casual Shoes \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-081.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 41,
+    "name": "Bellroy Running Essential Series 182",
+    "brand": "Bellroy",
+    "description": "Bellroy Running Essential Series 182 in Running & Casual Shoes \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-082.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 41,
+    "name": "Spigen Compact Running X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Running X4 in Running & Casual Shoes \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-083.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 41,
+    "name": "Keychron Ultra Running Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Running Edition in Running & Casual Shoes \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-084.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 42,
+    "name": "Keychron Dash Cameras Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Dash Cameras Pro Gen 1 in Dash Cameras & Electronics \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-085.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 42,
+    "name": "ASUS Dash Cameras Essential Series 186",
+    "brand": "ASUS",
+    "description": "ASUS Dash Cameras Essential Series 186 in Dash Cameras & Electronics \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-086.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 42,
+    "name": "OXO Compact Dash Cameras X4",
+    "brand": "OXO",
+    "description": "OXO Compact Dash Cameras X4 in Dash Cameras & Electronics \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-087.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 42,
+    "name": "Hydro Flask Ultra Dash Cameras Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Dash Cameras Edition in Dash Cameras & Electronics \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-088.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 43,
+    "name": "Hydro Flask Car Care Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Car Care Pro Gen 1 in Car Care & Maintenance \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-089.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 43,
+    "name": "LEGO Car Care Essential Series 190",
+    "brand": "LEGO",
+    "description": "LEGO Car Care Essential Series 190 in Car Care & Maintenance \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-090.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 43,
+    "name": "Levoit Compact Car Care X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Car Care X4 in Car Care & Maintenance \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-091.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 43,
+    "name": "Focusrite Ultra Car Care Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Car Care Edition in Car Care & Maintenance \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-092.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 44,
+    "name": "Focusrite Building Sets Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Building Sets Pro Gen 1 in Building Sets & STEM \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-093.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 44,
+    "name": "Bellroy Building Sets Essential Series 194",
+    "brand": "Bellroy",
+    "description": "Bellroy Building Sets Essential Series 194 in Building Sets & STEM \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-094.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 44,
+    "name": "Spigen Compact Building Sets X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Building Sets X4 in Building Sets & STEM \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-095.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 44,
+    "name": "Keychron Ultra Building Sets Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Building Sets Edition in Building Sets & STEM \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-096.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 45,
+    "name": "Keychron Board Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Board Pro Gen 1 in Board & Card Games \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-097.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 45,
+    "name": "ASUS Board Essential Series 198",
+    "brand": "ASUS",
+    "description": "ASUS Board Essential Series 198 in Board & Card Games \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-098.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 45,
+    "name": "OXO Compact Board X4",
+    "brand": "OXO",
+    "description": "OXO Compact Board X4 in Board & Card Games \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-099.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 45,
+    "name": "Hydro Flask Ultra Board Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Board Edition in Board & Card Games \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-100.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 46,
+    "name": "Hydro Flask Computer Science Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Computer Science Pro Gen 1 in Computer Science & Programming \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-101.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 46,
+    "name": "LEGO Computer Science Essential Series 202",
+    "brand": "LEGO",
+    "description": "LEGO Computer Science Essential Series 202 in Computer Science & Programming \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-102.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 46,
+    "name": "Levoit Compact Computer Science X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Computer Science X4 in Computer Science & Programming \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-103.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 46,
+    "name": "Focusrite Ultra Computer Science Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Computer Science Edition in Computer Science & Programming \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-104.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 47,
+    "name": "Focusrite Business Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Business Pro Gen 1 in Business & Productivity \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-105.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 47,
+    "name": "Bellroy Business Essential Series 206",
+    "brand": "Bellroy",
+    "description": "Bellroy Business Essential Series 206 in Business & Productivity \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-106.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 47,
+    "name": "Spigen Compact Business X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Business X4 in Business & Productivity \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-107.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 47,
+    "name": "Keychron Ultra Business Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Business Edition in Business & Productivity \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-108.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 48,
+    "name": "Keychron Science Fiction Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Science Fiction Pro Gen 1 in Science Fiction & Fantasy \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-109.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 48,
+    "name": "ASUS Science Fiction Essential Series 210",
+    "brand": "ASUS",
+    "description": "ASUS Science Fiction Essential Series 210 in Science Fiction & Fantasy \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-110.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 48,
+    "name": "OXO Compact Science Fiction X4",
+    "brand": "OXO",
+    "description": "OXO Compact Science Fiction X4 in Science Fiction & Fantasy \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-111.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 48,
+    "name": "Hydro Flask Ultra Science Fiction Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Science Fiction Edition in Science Fiction & Fantasy \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-112.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 49,
+    "name": "Hydro Flask Dog Supplies Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Dog Supplies Pro Gen 1 in Dog Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-113.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 49,
+    "name": "LEGO Dog Supplies Essential Series 214",
+    "brand": "LEGO",
+    "description": "LEGO Dog Supplies Essential Series 214 in Dog Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-114.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 49,
+    "name": "Levoit Compact Dog Supplies X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Dog Supplies X4 in Dog Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-115.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 49,
+    "name": "Focusrite Ultra Dog Supplies Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Dog Supplies Edition in Dog Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-116.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 50,
+    "name": "Focusrite Cat Supplies Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Cat Supplies Pro Gen 1 in Cat Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-117.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 50,
+    "name": "Bellroy Cat Supplies Essential Series 218",
+    "brand": "Bellroy",
+    "description": "Bellroy Cat Supplies Essential Series 218 in Cat Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-118.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 50,
+    "name": "Spigen Compact Cat Supplies X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Cat Supplies X4 in Cat Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-119.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 50,
+    "name": "Keychron Ultra Cat Supplies Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Cat Supplies Edition in Cat Supplies \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-120.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 51,
+    "name": "Keychron Vitamins Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Vitamins Pro Gen 1 in Vitamins & Supplements \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-121.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 51,
+    "name": "ASUS Vitamins Essential Series 222",
+    "brand": "ASUS",
+    "description": "ASUS Vitamins Essential Series 222 in Vitamins & Supplements \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-122.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 51,
+    "name": "OXO Compact Vitamins X4",
+    "brand": "OXO",
+    "description": "OXO Compact Vitamins X4 in Vitamins & Supplements \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-123.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 51,
+    "name": "Hydro Flask Ultra Vitamins Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Vitamins Edition in Vitamins & Supplements \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-124.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 52,
+    "name": "Hydro Flask Air Purifiers Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Air Purifiers Pro Gen 1 in Air Purifiers & Cleaning \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-125.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 52,
+    "name": "LEGO Air Purifiers Essential Series 226",
+    "brand": "LEGO",
+    "description": "LEGO Air Purifiers Essential Series 226 in Air Purifiers & Cleaning \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-126.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 52,
+    "name": "Levoit Compact Air Purifiers X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Air Purifiers X4 in Air Purifiers & Cleaning \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-127.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 52,
+    "name": "Focusrite Ultra Air Purifiers Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Air Purifiers Edition in Air Purifiers & Cleaning \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-128.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 53,
+    "name": "Focusrite Ergonomic Chairs Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Ergonomic Chairs Pro Gen 1 in Ergonomic Chairs & Desks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-129.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 53,
+    "name": "Bellroy Ergonomic Chairs Essential Series 230",
+    "brand": "Bellroy",
+    "description": "Bellroy Ergonomic Chairs Essential Series 230 in Ergonomic Chairs & Desks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-130.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 53,
+    "name": "Spigen Compact Ergonomic Chairs X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Ergonomic Chairs X4 in Ergonomic Chairs & Desks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-131.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 53,
+    "name": "Keychron Ultra Ergonomic Chairs Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Ergonomic Chairs Edition in Ergonomic Chairs & Desks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-132.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 54,
+    "name": "Keychron Notebooks Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Notebooks Pro Gen 1 in Notebooks & Writing \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-133.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 54,
+    "name": "ASUS Notebooks Essential Series 234",
+    "brand": "ASUS",
+    "description": "ASUS Notebooks Essential Series 234 in Notebooks & Writing \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-134.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 54,
+    "name": "OXO Compact Notebooks X4",
+    "brand": "OXO",
+    "description": "OXO Compact Notebooks X4 in Notebooks & Writing \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-135.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 54,
+    "name": "Hydro Flask Ultra Notebooks Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Notebooks Edition in Notebooks & Writing \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-136.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 55,
+    "name": "Hydro Flask Desk Accessories Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Desk Accessories Pro Gen 1 in Desk Accessories & Cables \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-137.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 55,
+    "name": "LEGO Desk Accessories Essential Series 238",
+    "brand": "LEGO",
+    "description": "LEGO Desk Accessories Essential Series 238 in Desk Accessories & Cables \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-138.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 55,
+    "name": "Levoit Compact Desk Accessories X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Desk Accessories X4 in Desk Accessories & Cables \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-139.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 55,
+    "name": "Focusrite Ultra Desk Accessories Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Desk Accessories Edition in Desk Accessories & Cables \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-140.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 56,
+    "name": "Focusrite Gaming Controllers Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Gaming Controllers Pro Gen 1 in Gaming Controllers & Joysticks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-141.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 56,
+    "name": "Bellroy Gaming Controllers Essential Series 242",
+    "brand": "Bellroy",
+    "description": "Bellroy Gaming Controllers Essential Series 242 in Gaming Controllers & Joysticks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-142.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 56,
+    "name": "Spigen Compact Gaming Controllers X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Gaming Controllers X4 in Gaming Controllers & Joysticks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-143.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 56,
+    "name": "Keychron Ultra Gaming Controllers Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Gaming Controllers Edition in Gaming Controllers & Joysticks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-144.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 57,
+    "name": "Keychron Gaming Headsets Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Gaming Headsets Pro Gen 1 in Gaming Headsets \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-145.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 57,
+    "name": "ASUS Gaming Headsets Essential Series 246",
+    "brand": "ASUS",
+    "description": "ASUS Gaming Headsets Essential Series 246 in Gaming Headsets \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-146.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 57,
+    "name": "OXO Compact Gaming Headsets X4",
+    "brand": "OXO",
+    "description": "OXO Compact Gaming Headsets X4 in Gaming Headsets \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-147.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 57,
+    "name": "Hydro Flask Ultra Gaming Headsets Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Gaming Headsets Edition in Gaming Headsets \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-148.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 58,
+    "name": "Hydro Flask Studio Microphones Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Studio Microphones Pro Gen 1 in Studio Microphones & Interfaces \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-149.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 58,
+    "name": "LEGO Studio Microphones Essential Series 250",
+    "brand": "LEGO",
+    "description": "LEGO Studio Microphones Essential Series 250 in Studio Microphones & Interfaces \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-150.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 58,
+    "name": "Levoit Compact Studio Microphones X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Studio Microphones X4 in Studio Microphones & Interfaces \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-151.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 58,
+    "name": "Focusrite Ultra Studio Microphones Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Studio Microphones Edition in Studio Microphones & Interfaces \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-152.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 59,
+    "name": "Focusrite MIDI Controllers Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite MIDI Controllers Pro Gen 1 in MIDI Controllers & Keyboards \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-153.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 59,
+    "name": "Bellroy MIDI Controllers Essential Series 254",
+    "brand": "Bellroy",
+    "description": "Bellroy MIDI Controllers Essential Series 254 in MIDI Controllers & Keyboards \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-154.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 59,
+    "name": "Spigen Compact MIDI Controllers X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact MIDI Controllers X4 in MIDI Controllers & Keyboards \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-155.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 59,
+    "name": "Keychron Ultra MIDI Controllers Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra MIDI Controllers Edition in MIDI Controllers & Keyboards \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-156.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 60,
+    "name": "Keychron Cordless Power Tools Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Cordless Power Tools Pro Gen 1 in Cordless Power Tools \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-157.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 60,
+    "name": "ASUS Cordless Power Tools Essential Series 258",
+    "brand": "ASUS",
+    "description": "ASUS Cordless Power Tools Essential Series 258 in Cordless Power Tools \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-158.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 60,
+    "name": "OXO Compact Cordless Power Tools X4",
+    "brand": "OXO",
+    "description": "OXO Compact Cordless Power Tools X4 in Cordless Power Tools \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-159.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 60,
+    "name": "Hydro Flask Ultra Cordless Power Tools Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Cordless Power Tools Edition in Cordless Power Tools \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-160.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 61,
+    "name": "Hydro Flask Hand Tools Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Hand Tools Pro Gen 1 in Hand Tools & Precision Kits \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-161.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 61,
+    "name": "LEGO Hand Tools Essential Series 262",
+    "brand": "LEGO",
+    "description": "LEGO Hand Tools Essential Series 262 in Hand Tools & Precision Kits \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-162.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 61,
+    "name": "Levoit Compact Hand Tools X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Hand Tools X4 in Hand Tools & Precision Kits \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-163.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 61,
+    "name": "Focusrite Ultra Hand Tools Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Hand Tools Edition in Hand Tools & Precision Kits \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-164.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 62,
+    "name": "Focusrite Work Lights Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Work Lights Pro Gen 1 in Work Lights & Measuring \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-165.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 62,
+    "name": "Bellroy Work Lights Essential Series 266",
+    "brand": "Bellroy",
+    "description": "Bellroy Work Lights Essential Series 266 in Work Lights & Measuring \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-166.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 62,
+    "name": "Spigen Compact Work Lights X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Work Lights X4 in Work Lights & Measuring \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-167.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 62,
+    "name": "Keychron Ultra Work Lights Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Work Lights Edition in Work Lights & Measuring \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-168.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 63,
+    "name": "Keychron Feeding Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Feeding Pro Gen 1 in Feeding & Bottles \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-169.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 63,
+    "name": "ASUS Feeding Essential Series 270",
+    "brand": "ASUS",
+    "description": "ASUS Feeding Essential Series 270 in Feeding & Bottles \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-170.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 63,
+    "name": "OXO Compact Feeding X4",
+    "brand": "OXO",
+    "description": "OXO Compact Feeding X4 in Feeding & Bottles \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-171.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 63,
+    "name": "Hydro Flask Ultra Feeding Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Feeding Edition in Feeding & Bottles \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-172.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 64,
+    "name": "Hydro Flask Baby Gear Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Baby Gear Pro Gen 1 in Baby Gear & Safety \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-173.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 64,
+    "name": "LEGO Baby Gear Essential Series 274",
+    "brand": "LEGO",
+    "description": "LEGO Baby Gear Essential Series 274 in Baby Gear & Safety \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-174.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 64,
+    "name": "Levoit Compact Baby Gear X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Baby Gear X4 in Baby Gear & Safety \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-175.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 64,
+    "name": "Focusrite Ultra Baby Gear Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Baby Gear Edition in Baby Gear & Safety \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-176.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 65,
+    "name": "Focusrite Coffee Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Coffee Pro Gen 1 in Coffee & Tea \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-177.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 65,
+    "name": "Bellroy Coffee Essential Series 278",
+    "brand": "Bellroy",
+    "description": "Bellroy Coffee Essential Series 278 in Coffee & Tea \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-178.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 65,
+    "name": "Spigen Compact Coffee X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Coffee X4 in Coffee & Tea \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-179.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 65,
+    "name": "Keychron Ultra Coffee Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Coffee Edition in Coffee & Tea \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-180.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 66,
+    "name": "Keychron Pantry Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Pantry Pro Gen 1 in Pantry & Snacks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-181.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 66,
+    "name": "ASUS Pantry Essential Series 282",
+    "brand": "ASUS",
+    "description": "ASUS Pantry Essential Series 282 in Pantry & Snacks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-182.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 66,
+    "name": "OXO Compact Pantry X4",
+    "brand": "OXO",
+    "description": "OXO Compact Pantry X4 in Pantry & Snacks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-183.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 66,
+    "name": "Hydro Flask Ultra Pantry Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Pantry Edition in Pantry & Snacks \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-184.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 67,
+    "name": "Hydro Flask Travel Backpacks Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Travel Backpacks Pro Gen 1 in Travel Backpacks & Carry-Ons \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-185.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 67,
+    "name": "LEGO Travel Backpacks Essential Series 286",
+    "brand": "LEGO",
+    "description": "LEGO Travel Backpacks Essential Series 286 in Travel Backpacks & Carry-Ons \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-186.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 67,
+    "name": "Levoit Compact Travel Backpacks X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Travel Backpacks X4 in Travel Backpacks & Carry-Ons \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-187.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 67,
+    "name": "Focusrite Ultra Travel Backpacks Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Travel Backpacks Edition in Travel Backpacks & Carry-Ons \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-188.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 68,
+    "name": "Focusrite Travel Organizers Pro Gen 1",
+    "brand": "Focusrite",
+    "description": "Focusrite Travel Organizers Pro Gen 1 in Travel Organizers & Adapters \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-189.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 68,
+    "name": "Bellroy Travel Organizers Essential Series 290",
+    "brand": "Bellroy",
+    "description": "Bellroy Travel Organizers Essential Series 290 in Travel Organizers & Adapters \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-190.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 68,
+    "name": "Spigen Compact Travel Organizers X4",
+    "brand": "Spigen",
+    "description": "Spigen Compact Travel Organizers X4 in Travel Organizers & Adapters \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-191.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 68,
+    "name": "Keychron Ultra Travel Organizers Edition",
+    "brand": "Keychron",
+    "description": "Keychron Ultra Travel Organizers Edition in Travel Organizers & Adapters \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-192.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 69,
+    "name": "Keychron Tripods Pro Gen 1",
+    "brand": "Keychron",
+    "description": "Keychron Tripods Pro Gen 1 in Tripods & Camera Gimbals \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-193.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 69,
+    "name": "ASUS Tripods Essential Series 294",
+    "brand": "ASUS",
+    "description": "ASUS Tripods Essential Series 294 in Tripods & Camera Gimbals \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-194.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 69,
+    "name": "OXO Compact Tripods X4",
+    "brand": "OXO",
+    "description": "OXO Compact Tripods X4 in Tripods & Camera Gimbals \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-195.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 69,
+    "name": "Hydro Flask Ultra Tripods Edition",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Ultra Tripods Edition in Tripods & Camera Gimbals \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-196.jpg",
+    "status": "draft"
+  },
+  {
+    "categoryId": 70,
+    "name": "Hydro Flask Memory Cards Pro Gen 1",
+    "brand": "Hydro Flask",
+    "description": "Hydro Flask Memory Cards Pro Gen 1 in Memory Cards & Camera Bags \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-197.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 70,
+    "name": "LEGO Memory Cards Essential Series 298",
+    "brand": "LEGO",
+    "description": "LEGO Memory Cards Essential Series 298 in Memory Cards & Camera Bags \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-198.jpg",
+    "status": "archived"
+  },
+  {
+    "categoryId": 70,
+    "name": "Levoit Compact Memory Cards X4",
+    "brand": "Levoit",
+    "description": "Levoit Compact Memory Cards X4 in Memory Cards & Camera Bags \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-199.jpg",
+    "status": "active"
+  },
+  {
+    "categoryId": 70,
+    "name": "Focusrite Ultra Memory Cards Edition",
+    "brand": "Focusrite",
+    "description": "Focusrite Ultra Memory Cards Edition in Memory Cards & Camera Bags \u2014 engineered for reliable daily performance, durability, and everyday value.",
+    "productImage": "https://cdn.example.com/amazon-seed/products/prod-200.jpg",
+    "status": "active"
+  }
+]

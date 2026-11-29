@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-11-29
 
-This file is a durable working summary of the repository. It was created from a read-only scan because the `graphify` command is not currently available in PATH.
+This file is a durable working summary of the repository. A code graph is available in `graphify-out/graph.json` and is refreshed with Graphify after code changes.
 
 ## Project purpose
 
@@ -31,7 +31,7 @@ server.js
 - `app/controllers/`: request handlers and error handling.
 - `routes/`: Express routers.
 - `database/migrations/`: PostgreSQL schema migrations managed by `node-pg-migrate`.
-- `database/seeders/`: intended location for seed-data documentation or scripts.
+- `database/seeders/`: relational development-data seeder and JSON seed datasets.
 - `utils/`: reusable error and async-handler utilities.
 - `project_architechture/`: Draw.io database diagram and API design notes.
 - `activity_to_do_list/`: personal implementation plan and progress tracker.
@@ -72,12 +72,17 @@ Foreign-key behavior:
 
 The controller now intentionally has no local `try/catch` blocks. Rejected promises are forwarded by `utils/catchAsync.js` to the global error middleware.
 
-The category router currently registers only:
+The category router registers the collection, main-category, subcategory, slug lookup, ID lookup, create, update, and soft-delete endpoints.
 
-- `GET /api/v1/categories`
-- `POST /api/v1/categories`
+## Change log — 2026-11-29
 
-The remaining category handlers are implemented and exported but still need route registration.
+- Completed category route registration for main categories, subcategories, slug lookup, ID lookup, update, and soft delete.
+- Standardized category success responses through `dataResponse`, including an optional success message and list result count.
+- Consolidated category operational errors through `AppError` and the shared error middleware.
+- Added database startup connectivity checking and idle-client error handling; enabled static-file serving and corrected the global-error-handler import casing.
+- Added a development database seeder that imports or clears relational category, product, and product-item data inside transactions. It remaps source IDs so foreign-key relationships remain valid.
+- Added development seed datasets: 20 main categories, 50 subcategories, 200 products, and 400 product items.
+- Updated the backend implementation activity tracker.
 
 ## Product feature status
 
@@ -93,13 +98,12 @@ The remaining category handlers are implemented and exported but still need rout
 
 ## Known follow-up items
 
-1. Register all implemented category handlers in `categoriesRoute.js`.
-2. Implement product controllers and routes.
-3. Implement product-item controllers and routes.
-4. Add seed data and document the seeding process.
+1. Implement product controllers and routes.
+2. Implement product-item controllers and routes.
+3. Add automated API tests for the completed category routes and seeder workflow.
+4. Document the seeding commands and API endpoints.
 5. Review the production error handler for duplicate responses and consistent behavior outside development/production modes.
 6. Keep Drizzle models, migrations, and the Draw.io diagram synchronized. In particular, compare uniqueness/index definitions for category names and product-item SKUs.
-7. Install or expose the `graphify` CLI if a machine-generated graph is desired. Until then, this file is the durable project-context source.
 
 ## Working conventions
 
