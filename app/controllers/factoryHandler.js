@@ -49,12 +49,12 @@ export const getAllFactory = (
     }
 
     const rows = await query;
-
+    const length = await db.$count(table, whereClause);
     res.status(200).json({
       status: 'success',
       page,
       limit,
-      results: rows.length,
+      length,
       data: {
         [resourceName]: rows,
       },

@@ -5,6 +5,8 @@
  * - app/controllers/categoriesController.js
  */
 
+import { request } from "@/Utils/request";
+
 export interface CategoryItem {
   id: number;
   parentCategoryId: number | null;
@@ -27,6 +29,43 @@ export interface CategoryFormData {
   parentCategoryId: number | null;
   description?: string;
   isActive: boolean;
+}
+export interface CategoriesPayload {
+  status?: string;
+  page?: number;
+  limit?: number;
+  results?: number;
+  data?: {
+    categories?: CategoryItem[];
+  };
+}
+
+interface WrappedCategoriesResponse {
+  status?: number;
+  message?: string;
+  data?: CategoriesPayload;
+}
+
+export async function fetchCategoriesPayload(
+  params: { page?: number; limit?: number } = {},
+  signal?: AbortSignal,
+): Promise<CategoriesPayload | undefined> {
+  if (signal?.aborted) {
+    throw new DOMException('Request aborted', 'AbortError');
+  }
+
+  const res: WrappedCategoriesResponse = await request('categories', 'GET', {
+    page: params.page ?? 1,
+    limit: params.limit ?? 10,
+  });
+  if (signal?.aborted) {
+    throw new DOMException('Request aborted', 'AbortError');
+  }
+
+  if (typeof res?.status === 'number' && res.status >= 400) {
+    throw new Error(res.message || `Failed to fetch categories (${res.status})`);
+  }
+  return res.data;
 }
 
 export type CategoryFilterStatus = 'all' | 'active' | 'inactive';

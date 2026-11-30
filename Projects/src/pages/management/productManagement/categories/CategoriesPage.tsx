@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import {
   Tag,
   Switch,
@@ -32,15 +32,18 @@ import {
   ApartmentOutlined,
 } from '@ant-design/icons';
 import MainTableContainer from '../mainTableContainer/MainTableContainer';
-import { SAMPLE_CATEGORIES } from './categorySampleData';
+// import { SAMPLE_CATEGORIES } from './categorySampleData';
 import type {
   CategoryItem,
   CategoryFilterStatus,
   CategoryFilterType,
 } from './categoryTypes';
+import { fetchCategoriesPayload } from './categoryTypes';
+import { useHomeStore } from '@/store/generalStore';
 
 export function CategoriesPage() {
-  const [data, setData] = useState<CategoryItem[]>(SAMPLE_CATEGORIES);
+  const [data, setData] = useState<CategoryItem[]>([]);
+  const [length, setLength] = useState<number>(0);
   const [search, setSearch] = useState<string>('');
   const [statusFilter, setStatusFilter] = useState<CategoryFilterStatus>('all');
   const [typeFilter, setTypeFilter] = useState<CategoryFilterType>('all');
@@ -51,9 +54,56 @@ export function CategoriesPage() {
   // Modals / Drawers state
   const [isAddModalOpen, setIsAddModalOpen] = useState<boolean>(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState<boolean>(false);
-  const [editingCategory, setEditingCategory] = useState<CategoryItem | null>(null);
-  const [viewingCategory, setViewingCategory] = useState<CategoryItem | null>(null);
+  const [editingCategory, setEditingCategory] = useState<CategoryItem | null>(
+    null,
+  );
+  const [viewingCategory, setViewingCategory] = useState<CategoryItem | null>(
+    null,
+  );
+  const setLoading = useHomeStore((state) => state.setLoading);
+  const [error, setError] = useState<string | null>(null);
 
+  const [currentPage, setCurrentPage] = useState<number>(1);
+  const [pageSize, setPageSize] = useState<number>(10);
+  async function loadCategories(
+    params: { page: number; limit: number },
+    signal?: AbortSignal,
+  ) {
+    setLoading(true);
+    setError(null);
+
+    try {
+      const res = await fetchCategoriesPayload(params, signal);
+      console.log('Test Show Data: ', res);
+
+      if (!signal?.aborted) {
+        setData(res?.data?.categories ?? []);
+        setLength(res?.length ?? 0);
+      }
+    } catch (err) {
+      if (!signal?.aborted) {
+        setError(
+          err instanceof Error ? err.message : 'Unable to load categories',
+        );
+      }
+    } finally {
+      if (!signal?.aborted) {
+        setLoading(false);
+      }
+    }
+  }
+  useEffect(() => {
+    const controller = new AbortController();
+
+    void loadCategories(
+      { page: currentPage, limit: pageSize },
+      controller.signal,
+    );
+
+    return () => {
+      controller.abort();
+    };
+  }, [currentPage, pageSize, setLoading]);
   // Tree view toggle (display as tree vs flat list)
   const [viewMode, setViewMode] = useState<'flat' | 'tree'>('flat');
 
@@ -83,7 +133,9 @@ export function CategoriesPage() {
         const query = search.toLowerCase();
         const matchesName = item.categoryName.toLowerCase().includes(query);
         const matchesSlug = item.slug.toLowerCase().includes(query);
-        const matchesDesc = (item.description || '').toLowerCase().includes(query);
+        const matchesDesc = (item.description || '')
+          .toLowerCase()
+          .includes(query);
         if (!matchesName && !matchesSlug && !matchesDesc) return false;
       }
 
@@ -176,7 +228,9 @@ export function CategoriesPage() {
           : item,
       ),
     );
-    message.success(`Category ${!currentStatus ? 'activated' : 'deactivated'}.`);
+    message.success(
+      `Category ${!currentStatus ? 'activated' : 'deactivated'}.`,
+    );
   };
 
   // Delete category handler
@@ -212,14 +266,18 @@ export function CategoriesPage() {
   };
 
   const handleBulkDelete = () => {
-    setData((prev) => prev.filter((item) => !selectedRowKeys.includes(item.id)));
+    setData((prev) =>
+      prev.filter((item) => !selectedRowKeys.includes(item.id)),
+    );
     message.success(`Deleted ${selectedRowKeys.length} categories.`);
     setSelectedRowKeys([]);
   };
 
   // Add Category Submit
   const handleAddSubmit = (values: any) => {
-    const parentId = values.parentCategoryId ? Number(values.parentCategoryId) : null;
+    const parentId = values.parentCategoryId
+      ? Number(values.parentCategoryId)
+      : null;
     const parentCat = parentId ? data.find((c) => c.id === parentId) : null;
     const slug =
       values.slug ||
@@ -251,7 +309,9 @@ export function CategoriesPage() {
   // Edit Category Submit
   const handleEditSubmit = (values: any) => {
     if (!editingCategory) return;
-    const parentId = values.parentCategoryId ? Number(values.parentCategoryId) : null;
+    const parentId = values.parentCategoryId
+      ? Number(values.parentCategoryId)
+      : null;
     const parentCat = parentId ? data.find((c) => c.id === parentId) : null;
 
     setData((prev) =>
@@ -331,7 +391,10 @@ export function CategoriesPage() {
       render: (parentId: number | null, record: CategoryItem) => {
         if (parentId === null) {
           return (
-            <Tag color="gold" className="custom-tag-badge border-amber-200 shadow-2xs">
+            <Tag
+              color="gold"
+              className="custom-tag-badge border-amber-200 shadow-2xs"
+            >
               <AppstoreOutlined /> Main Category
             </Tag>
           );
@@ -340,7 +403,10 @@ export function CategoriesPage() {
           <div className="flex items-center gap-1.5 text-xs">
             <BranchesOutlined className="text-slate-400 shrink-0" />
             <span className="text-slate-500 font-medium shrink-0">Sub of:</span>
-            <Tag color="cyan" className="custom-tag-badge border-cyan-200 shadow-2xs">
+            <Tag
+              color="cyan"
+              className="custom-tag-badge border-cyan-200 shadow-2xs"
+            >
               {record.parentName || `Parent #${parentId}`}
             </Tag>
           </div>
@@ -356,7 +422,9 @@ export function CategoriesPage() {
       render: (desc: string | null) => (
         <Tooltip title={desc || 'No description provided'}>
           <span className="text-xs md:text-sm text-slate-600 leading-normal block truncate">
-            {desc || <span className="italic text-slate-300">No description</span>}
+            {desc || (
+              <span className="italic text-slate-300">No description</span>
+            )}
           </span>
         </Tooltip>
       ),
@@ -371,7 +439,8 @@ export function CategoriesPage() {
         <Tag
           className="custom-tag-badge rounded-full border-0 inline-flex items-center shadow-2xs"
           style={{
-            backgroundColor: count > 30 ? '#ecfdf5' : count > 0 ? '#eff6ff' : '#f1f5f9',
+            backgroundColor:
+              count > 30 ? '#ecfdf5' : count > 0 ? '#eff6ff' : '#f1f5f9',
             color: count > 30 ? '#059669' : count > 0 ? '#2563eb' : '#64748b',
           }}
         >
@@ -408,7 +477,13 @@ export function CategoriesPage() {
         return (
           <div className="text-xs font-medium text-slate-600 flex items-center gap-1.5">
             <ClockCircleOutlined className="text-slate-400 text-xs" />
-            <span>{d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })}</span>
+            <span>
+              {d.toLocaleDateString(undefined, {
+                year: 'numeric',
+                month: 'short',
+                day: 'numeric',
+              })}
+            </span>
           </div>
         );
       },
@@ -426,7 +501,9 @@ export function CategoriesPage() {
               type="text"
               size="small"
               className="h-8 w-8 p-0 flex items-center justify-center rounded-lg hover:bg-sky-50 transition-colors"
-              icon={<EyeOutlined className="text-base text-slate-500 hover:text-sky-600" />}
+              icon={
+                <EyeOutlined className="text-base text-slate-500 hover:text-sky-600" />
+              }
               onClick={() => setViewingCategory(record)}
             />
           </Tooltip>
@@ -435,7 +512,9 @@ export function CategoriesPage() {
               type="text"
               size="small"
               className="h-8 w-8 p-0 flex items-center justify-center rounded-lg hover:bg-amber-50 transition-colors"
-              icon={<EditOutlined className="text-base text-slate-500 hover:text-amber-600" />}
+              icon={
+                <EditOutlined className="text-base text-slate-500 hover:text-amber-600" />
+              }
               onClick={() => {
                 setEditingCategory(record);
                 editForm.setFieldsValue({
@@ -468,7 +547,9 @@ export function CategoriesPage() {
                 size="small"
                 danger
                 className="h-8 w-8 p-0 flex items-center justify-center rounded-lg hover:bg-rose-50 transition-colors"
-                icon={<DeleteOutlined className="text-base hover:text-rose-600" />}
+                icon={
+                  <DeleteOutlined className="text-base hover:text-rose-600" />
+                }
               />
             </Popconfirm>
           </Tooltip>
@@ -617,8 +698,16 @@ export function CategoriesPage() {
             value={viewMode}
             onChange={(val) => setViewMode(val as 'flat' | 'tree')}
             options={[
-              { label: 'Flat View', value: 'flat', icon: <UnorderedListOutlined /> },
-              { label: 'Tree View', value: 'tree', icon: <ApartmentOutlined /> },
+              {
+                label: 'Flat View',
+                value: 'flat',
+                icon: <UnorderedListOutlined />,
+              },
+              {
+                label: 'Tree View',
+                value: 'tree',
+                icon: <ApartmentOutlined />,
+              },
             ]}
             className="border border-slate-200 bg-slate-100 font-medium"
           />
@@ -665,7 +754,11 @@ export function CategoriesPage() {
               okButtonProps={{ danger: true, size: 'small' }}
               cancelButtonProps={{ size: 'small' }}
             >
-              <Button size="small" danger className="custom-btn-control px-3 text-xs">
+              <Button
+                size="small"
+                danger
+                className="custom-btn-control px-3 text-xs"
+              >
                 Delete
               </Button>
             </Popconfirm>
@@ -677,9 +770,19 @@ export function CategoriesPage() {
         rowKey="id"
         size="middle"
         pagination={{
-          pageSize: 10,
+          current: currentPage,
+          pageSize,
+          total: length,
           showSizeChanger: true,
           pageSizeOptions: ['5', '10', '20'],
+          showTotal: (total, range) =>
+            total === 0
+              ? 'Showing 0 records'
+              : `Showing ${range[0]}-${range[1]} of ${total} records`,
+          onChange: (nextPage, nextPageSize) => {
+            setCurrentPage(nextPageSize !== pageSize ? 1 : nextPage);
+            setPageSize(nextPageSize);
+          },
         }}
       />
 
@@ -690,7 +793,9 @@ export function CategoriesPage() {
             <div className="p-2 rounded-lg bg-sky-50 text-sky-600 text-base">
               <PlusOutlined />
             </div>
-            <span className="font-bold text-slate-900 text-lg">Add New Category</span>
+            <span className="font-bold text-slate-900 text-lg">
+              Add New Category
+            </span>
           </div>
         }
         open={isAddModalOpen}
@@ -708,7 +813,11 @@ export function CategoriesPage() {
           className="mt-4 space-y-3"
         >
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Category Name</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Category Name
+              </span>
+            }
             name="categoryName"
             rules={[
               { required: true, message: 'Please enter category name' },
@@ -729,10 +838,18 @@ export function CategoriesPage() {
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Slug (URL identifier)</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Slug (URL identifier)
+              </span>
+            }
             name="slug"
             rules={[{ required: true, message: 'Please provide slug' }]}
-            extra={<span className="text-xs text-slate-500">Auto-generated from name. Must be unique.</span>}
+            extra={
+              <span className="text-xs text-slate-500">
+                Auto-generated from name. Must be unique.
+              </span>
+            }
           >
             <Input
               placeholder="smart-home"
@@ -742,9 +859,17 @@ export function CategoriesPage() {
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Parent Category</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Parent Category
+              </span>
+            }
             name="parentCategoryId"
-            extra={<span className="text-xs text-slate-500">Leave empty to create a top-level Main Category</span>}
+            extra={
+              <span className="text-xs text-slate-500">
+                Leave empty to create a top-level Main Category
+              </span>
+            }
           >
             <Select
               allowClear
@@ -758,7 +883,11 @@ export function CategoriesPage() {
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Description</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Description
+              </span>
+            }
             name="description"
           >
             <Input.TextArea
@@ -769,7 +898,11 @@ export function CategoriesPage() {
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Initial Status</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Initial Status
+              </span>
+            }
             name="isActive"
             valuePropName="checked"
           >
@@ -777,10 +910,17 @@ export function CategoriesPage() {
           </Form.Item>
 
           <div className="flex justify-end gap-2.5 pt-3 border-t border-slate-100">
-            <Button onClick={() => setIsAddModalOpen(false)} className="custom-btn-control px-4 text-sm font-medium">
+            <Button
+              onClick={() => setIsAddModalOpen(false)}
+              className="custom-btn-control px-4 text-sm font-medium"
+            >
               Cancel
             </Button>
-            <Button type="primary" htmlType="submit" className="custom-btn-control px-5 text-sm font-semibold bg-sky-600">
+            <Button
+              type="primary"
+              htmlType="submit"
+              className="custom-btn-control px-5 text-sm font-semibold bg-sky-600"
+            >
               Create Category
             </Button>
           </div>
@@ -809,9 +949,18 @@ export function CategoriesPage() {
         centered
         width={560}
       >
-        <Form form={editForm} layout="vertical" onFinish={handleEditSubmit} className="mt-4 space-y-3">
+        <Form
+          form={editForm}
+          layout="vertical"
+          onFinish={handleEditSubmit}
+          className="mt-4 space-y-3"
+        >
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Category Name</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Category Name
+              </span>
+            }
             name="categoryName"
             rules={[{ required: true, message: 'Please enter category name' }]}
           >
@@ -819,15 +968,24 @@ export function CategoriesPage() {
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Slug</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">Slug</span>
+            }
             name="slug"
             rules={[{ required: true, message: 'Please provide slug' }]}
           >
-            <Input prefix={<span className="text-slate-400 text-sm">/</span>} className="custom-input-control text-sm" />
+            <Input
+              prefix={<span className="text-slate-400 text-sm">/</span>}
+              className="custom-input-control text-sm"
+            />
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Parent Category</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Parent Category
+              </span>
+            }
             name="parentCategoryId"
           >
             <Select
@@ -844,14 +1002,25 @@ export function CategoriesPage() {
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Description</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Description
+              </span>
+            }
             name="description"
           >
-            <Input.TextArea rows={3} className="rounded-lg text-sm p-2.5 border-slate-300" />
+            <Input.TextArea
+              rows={3}
+              className="rounded-lg text-sm p-2.5 border-slate-300"
+            />
           </Form.Item>
 
           <Form.Item
-            label={<span className="font-semibold text-slate-800 text-sm">Status</span>}
+            label={
+              <span className="font-semibold text-slate-800 text-sm">
+                Status
+              </span>
+            }
             name="isActive"
             valuePropName="checked"
           >
@@ -868,7 +1037,11 @@ export function CategoriesPage() {
             >
               Cancel
             </Button>
-            <Button type="primary" htmlType="submit" className="custom-btn-control px-5 text-sm font-semibold bg-sky-600">
+            <Button
+              type="primary"
+              htmlType="submit"
+              className="custom-btn-control px-5 text-sm font-semibold bg-sky-600"
+            >
               Save Changes
             </Button>
           </div>
@@ -880,7 +1053,9 @@ export function CategoriesPage() {
         title={
           <div className="flex items-center gap-2.5">
             <FolderOpenOutlined className="text-sky-600 text-xl" />
-            <span className="font-bold text-slate-900 text-lg">Category Details</span>
+            <span className="font-bold text-slate-900 text-lg">
+              Category Details
+            </span>
           </div>
         }
         placement="right"
@@ -895,7 +1070,10 @@ export function CategoriesPage() {
                 <span className="text-xs font-mono font-semibold text-slate-400">
                   ID: #{viewingCategory.id}
                 </span>
-                <Tag color={viewingCategory.isActive ? 'green' : 'red'} className="custom-tag-badge">
+                <Tag
+                  color={viewingCategory.isActive ? 'green' : 'red'}
+                  className="custom-tag-badge"
+                >
                   {viewingCategory.isActive ? 'Active' : 'Inactive'}
                 </Tag>
               </div>
@@ -914,13 +1092,19 @@ export function CategoriesPage() {
               <div className="mt-1.5 p-3 bg-white rounded-lg border border-slate-200 flex items-center justify-between shadow-2xs">
                 <span className="text-slate-600 font-medium text-xs">Type</span>
                 <span className="font-bold text-slate-800 text-sm">
-                  {viewingCategory.parentCategoryId === null ? 'Main Category' : 'Subcategory'}
+                  {viewingCategory.parentCategoryId === null
+                    ? 'Main Category'
+                    : 'Subcategory'}
                 </span>
               </div>
               {viewingCategory.parentName && (
                 <div className="mt-1.5 p-3 bg-white rounded-lg border border-slate-200 flex items-center justify-between shadow-2xs">
-                  <span className="text-slate-600 font-medium text-xs">Parent Category</span>
-                  <Tag color="cyan" className="custom-tag-badge">{viewingCategory.parentName}</Tag>
+                  <span className="text-slate-600 font-medium text-xs">
+                    Parent Category
+                  </span>
+                  <Tag color="cyan" className="custom-tag-badge">
+                    {viewingCategory.parentName}
+                  </Tag>
                 </div>
               )}
             </div>
@@ -930,7 +1114,9 @@ export function CategoriesPage() {
                 Catalog Statistics
               </span>
               <div className="mt-1.5 p-3 bg-white rounded-lg border border-slate-200 flex items-center justify-between shadow-2xs">
-                <span className="text-slate-600 font-medium text-xs">Assigned Products</span>
+                <span className="text-slate-600 font-medium text-xs">
+                  Assigned Products
+                </span>
                 <span className="font-bold text-slate-800 text-sm">
                   {viewingCategory.productCount ?? 0}
                 </span>
@@ -938,7 +1124,9 @@ export function CategoriesPage() {
               {viewingCategory.subcategoriesCount !== undefined &&
                 viewingCategory.subcategoriesCount > 0 && (
                   <div className="mt-1.5 p-3 bg-white rounded-lg border border-slate-200 flex items-center justify-between shadow-2xs">
-                    <span className="text-slate-600 font-medium text-xs">Subcategories</span>
+                    <span className="text-slate-600 font-medium text-xs">
+                      Subcategories
+                    </span>
                     <span className="font-bold text-indigo-600 text-sm">
                       {viewingCategory.subcategoriesCount}
                     </span>
@@ -958,8 +1146,14 @@ export function CategoriesPage() {
             <Divider className="my-1.5" />
 
             <div className="text-2xs text-slate-500 space-y-1 font-medium">
-              <div>Created At: {new Date(viewingCategory.createdAt).toLocaleString()}</div>
-              <div>Last Updated: {new Date(viewingCategory.updatedAt).toLocaleString()}</div>
+              <div>
+                Created At:{' '}
+                {new Date(viewingCategory.createdAt).toLocaleString()}
+              </div>
+              <div>
+                Last Updated:{' '}
+                {new Date(viewingCategory.updatedAt).toLocaleString()}
+              </div>
             </div>
           </div>
         )}

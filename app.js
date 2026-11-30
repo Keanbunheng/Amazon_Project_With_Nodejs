@@ -5,9 +5,20 @@ import globalErrorHandler from './app/controllers/errorControllerhandler.js';
 import categoriesRoute from './routes/categoriesRoute.js';
 import productsRoute from './routes/productsRoute.js';
 import productItemsRoute from './routes/productItemRoute.js';
+import cors from 'cors';
 
 const app = express();
 const apiVersion = process.env.API_VERSION || '1';
+app.use(
+  cors({
+    origin: [
+      'http://localhost:5173',
+      'http://localhost:5174',
+      'http://localhost:3001',
+    ],
+    credentials: false, // keep if you send cookies or auth headers with credentials
+  }),
+);
 app.use(express.json({ limit: '10kb' }));
 app.use(express.urlencoded({ extended: true }));
 if (process.env.NODE_ENV === 'development') {
