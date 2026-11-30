@@ -1,17 +1,17 @@
-# Graph Report - Amazon_Project_With_Nodejs  (2026-11-30)
+# Graph Report - Amazon_Project_With_Nodejs  (2026-12-01)
 
 ## Corpus Check
-- 159 files · ~32,657 words
+- 183 files · ~39,247 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 14 file(s) not represented in the graph (top: (none) 8, .env 3, .example 1)
+- Unclassified: 25 file(s) not represented in the graph (top: (none) 10, .css 7, .env 3)
 
 ## Summary
-- 1678 nodes · 2243 edges · 207 communities (83 shown, 124 thin omitted)
+- 1883 nodes · 2540 edges · 219 communities (94 shown, 125 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4da52439`
+- Built from commit: `9309d5e6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -87,19 +87,19 @@
 - app_20261128043527.js
 - app_20261128043529.js
 - app_20261128043531.js
-- db_20261128042953.js
+- Projects/package.json
 - db_20261128042956.js
 - db_20261128043027.js
 - db_20261128043038.js
-- db_20261128043039.js
+- devDependencies
 - db_20261128043103.js
-- db_20261128043104.js
-- db_20261128043243.js
-- db_20261128043432.js
+- vite.config.ts
+- App.tsx
+- compilerOptions
 - db_20261128043434.js
 - db_20261128043438.js
-- db_20261128043446.js
-- db_20261128043448.js
+- components.json
+- MainLayoutPage.tsx
 - db_20261128043802.js
 - db_20261128043805.js
 - db_20261128043814.js
@@ -215,18 +215,29 @@
 - cross-env@^10.1.0
 - eslint@^8.57.1
 - eslint-plugin-jsx-a11y@^6.10.2
+- compilerOptions
+- db_20261128042953.js
+- HeaderComponent.tsx
+- compilerOptions
+- scripts
+- db_20261128043039.js
+- db_20261128043104.js
+- db_20261128043243.js
+- db_20261128043432.js
+- db_20261128043446.js
+- db_20261128043448.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `AppError` - 25 edges
-2. `rules` - 17 edges
+2. `compilerOptions` - 21 edges
 3. `rules` - 17 edges
 4. `rules` - 17 edges
-5. `rules` - 16 edges
+5. `rules` - 17 edges
 6. `rules` - 16 edges
 7. `rules` - 16 edges
 8. `rules` - 16 edges
-9. `APIFeatures` - 10 edges
-10. `getAllFactory()` - 9 edges
+9. `rules` - 16 edges
+10. `compilerOptions` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `getSubCategoriesBasedOnMainCategories` --calls--> `AppError`  [EXTRACTED]
@@ -243,7 +254,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (207 total, 124 thin omitted)
+## Communities (219 total, 125 thin omitted)
 
 ### Community 0 - "package.json"
 Cohesion: 0.14
@@ -294,7 +305,7 @@ Cohesion: 0.06
 Nodes (42): author, bugs, url, dependencies, bcryptjs@^3.0.3, dotenv@^18.0.10, express@^5.3.0, express-rate-limit@^8.7.5 (+34 more)
 
 ### Community 12 - "databaseSeeder.js"
-Cohesion: 0.12
+Cohesion: 0.13
 Nodes (16): buildIdMap(), db, deleteData(), finish(), importData(), insertInBatches(), mainCategoriesData, pool (+8 more)
 
 ### Community 13 - "package_20261128041048.json"
@@ -501,6 +512,34 @@ Nodes (5): db, dotenv, { drizzle }, pg, pool
 Cohesion: 0.40
 Nodes (4): db, dotenv, { drizzle }, pool
 
+### Community 71 - "Projects/package.json"
+Cohesion: 0.08
+Nodes (33): dependencies, @ant-design/icons@^6.3.4, axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, cn@^0.4.0, @fontsource-variable/geist@^5.3.0, lucide-react@^1.47.0 (+25 more)
+
+### Community 75 - "devDependencies"
+Cohesion: 0.09
+Nodes (23): devDependencies, eslint@^10.10.0, @eslint/js@^10.0.1, eslint-plugin-react-hooks@^7.1.1, eslint-plugin-react-refresh@^0.5.6, globals@^17.12.0, @types/node@^24.13.6, @types/react@^19.3.0 (+15 more)
+
+### Community 77 - "vite.config.ts"
+Cohesion: 0.25
+Nodes (6): @tailwindcss/vite@^4.3.3, vite@^8.3.0, @vitejs/plugin-react@^6.1.1, @tailwindcss/vite, vite, @vitejs/plugin-react
+
+### Community 78 - "App.tsx"
+Cohesion: 0.15
+Nodes (17): App(), MainLayoutPage(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage() (+9 more)
+
+### Community 79 - "compilerOptions"
+Cohesion: 0.08
+Nodes (23): compilerOptions, allowArbitraryExtensions, allowImportingTsExtensions, baseUrl, erasableSyntaxOnly, ignoreDeprecations, jsx, lib (+15 more)
+
+### Community 82 - "components.json"
+Cohesion: 0.09
+Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
+
+### Community 83 - "MainLayoutPage.tsx"
+Cohesion: 0.13
+Nodes (11): antd@^6.6.5, App(), bottomAffiliateLinks, mainNavSections, MenuComponent(), MenuComponentProps, SideBar, siderStyle (+3 more)
+
 ### Community 90 - "repository"
 Cohesion: 0.67
 Nodes (3): repository, type, url
@@ -577,25 +616,41 @@ Nodes (3): scripts, start, start:prod
 Cohesion: 0.67
 Nodes (3): repository, type, url
 
+### Community 207 - "compilerOptions"
+Cohesion: 0.12
+Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
+
+### Community 209 - "HeaderComponent.tsx"
+Cohesion: 0.23
+Nodes (11): AmazonNavbarProps, CartIcon(), departments, languageOptions, LocationPinIcon(), MenuFoldOutlined(), MenuUnfoldOutlined(), Navbar() (+3 more)
+
+### Community 210 - "compilerOptions"
+Cohesion: 0.29
+Nodes (6): compilerOptions, baseUrl, ignoreDeprecations, paths, files, references
+
+### Community 211 - "scripts"
+Cohesion: 0.40
+Nodes (5): scripts, build, dev, lint, preview
+
 ## Knowledge Gaps
 - **21 isolated node(s):** `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended`, `airbnb`, `plugin:node/recommended` (+16 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 638 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **124 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 732 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **125 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `@vitejs/plugin-react` connect `vite.config.ts` to `Projects/package.json`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **What connects `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended` to the rest of the system?**
   _21 weakly-connected nodes found - possible missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Why does `vite` connect `vite.config.ts` to `Projects/package.json`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+- **Why does `@tailwindcss/vite` connect `vite.config.ts` to `Projects/package.json`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `productItemsController.js` be split into smaller, more focused modules?**
   _Cohesion score 0.07686116700201208 - nodes in this community are weakly interconnected._
-- **Should `rules` be split into smaller, more focused modules?**
-  _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._
-- **Should `package_20261128043200.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.05142857142857143 - nodes in this community are weakly interconnected._
-- **Should `package_20261128041028.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.059800664451827246 - nodes in this community are weakly interconnected._
