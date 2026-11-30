@@ -24,7 +24,7 @@ function MainLayoutPage() {
             <Navbar onClick={() => setOpen(!open)} />
             {/* </Header> */}
 
-            <Content className="mx-4 mt-6 max-h-[120vh] overflow-auto bg-white">
+            <Content className="mx-4 mt-6 h-auto overflow-auto bg-white">
               <div className="rounded-[20px]">
                 <Outlet />
               </div>
