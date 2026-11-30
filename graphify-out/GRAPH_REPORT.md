@@ -1,17 +1,17 @@
-# Graph Report - New_Team_Project_With_Nodejs  (2026-11-30)
+# Graph Report - Amazon_Project_With_Nodejs  (2026-12-01)
 
 ## Corpus Check
-- 197 files · ~45,680 words
+- 188 files · ~44,128 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 18 file(s) not represented in the graph (top: (none) 10, .env 3, .bkp 2)
+- Unclassified: 27 file(s) not represented in the graph (top: (none) 10, .css 9, .env 3)
 
 ## Summary
-- 1920 nodes · 2599 edges · 220 communities (96 shown, 124 thin omitted)
+- 1902 nodes · 2581 edges · 219 communities (95 shown, 124 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9309d5e6`
+- Built from commit: `7ca6db61`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -216,7 +216,6 @@
 - eslint@^8.57.1
 - eslint-plugin-jsx-a11y@^6.10.2
 - compilerOptions
-- Footer.tsx
 - HeaderComponent.tsx
 - compilerOptions
 - scripts
@@ -238,24 +237,24 @@
 7. `rules` - 16 edges
 8. `rules` - 16 edges
 9. `rules` - 16 edges
-10. `compilerOptions` - 15 edges
+10. `react` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `getAllFactory()` --calls--> `APIFeatures`  [EXTRACTED]
-  app/controllers/factoryHandler.js → utils/apiFeatures.js
-- `createCategory` --calls--> `AppError`  [EXTRACTED]
-  app/controllers/categoriesController.js → utils/appError.js
-- `deleteCategory` --calls--> `AppError`  [EXTRACTED]
+- `getSubCategoriesBasedOnMainCategories` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
 - `getCategoryById` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
 - `getCategoryBySlug` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
+- `createCategory` --calls--> `AppError`  [EXTRACTED]
+  app/controllers/categoriesController.js → utils/appError.js
+- `updateCategory` --calls--> `AppError`  [EXTRACTED]
+  app/controllers/categoriesController.js → utils/appError.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (220 total, 124 thin omitted)
+## Communities (219 total, 124 thin omitted)
 
 ### Community 0 - "package.json"
 Cohesion: 0.14
@@ -514,8 +513,8 @@ Cohesion: 0.40
 Nodes (4): db, dotenv, { drizzle }, pool
 
 ### Community 71 - "Projects/package.json"
-Cohesion: 0.09
-Nodes (21): dependencies, antd@^6.6.5, axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, cn@^0.4.0, @fontsource-variable/geist@^5.3.0, react@^19.2.8 (+13 more)
+Cohesion: 0.08
+Nodes (24): dependencies, antd@^6.6.5, axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, cn@^0.4.0, @fontsource-variable/geist@^5.3.0, lucide-react@^1.47.0 (+16 more)
 
 ### Community 72 - "ref_dotenv"
 Cohesion: 0.12
@@ -526,12 +525,12 @@ Cohesion: 0.07
 Nodes (35): devDependencies, eslint@^10.10.0, @eslint/js@^10.0.1, eslint-plugin-react-hooks@^7.1.1, eslint-plugin-react-refresh@^0.5.6, globals@^17.12.0, tailwindcss@^4.3.5, @tailwindcss/vite@^4.3.5 (+27 more)
 
 ### Community 77 - "CategoriesPage"
-Cohesion: 0.10
-Nodes (11): @ant-design/icons@^6.3.4, CategoriesPage(), SAMPLE_CATEGORIES, CategoryFilterStatus, CategoryFilterType, CategoryFormData, CategoryItem, MainTableContainer() (+3 more)
+Cohesion: 0.21
+Nodes (10): @ant-design/icons@^6.3.4, SAMPLE_CATEGORIES, CategoryFilterStatus, CategoryFilterType, CategoryFormData, CategoryItem, MainTableContainer(), MainTableContainerProps (+2 more)
 
 ### Community 78 - "react"
 Cohesion: 0.14
-Nodes (17): App(), MainLayoutPage(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage() (+9 more)
+Nodes (17): App(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage(), ProductItems (+9 more)
 
 ### Community 79 - "compilerOptions"
 Cohesion: 0.08
@@ -542,8 +541,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 83 - "SideBar.tsx"
-Cohesion: 0.10
-Nodes (13): react-icons@^5.7.0, react-router-dom@^7.18.4, MenuComponent(), MenuComponentProps, MenuComponent(), MenuComponentProps, SideBar, siderStyle (+5 more)
+Cohesion: 0.14
+Nodes (10): react-icons@^5.7.0, MenuComponentProps, MenuComponent(), MenuComponentProps, siderStyle, itemsAdmin, itemsUser, MenuItem (+2 more)
 
 ### Community 90 - "repository"
 Cohesion: 0.67
@@ -625,13 +624,9 @@ Nodes (3): repository, type, url
 Cohesion: 0.12
 Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
 
-### Community 208 - "Footer.tsx"
-Cohesion: 0.25
-Nodes (5): lucide-react@^1.47.0, App(), bottomAffiliateLinks, mainNavSections, lucide-react
-
 ### Community 209 - "HeaderComponent.tsx"
-Cohesion: 0.21
-Nodes (11): AmazonNavbarProps, CartIcon(), departments, languageOptions, LocationPinIcon(), MenuFoldOutlined(), MenuUnfoldOutlined(), Navbar() (+3 more)
+Cohesion: 0.13
+Nodes (16): App(), bottomAffiliateLinks, mainNavSections, AmazonNavbarProps, CartIcon(), departments, languageOptions, LocationPinIcon() (+8 more)
 
 ### Community 210 - "compilerOptions"
 Cohesion: 0.29
@@ -643,7 +638,7 @@ Nodes (5): scripts, build, dev, lint, preview
 
 ## Knowledge Gaps
 - **21 isolated node(s):** `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended`, `airbnb`, `plugin:node/recommended` (+16 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 756 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 739 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **124 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
