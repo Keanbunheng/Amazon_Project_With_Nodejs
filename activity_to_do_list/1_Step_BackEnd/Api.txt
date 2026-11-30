@@ -24,12 +24,13 @@
   - product_itemSchema
 
 - Exports Models // Done
-- Controllers 
+- Controllers // Done (2026-11-30)
   - Create FactoryController 
   - errorControllerHandler // Done (2026-11-29)
-  - separateControllerTasks ( Categories ) // Done
-  - Import to let them able use when route required
+  - separateControllerTasks ( Categories, Products, Product_Items ) // Done (2026-11-30)
+  - Import to let them able use when route required 
     // END
+
 
   + CategoriesController // Done and Tested (2026-11-29)
     - getAllCategories = GET /api/categories
@@ -52,7 +53,7 @@
 
   // Generate Data Seeder // Done (2026-11-29)
   
-	+ ProductsController
+	+ ProductsController // Done (2026-11-30)
 		- getAllProducts = GET /api/products
 		- getProduct = {
 		  GET /api/products/3
@@ -67,6 +68,21 @@
 		- updateProduct = PATCH /api/products/3
 		- deleteProduct = DELETE /api/products/3
 
+
+    	+ ProductItemsController // Done (2026-11-30)
+		- getAllProductItems = GET /api/productItem
+		- getProductItems = {
+		  GET /api/productItem/3
+		  /api/productItem/:id
+		}
+    - getProductItemBySku /api/productItem/:sku
+    - getProductItemByLowPrice /api/productItem/lowPrice
+    - getProductItemByMediumPrice /api/productItem/mediumPrice
+    - getProductItemByHighPrice /api/productItem/highPrice
+
+		- createProductItems = POST /api/productItem
+		- updateProductItems = PATCH /api/productItem/3
+		- deleteProductItems = DELETE /api/productItem/3
 
     	+ ProductItemsController
 		- getAllProductItems = GET /api/productItem
