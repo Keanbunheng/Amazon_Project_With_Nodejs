@@ -1,0 +1,7 @@
+.header-bar-container > div:first-child,
+.sub-header-container {
+  padding-left: 1rem;
+}
+.header-bar-container > div:last-child {
+  padding-right: 1rem;
+}

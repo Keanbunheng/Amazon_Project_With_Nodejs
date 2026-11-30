@@ -1,0 +1,25 @@
+.sidebar-container {
+  position: relative;
+}
+.sidebar-off {
+  position: absolute;
+  top: 13px;
+  right: -332px;
+  z-index: 9;
+  font-size: 32px;
+  color: #fff;
+}
+.ant-drawer-section,
+.ant-drawer-header {
+  overflow: visible !important;
+}
+.ant-drawer-close {
+  position: absolute;
+  right: -40px;
+  color: #fff !important;
+  font-size: 28px;
+}
+
+.ant-drawer-content-wrapper {
+  box-shadow: none !important; /* Or customize it if you want a shadow on the very outer right edge */
+}
