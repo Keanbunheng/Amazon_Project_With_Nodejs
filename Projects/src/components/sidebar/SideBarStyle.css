@@ -23,3 +23,24 @@
 .ant-drawer-content-wrapper {
   box-shadow: none !important; /* Or customize it if you want a shadow on the very outer right edge */
 }
+
+@keyframes dashboardMenuEnter {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.dashboard-menu-transition {
+  animation: dashboardMenuEnter 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-menu-transition {
+    animation: none;
+  }
+}

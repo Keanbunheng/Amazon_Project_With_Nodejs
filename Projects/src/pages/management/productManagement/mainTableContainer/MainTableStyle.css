@@ -1,0 +1,94 @@
+/* Styles for MainTableContainer and management tables */
+
+/* Ant Design Table Theme & Cell Overrides */
+.custom-management-table .ant-table {
+  font-size: 14px !important;
+  font-family: inherit !important;
+}
+
+.custom-management-table .ant-table-thead > tr > th {
+  background-color: #f8fafc !important;
+  color: #334155 !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  padding: 14px 16px !important;
+  border-bottom: 2px solid #e2e8f0 !important;
+  white-space: nowrap !important;
+}
+
+.custom-management-table .ant-table-tbody > tr > td {
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+  color: #1e293b !important;
+  vertical-align: middle !important;
+}
+
+.custom-management-table .ant-table-tbody > tr:hover > td {
+  background-color: #f8fafc !important;
+}
+
+.custom-management-table .ant-pagination {
+  padding: 14px 20px !important;
+  font-size: 13px !important;
+  border-top: 1px solid #f1f5f9 !important;
+  margin: 0 !important;
+}
+
+.custom-management-table .ant-pagination-item {
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  min-width: 32px !important;
+  height: 32px !important;
+  line-height: 30px !important;
+}
+
+.custom-management-table .ant-pagination-prev,
+.custom-management-table .ant-pagination-next {
+  min-width: 32px !important;
+  height: 32px !important;
+  line-height: 30px !important;
+}
+
+/* Ant Design Select Custom Overrides */
+.custom-select-control .ant-select-selector {
+  height: 38px !important;
+  min-height: 38px !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  border-color: #cbd5e1 !important;
+  padding: 0 12px !important;
+}
+
+.custom-select-control .ant-select-selection-item {
+  line-height: 36px !important;
+  font-size: 13px !important;
+}
+
+/* Ant Design Tag Custom Overrides */
+.custom-tag-badge {
+  font-size: 12px !important;
+  line-height: 20px !important;
+  padding: 2px 10px !important;
+  border-radius: 6px !important;
+  font-weight: 600 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+}
+
+/* Ant Design Button Custom Overrides */
+.custom-btn-control {
+  height: 38px !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}

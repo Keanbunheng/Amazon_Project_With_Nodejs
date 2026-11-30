@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from "react";
-import { Card, Col, Flex, Grid, message, Pagination, Row } from "antd";
-import CardComponent from "./Card";
-import { request } from "@/Utils/request";
-import { useHomeStore } from "@/store/generalStore";
+import React, { useEffect, useState } from 'react';
+import { Card, Col, Flex, Grid, message, Pagination, Row } from 'antd';
+import CardComponent from './Card';
+import { request } from '@/Utils/request';
+import { useHomeStore } from '@/store/generalStore';
 
 interface ProductItems {
   key: string;
@@ -21,27 +21,32 @@ const BookShow: React.FC = () => {
   useEffect(() => {
     const fetchData = async () => {
       setLoading(true);
-      const data = {
-        database: "mysql",
-        table: "product_items",
-      };
-      const res = await request("fetchdatafromtable", "GET", data);
-      if (res.status != 200) {
-        message.error("Error");
-        return;
+      try {
+        const data = {
+          database: 'mysql',
+          table: 'product_items',
+        };
+        const res = await request('fetchdatafromtable', 'GET', data);
+        if (res.status != 200) {
+          message.error('Error');
+          return;
+        }
+        const formattedData: ProductItems[] =
+          res?.list?.map((ele: any) => ({
+            key: String(ele.item_name) + String(ele.product_item_id),
+            product_item_id: Number(ele.product_item_id),
+            item_name: ele.item_name,
+            image: ele.image,
+            unit_price: ele.unit_price,
+            quantity: Number(ele.quantity),
+            description: ele.description,
+          })) || [];
+        setTest(formattedData);
+      } catch (err) {
+        console.error(err);
+      } finally {
+        setLoading(false);
       }
-      const formattedData: ProductItems[] =
-        res?.list?.map((ele: any) => ({
-          key: String(ele.item_name) + String(ele.product_item_id),
-          product_item_id: Number(ele.product_item_id),
-          item_name: ele.item_name,
-          image: ele.image,
-          unit_price: ele.unit_price,
-          quantity: Number(ele.quantity),
-          description: ele.description,
-        })) || [];
-      setTest(formattedData);
-      setLoading(false);
     };
 
     fetchData();
@@ -82,7 +87,7 @@ const BookShow: React.FC = () => {
       gutter={{ xs: 18, sm: 18, md: 30, lg: 42 }}
       align="middle"
       justify="center"
-      style={{ padding: "8px 20px" }}
+      style={{ padding: '8px 20px' }}
     >
       {currentList?.map((ele) => {
         return (
@@ -93,7 +98,7 @@ const BookShow: React.FC = () => {
             md={8}
             lg={6}
             key={ele.product_item_id}
-            style={{ height: 260, margin: "40px 0px" }}
+            style={{ height: 260, margin: '40px 0px' }}
           >
             <CardComponent ele={ele} />
           </Col>

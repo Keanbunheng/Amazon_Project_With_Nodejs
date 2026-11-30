@@ -140,7 +140,7 @@
   animation: slideInFromRight 0.35s ease-in-out forwards;
 }
 
-@media screen and (min-width: 1440px) and (max-width: 1919px) {
+@media screen and (min-width: 1440px) {
   .menu-sidebar-title {
     padding: 13px 20px 8px 22px;
     font-size: 14px;

@@ -1,20 +1,20 @@
-import React, { useState } from "react";
-import { Outlet } from "react-router-dom";
-import { Button, Layout, Spin } from "antd";
-import "./MainLayoutStyle.css";
-import Navbar from "@/components/header/HeaderComponent";
+import React, { useState } from 'react';
+import { Outlet } from 'react-router-dom';
+import { Button, Layout, Spin } from 'antd';
+import './MainLayoutStyle.css';
+import Navbar from '@/components/header/HeaderComponent';
 // import FooterComponent from "@/components/footer/FooterComponent";
-import Footer from "@/components/footer/Footer";
-import SideBar from "@/components/sidebar/SideBar";
-import { useHomeStore } from "@/store/generalStore";
+import Footer from '@/components/footer/Footer';
+import SideBar from '@/components/sidebar/SideBar';
+import { useHomeStore } from '@/store/generalStore';
 const { Header, Content } = Layout;
 
 function MainLayoutPage() {
   const [open, setOpen] = useState(false);
   const layoutStyle: React.CSSProperties = {
-    position: "relative",
-    height: "auto",
-    backgroundColor: "#fff",
+    position: 'relative',
+    height: 'auto',
+    backgroundColor: '#fff',
   };
   const loading = useHomeStore((state) => state.loading);
 
@@ -22,15 +22,15 @@ function MainLayoutPage() {
     <Spin spinning={loading}>
       <Layout style={layoutStyle}>
         <SideBar open={open} setOpen={setOpen} />
-        <Layout style={{ height: "auto" }}>
+        <Layout style={{ height: 'auto' }}>
           <Header
             className="bg-[#131921] flex align-center"
             style={{
               minHeight: 100,
               maxHeight: 160,
-              textAlign: "end",
+              textAlign: 'end',
               padding: 0,
-              position: "sticky",
+              position: 'sticky',
               top: 0,
               zIndex: 100,
             }}
@@ -40,11 +40,11 @@ function MainLayoutPage() {
 
           <Content
             style={{
-              margin: "24px 16px 0",
-              backgroundColor: "#fff",
-              height: "auto",
-              maxHeight: "120vh",
-              overflow: "scroll",
+              margin: '24px 16px 0',
+              backgroundColor: '#fff',
+              height: 'auto',
+              maxHeight: '120vh',
+              overflow: 'auto',
             }}
           >
             <div

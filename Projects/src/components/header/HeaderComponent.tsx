@@ -1,5 +1,6 @@
-import React, { useState } from "react";
-import "./HeaderComponentStyle.css";
+import React, { useState } from 'react';
+import './HeaderComponentStyle.css';
+import { useNavigate } from 'react-router-dom';
 const MenuFoldOutlined = () => (
   <svg
     viewBox="0 0 24 24"
@@ -48,7 +49,7 @@ interface AmazonNavbarProps {
   onClick?: () => void;
 }
 
-const LocationPinIcon = ({ className = "h-5 w-5" }: { className?: string }) => (
+const LocationPinIcon = ({ className = 'h-5 w-5' }: { className?: string }) => (
   <svg
     viewBox="0 0 24 24"
     fill="currentColor"
@@ -77,7 +78,7 @@ const SearchIcon = () => (
   </svg>
 );
 
-const CartIcon = ({ className = "h-9 w-9" }: { className?: string }) => (
+const CartIcon = ({ className = 'h-9 w-9' }: { className?: string }) => (
   <svg
     viewBox="0 0 24 24"
     fill="currentColor"
@@ -95,13 +96,13 @@ const NavItem: React.FC<{
   className?: string;
   ariaLabel?: string;
   onClick?: () => void;
-}> = ({ children, className = "", ariaLabel, onClick }) => (
+}> = ({ children, className = '', ariaLabel, onClick }) => (
   <button
     type="button"
     aria-label={ariaLabel}
     onClick={onClick}
     className={
-      "flex h-full items-center gap-1 rounded-sm border border-transparent px-2 py-1 text-left outline-none transition-colors hover:border-white focus-visible:border-white focus-visible:ring-1 focus-visible:ring-white " +
+      'flex h-full items-center gap-1 rounded-sm border border-transparent px-2 py-1 text-left outline-none transition-colors hover:border-white focus-visible:border-white focus-visible:ring-1 focus-visible:ring-white ' +
       className
     }
   >
@@ -110,56 +111,60 @@ const NavItem: React.FC<{
 );
 
 const departments = [
-  "All",
-  "Arts & Crafts",
-  "Automotive",
-  "Baby",
-  "Beauty & Personal Care",
-  "Books",
-  "Electronics",
-  "Fashion",
-  "Home & Kitchen",
-  "Toys & Games",
+  'All',
+  'Arts & Crafts',
+  'Automotive',
+  'Baby',
+  'Beauty & Personal Care',
+  'Books',
+  'Electronics',
+  'Fashion',
+  'Home & Kitchen',
+  'Toys & Games',
 ];
 
-const languageOptions = ["Eng", "Kh"];
+const languageOptions = ['Eng', 'Kh'];
 
 const secondaryLinks = [
-  "Prime Video",
-  "Coupons",
-  "Customer Service",
+  'Prime Video',
+  'Coupons',
+  'Customer Service',
   "Today's Deals",
-  "Registry",
-  "Gift Cards",
-  "Sell",
+  'Registry',
+  'Gift Cards',
+  'Sell',
 ];
 
 const NAV_FONT_STACK =
   "'Amazon Ember', Arial, 'Helvetica Neue', Helvetica, sans-serif";
 
 const Navbar: React.FC<AmazonNavbarProps> = ({
-  deliverToLocation = "Cambodia",
+  deliverToLocation = 'Cambodia',
   cartCount = 0,
   onSearch,
   sidebarCollapsed = false,
   onClick,
 }) => {
-  const [department, setDepartment] = useState("All");
-  const [selectedLanguage, setSelectedLanguage] = useState("Eng");
-  const [query, setQuery] = useState("");
+  const [department, setDepartment] = useState('All');
+  const [selectedLanguage, setSelectedLanguage] = useState('Eng');
+  const [query, setQuery] = useState('');
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     onSearch?.(query, department);
   };
-
+  const navigate = useNavigate();
   return (
     <nav className="w-full text-white">
       <div className="header-bar-container flex bg-[#131921] w-full h-15 items-center justify-between gap-x-1 px-3">
         {/* Left Section: Logo & Location */}
-        <div className="flex items-center gap-x-2">
-          <NavItem className="shrink-0 px-2!" ariaLabel="Amazon home">
-            <span className="flex flex-col items-start leading-none">
+        <div className="flex items-center gap-x-2 ">
+          <NavItem
+            className="shrink-0 px-2!"
+            ariaLabel="Amazon home"
+            onClick={() => navigate('/')}
+          >
+            <span className="flex flex-col items-start leading-none ">
               <span className="text-2xl font-bold tracking-tight text-white">
                 SuperStoreZin
               </span>
@@ -280,7 +285,7 @@ const Navbar: React.FC<AmazonNavbarProps> = ({
       <div className="sub-header-container flex h-10 w-full items-center gap-1 whitespace-nowrap bg-[#232f3e] text-sm">
         <NavItem
           className="px-2! font-bold"
-          ariaLabel={sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar"}
+          ariaLabel={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
           onClick={onClick}
         >
           {sidebarCollapsed ? <MenuUnfoldOutlined /> : <MenuFoldOutlined />}

@@ -1,21 +1,22 @@
-import React, { useEffect, useState } from "react";
-import { RiArrowRightSLine } from "react-icons/ri";
-import "./MenuStyle.css";
-import { Flex } from "antd";
-import { Link } from "react-router-dom";
-import type { MenuProps } from "antd";
-import { FaArrowLeft } from "react-icons/fa6";
+import React, { useEffect, useState } from 'react';
+import { RiArrowRightSLine } from 'react-icons/ri';
+import './MenuStyle.css';
+import { Flex } from 'antd';
+import { Link } from 'react-router-dom';
+import type { MenuProps } from 'antd';
+import { FaArrowLeft } from 'react-icons/fa6';
 import {
   MdOutlineKeyboardArrowDown,
   MdOutlineKeyboardArrowUp,
-} from "react-icons/md";
+} from 'react-icons/md';
 interface MenuComponentProps {
-  items?: MenuProps["items"]; // Allows Ant Design's exact item structure including nulls
+  items?: MenuProps['items']; // Allows Ant Design's exact item structure including nulls
   title?: string;
   menuKey: string;
   isMainMenu: boolean;
   onClick?: (sub_data: any, key: string, label: string) => void;
 }
+
 const MenuComponent: React.FC<MenuComponentProps> = ({
   items,
   title,
@@ -28,12 +29,12 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
     setIsSeeAll(!isSeeAll);
   };
   useEffect(() => {
-    console.log("The children: ", items);
+    console.log('The children: ', items);
   }, [items]);
 
   return (
     <nav
-      className={`menu-items-container b-bottom-border ${isSeeAll ? "animation_list" : ""}`}
+      className={`menu-items-container b-bottom-border ${isSeeAll ? 'animation_list' : ''}`}
       key={menuKey}
     >
       {!isMainMenu && (
@@ -47,7 +48,7 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
           main menu
         </Flex>
       )}
-      <div className="menu-sidebar-title" style={{ whiteSpace: "nowrap" }}>
+      <div className="menu-sidebar-title" style={{ whiteSpace: 'nowrap' }}>
         {title}
       </div>
       <ul className="menu-sidebar-content">
@@ -69,7 +70,10 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
             }}
           >
             <Flex className="c_space_between sidebar-items-content​​​​">
-              <Link to={`${ele?.route}`} className={`sidebar-items-link ${ele?.route ? "sidebar-items-route" : ""}`}>
+              <Link
+                to={`${ele?.route}`}
+                className={`sidebar-items-link ${ele?.route ? 'sidebar-items-route' : ''}`}
+              >
                 {ele?.label}
               </Link>
               {ele?.children && (
@@ -79,9 +83,9 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
             {isMainMenu && index === 3 && (items?.length ?? 0) > 5 && (
               <div
                 style={{
-                  width: "80%",
-                  borderBottom: "1px solid #d5dbdb",
-                  position: "absolute",
+                  width: '80%',
+                  borderBottom: '1px solid #d5dbdb',
+                  position: 'absolute',
                   bottom: -2,
                 }}
               />
@@ -92,9 +96,9 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
           <li
             className="menu-sidebar-items menu-sidebar-show-list m_p25"
             style={{
-              backgroundColor: isSeeAll ? "transparent" : "#eaeded",
-              position: !isSeeAll ? "absolute" : "static",
-              bottom: !isSeeAll ? 0 : "",
+              backgroundColor: isSeeAll ? 'transparent' : '#eaeded',
+              position: !isSeeAll ? 'absolute' : 'static',
+              bottom: !isSeeAll ? 0 : '',
             }}
           >
             <Flex
@@ -103,7 +107,7 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
               align="center"
               onClick={overSizeItem}
             >
-              {!isSeeAll ? "See all" : "See less"}
+              {!isSeeAll ? 'See all' : 'See less'}
               {!isSeeAll ? (
                 <MdOutlineKeyboardArrowDown />
               ) : (
