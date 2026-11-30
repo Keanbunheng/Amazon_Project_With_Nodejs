@@ -1,17 +1,17 @@
 # Graph Report - Amazon_Project_With_Nodejs  (2026-12-01)
 
 ## Corpus Check
-- 188 files · ~44,128 words
+- 188 files · ~44,100 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 27 file(s) not represented in the graph (top: (none) 10, .css 9, .env 3)
 
 ## Summary
-- 1902 nodes · 2581 edges · 219 communities (95 shown, 124 thin omitted)
+- 1904 nodes · 2582 edges · 220 communities (94 shown, 126 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7ca6db61`
+- Built from commit: `6c0ae677`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -59,7 +59,7 @@
 - devDependencies
 - devDependencies
 - dependencies
-- db_20261128042926.js
+- ref_dotenv
 - ref_pg
 - ref_app
 - ref_utils_db
@@ -88,7 +88,7 @@
 - app_20261128043529.js
 - app_20261128043531.js
 - Projects/package.json
-- ref_dotenv
+- db_20261128042956.js
 - db_20261128043027.js
 - db_20261128043038.js
 - Projects/package.json
@@ -216,16 +216,17 @@
 - eslint@^8.57.1
 - eslint-plugin-jsx-a11y@^6.10.2
 - compilerOptions
+- Footer.tsx
 - HeaderComponent.tsx
 - compilerOptions
 - scripts
-- db_20261128042946.js
-- db_20261128043028.js
-- db_20261128043040.js
-- db_20261128043436.js
-- db_20261128043447.js
-- db_20261128043813.js
-- db_20261128044142.js
+- db_20261128042953.js
+- db_20261128043039.js
+- db_20261128043104.js
+- db_20261128043243.js
+- db_20261128043432.js
+- db_20261128043446.js
+- db_20261128043448.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `AppError` - 25 edges
@@ -240,21 +241,21 @@
 10. `react` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `getSubCategoriesBasedOnMainCategories` --calls--> `AppError`  [EXTRACTED]
+- `getAllFactory()` --calls--> `APIFeatures`  [EXTRACTED]
+  app/controllers/factoryHandler.js → utils/apiFeatures.js
+- `createCategory` --calls--> `AppError`  [EXTRACTED]
+  app/controllers/categoriesController.js → utils/appError.js
+- `deleteCategory` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
 - `getCategoryById` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
 - `getCategoryBySlug` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
-- `createCategory` --calls--> `AppError`  [EXTRACTED]
-  app/controllers/categoriesController.js → utils/appError.js
-- `updateCategory` --calls--> `AppError`  [EXTRACTED]
-  app/controllers/categoriesController.js → utils/appError.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (219 total, 124 thin omitted)
+## Communities (220 total, 126 thin omitted)
 
 ### Community 0 - "package.json"
 Cohesion: 0.14
@@ -428,9 +429,9 @@ Nodes (19): devDependencies, cross-env@^10.1.0, eslint-config-airbnb@^19.0.4, es
 Cohesion: 0.11
 Nodes (19): dependencies, bcryptjs@^3.0.3, drizzle-orm@^0.45.4, express@^5.3.0, express-rate-limit@^8.7.5, helmet@^8.3.0, jsonwebtoken@^9.0.3, mailtrap@^6.2.1 (+11 more)
 
-### Community 43 - "db_20261128042926.js"
-Cohesion: 0.40
-Nodes (4): db, dotenv, { drizzle }, pool
+### Community 43 - "ref_dotenv"
+Cohesion: 0.11
+Nodes (12): db, dotenv, { drizzle }, pool, db, pool, db, pool (+4 more)
 
 ### Community 44 - "ref_pg"
 Cohesion: 0.12
@@ -513,16 +514,12 @@ Cohesion: 0.40
 Nodes (4): db, dotenv, { drizzle }, pool
 
 ### Community 71 - "Projects/package.json"
-Cohesion: 0.08
-Nodes (24): dependencies, antd@^6.6.5, axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, cn@^0.4.0, @fontsource-variable/geist@^5.3.0, lucide-react@^1.47.0 (+16 more)
-
-### Community 72 - "ref_dotenv"
-Cohesion: 0.12
-Nodes (10): db, pool, db, pool, db, pool, db, pool (+2 more)
+Cohesion: 0.09
+Nodes (29): dependencies, @ant-design/cssinjs@^2.2.0, antd@^6.6.5, axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, cn@^0.4.0, @fontsource-variable/geist@^5.3.0 (+21 more)
 
 ### Community 75 - "Projects/package.json"
-Cohesion: 0.07
-Nodes (35): devDependencies, eslint@^10.10.0, @eslint/js@^10.0.1, eslint-plugin-react-hooks@^7.1.1, eslint-plugin-react-refresh@^0.5.6, globals@^17.12.0, tailwindcss@^4.3.5, @tailwindcss/vite@^4.3.5 (+27 more)
+Cohesion: 0.06
+Nodes (31): devDependencies, eslint@^10.10.0, @eslint/js@^10.0.1, eslint-plugin-react-hooks@^7.1.1, eslint-plugin-react-refresh@^0.5.6, globals@^17.12.0, tailwindcss@^4.3.5, @tailwindcss/vite@^4.3.5 (+23 more)
 
 ### Community 77 - "CategoriesPage"
 Cohesion: 0.21
@@ -530,7 +527,7 @@ Nodes (10): @ant-design/icons@^6.3.4, SAMPLE_CATEGORIES, CategoryFilterStatus, C
 
 ### Community 78 - "react"
 Cohesion: 0.14
-Nodes (17): App(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage(), ProductItems (+9 more)
+Nodes (18): App(), MainLayoutPage(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage() (+10 more)
 
 ### Community 79 - "compilerOptions"
 Cohesion: 0.08
@@ -541,8 +538,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 83 - "SideBar.tsx"
-Cohesion: 0.14
-Nodes (10): react-icons@^5.7.0, MenuComponentProps, MenuComponent(), MenuComponentProps, siderStyle, itemsAdmin, itemsUser, MenuItem (+2 more)
+Cohesion: 0.12
+Nodes (12): react-icons@^5.7.0, react-router-dom@^7.18.4, MenuComponentProps, MenuComponent(), MenuComponentProps, SideBar, siderStyle, itemsAdmin (+4 more)
 
 ### Community 90 - "repository"
 Cohesion: 0.67
@@ -625,8 +622,8 @@ Cohesion: 0.12
 Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
 
 ### Community 209 - "HeaderComponent.tsx"
-Cohesion: 0.13
-Nodes (16): App(), bottomAffiliateLinks, mainNavSections, AmazonNavbarProps, CartIcon(), departments, languageOptions, LocationPinIcon() (+8 more)
+Cohesion: 0.23
+Nodes (11): AmazonNavbarProps, CartIcon(), departments, languageOptions, LocationPinIcon(), MenuFoldOutlined(), MenuUnfoldOutlined(), Navbar() (+3 more)
 
 ### Community 210 - "compilerOptions"
 Cohesion: 0.29
@@ -638,23 +635,23 @@ Nodes (5): scripts, build, dev, lint, preview
 
 ## Knowledge Gaps
 - **21 isolated node(s):** `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended`, `airbnb`, `plugin:node/recommended` (+16 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 739 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **124 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 740 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **126 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `@tailwindcss/vite` connect `Projects/package.json` to `Projects/package.json`?**
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **What connects `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended` to the rest of the system?**
   _21 weakly-connected nodes found - possible missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Why does `@vitejs/plugin-react` connect `Projects/package.json` to `Projects/package.json`?**
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+- **Why does `vite` connect `Projects/package.json` to `Projects/package.json`?**
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `productItemsController.js` be split into smaller, more focused modules?**
   _Cohesion score 0.07686116700201208 - nodes in this community are weakly interconnected._
-- **Should `rules` be split into smaller, more focused modules?**
-  _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._
-- **Should `package_20261128043200.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.05142857142857143 - nodes in this community are weakly interconnected._
-- **Should `package_20261128041028.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.059800664451827246 - nodes in this community are weakly interconnected._
