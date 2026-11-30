@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "nodemon server.js",
-    "start:prod": "npx cross-env NODE_ENV=production nodemon server.js",
+    "start:prod": "pnpm exec cross-env NODE_ENV=production nodemon server.js",
     "migrate:create": "node-pg-migrate -m database/migrations create",
     "migrate_db": "node ./database/migration_exec.js",
     "seeder": "node ./database/seeders/databaseSeeder.js"
