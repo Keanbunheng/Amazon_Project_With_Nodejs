@@ -1,0 +1,160 @@
+<mxfile host="Electron" agent="Codex">
+  <diagram id="api-architecture" name="API request flow">
+    <mxGraphModel dx="2434" dy="501" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1A1A1A;" value="Node.js API architecture and PostgreSQL request flow" vertex="1">
+          <mxGeometry height="40" width="1000" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#666666;" value="Solid arrows show the normal request path; dashed arrows show returned data or errors." vertex="1">
+          <mxGeometry height="24" width="820" x="42" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend-box" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fillColor=#EAF2FF;strokeColor=#4A86E8;fontStyle=1;fontSize=14;" value="FRONTEND / API CONSUMER (outside this repository)" vertex="1">
+          <mxGeometry height="590" width="370" x="-80" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="frontend-box" style="ellipse;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#4A86E8;fontSize=14;" value="User&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;browser / mobile client&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="125" x="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend" parent="frontend-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=14;" value="Frontend application&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;forms, UI actions, fetch/Axios&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="95" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="request-note" parent="frontend-box" style="note;html=1;whiteSpace=wrap;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" value="Sends JSON HTTP requests&lt;br&gt;GET · POST · PATCH · DELETE" vertex="1">
+          <mxGeometry height="70" width="170" x="99" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="render" parent="frontend-box" style="note;html=1;whiteSpace=wrap;fillColor=#F8CECC;strokeColor=#B85450;fontSize=12;" value="Renders success data&lt;br&gt;or validation/error message" vertex="1">
+          <mxGeometry height="70" width="170" x="99" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="e-user-ui" edge="1" parent="frontend-box" source="user" style="endArrow=block;html=1;strokeColor=#4A86E8;strokeWidth=2;" target="frontend">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-render" edge="1" parent="frontend-box" source="frontend" style="endArrow=block;dashed=1;html=1;strokeColor=#4A86E8;strokeWidth=2;" target="render">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="api-box" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fillColor=#F5F5F5;strokeColor=#666666;fontStyle=1;fontSize=14;" value="NODE.JS / EXPRESS API" vertex="1">
+          <mxGeometry height="590" width="760" x="320" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="server" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="server.js&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;starts Express; verifies PostgreSQL pool&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="275" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="express" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=13;" value="app.js — Express middleware&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;JSON body (10kb) · URL-encoded body · Morgan in development · static public files&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="315" x="45" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="routes" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=13;" value="API routes (API_VERSION defaults to v1)&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;/categories · /products · /productItem&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="280" x="410" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="controllers" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#F8CECC;strokeColor=#B85450;fontSize=13;" value="Resource controllers&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;validate input; choose operation; format JSON response&lt;br&gt;categoriesController · productsController · productItemsController&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="300" x="400" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="features" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=12;" value="Shared list-query behavior&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;factoryHandler + APIFeatures&lt;br&gt;active filter · query filters · search · sort · pagination&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="300" x="45" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="errors" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#FCE4D6;strokeColor=#D79B00;fontSize=12;" value="Error path&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;AppError → catchAsync → global error handler&lt;br&gt;400/404 operational errors; 500 unexpected errors&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="300" x="45" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="orm" parent="api-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#D9EAD3;strokeColor=#6AA84F;fontSize=13;" value="Drizzle ORM&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;findMany/findFirst · insert · update · delete&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="220" x="440" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="data-box" parent="1" style="swimlane;html=1;rounded=1;startSize=30;fillColor=#F3F0FF;strokeColor=#674EA7;fontStyle=1;fontSize=14;" value="DATA ACCESS / POSTGRESQL" vertex="1">
+          <mxGeometry height="590" width="430" x="1120" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="data-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=13;" value="database/db.js&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;dotenv config → pg Pool → Drizzle db&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="80" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="schema" parent="data-box" style="rounded=1;html=1;whiteSpace=wrap;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=13;" value="Drizzle schema &amp; relations&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;categories → products → productItems&lt;br&gt;category parent/child tree&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="270" x="80" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="postgres" parent="data-box" style="shape=cylinder;html=1;whiteSpace=wrap;boundedLbl=1;backgroundOutline=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=14;" value="PostgreSQL database&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;categories · products · productItems&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="90" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="operations" parent="data-box" style="note;html=1;whiteSpace=wrap;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=12;" value="READ: SELECT / related records&lt;br&gt;WRITE: INSERT / UPDATE / DELETE&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Category delete = soft delete; product delete = archive; product item delete = delete row&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="290" x="70" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontStyle=1;fontSize=12;" value="LEGEND" vertex="1">
+          <mxGeometry height="25" width="70" x="-10" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-read" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=left;" value="Read / query" vertex="1">
+          <mxGeometry height="25" width="110" x="90" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-write" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=left;" value="Write / mutation" vertex="1">
+          <mxGeometry height="25" width="125" x="360" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-return" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=left;" value="Response / returned data" vertex="1">
+          <mxGeometry height="25" width="155" x="590" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-error" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=left;" value="Error propagation" vertex="1">
+          <mxGeometry height="25" width="120" x="860" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="e-request" edge="1" parent="1" source="frontend" style="endArrow=block;html=1;strokeColor=#4A86E8;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="express" value="HTTP request + JSON payload">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-express-route" edge="1" parent="1" source="express" style="endArrow=block;html=1;strokeColor=#4A86E8;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="routes" value="matches /api/v{n}/…">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-route-controller" edge="1" parent="1" source="routes" style="endArrow=block;html=1;strokeColor=#4A86E8;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="controllers" value="dispatch by method/path">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-controller-features" edge="1" parent="1" source="controllers" style="endArrow=block;html=1;strokeColor=#6AA84F;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="features" value="list endpoints">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-features-orm" edge="1" parent="1" source="features" style="endArrow=block;html=1;strokeColor=#6AA84F;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="orm" value="build query">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-controller-orm" edge="1" parent="1" source="controllers" style="endArrow=block;html=1;strokeColor=#D79B00;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="orm" value="read or validate + mutate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-server-db" edge="1" parent="1" source="server" style="endArrow=block;html=1;strokeColor=#666666;dashed=1;labelBackgroundColor=#FFFFFF;" target="db" value="startup health check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-orm-db" edge="1" parent="1" source="orm" style="endArrow=block;html=1;strokeColor=#D79B00;strokeWidth=2;" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-db-schema" edge="1" parent="1" source="db" style="endArrow=block;html=1;strokeColor=#674EA7;strokeWidth=2;" target="schema">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-schema-pg" edge="1" parent="1" source="schema" style="endArrow=block;html=1;strokeColor=#D79B00;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="postgres" value="SQL via pool">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pg-orm" edge="1" parent="1" source="postgres" style="endArrow=block;dashed=1;html=1;strokeColor=#6AA84F;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="orm" value="rows / affected record">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-orm-controller" edge="1" parent="1" source="orm" style="endArrow=block;dashed=1;html=1;strokeColor=#6AA84F;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="controllers" value="result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-response" edge="1" parent="1" source="controllers" style="endArrow=block;dashed=1;html=1;strokeColor=#4A86E8;strokeWidth=2;labelBackgroundColor=#FFFFFF;" target="frontend" value="status + message + data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-controller-error" edge="1" parent="1" source="controllers" style="endArrow=block;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;labelBackgroundColor=#FFFFFF;" target="errors" value="validation / not found / async failure">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-error-client" edge="1" parent="1" source="errors" style="endArrow=block;html=1;strokeColor=#B85450;strokeWidth=2;dashed=1;labelBackgroundColor=#FFFFFF;" target="frontend" value="error JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-legend-read" edge="1" parent="1" style="endArrow=block;html=1;strokeColor=#6AA84F;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="65" y="758" as="sourcePoint" />
+            <mxPoint x="85" y="758" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-legend-write" edge="1" parent="1" style="endArrow=block;html=1;strokeColor=#D79B00;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="335" y="758" as="sourcePoint" />
+            <mxPoint x="355" y="758" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-legend-return" edge="1" parent="1" style="endArrow=block;dashed=1;html=1;strokeColor=#4A86E8;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="758" as="sourcePoint" />
+            <mxPoint x="585" y="758" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-legend-error" edge="1" parent="1" style="endArrow=block;dashed=1;html=1;strokeColor=#B85450;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="835" y="758" as="sourcePoint" />
+            <mxPoint x="855" y="758" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
