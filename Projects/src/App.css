@@ -1,8 +1,8 @@
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-}
-body {
-  font-family: Arial, sans-serif;
+@import "tailwindcss";
+@layer base, antd, components, utilities;
+
+@layer base {
+  body {
+    font-family: Arial, sans-serif;
+  }
 }
