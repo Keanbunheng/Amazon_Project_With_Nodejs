@@ -1773,9 +1773,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795978749.4232993,
-    "seen": 1796058735.7424047,
-    "ast_hash": "76a3ac90421614c56bcff4e967b4bf1a",
+    "mtime": 1796059465.3066168,
+    "seen": 1796059810.8899324,
+    "ast_hash": "2f06b8fe941036e06cdd3a65a5ec0955",
     "semantic_hash": ""
   },
   "routes/categoriesRoute.js": {
@@ -2005,9 +2005,9 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1796026147.8432083,
-    "seen": 1796058735.7424235,
-    "ast_hash": "d7133fb5d4ead617b7f4c36aac5e9ae2",
+    "mtime": 1796058887.3320024,
+    "seen": 1796059810.889952,
+    "ast_hash": "9c9200425215c39e62e5f02c4a881233",
     "semantic_hash": ""
   },
   "GEMINI.md": {
@@ -2104,11 +2104,24 @@
     "ast_hash": "230074887eca53670a440ba7477e29ff",
     "semantic_hash": ""
   },
+<<<<<<< HEAD
   "package-lock.json": {
     "mtime": 1795978441.1256027,
     "seen": 1796058735.742445,
     "ast_hash": "10afa85a54bbe9c5e3e3866a6713a7ca",
 >>>>>>> eb990bf (test)
+=======
+  "Projects/pnpm-lock.yaml": {
+    "mtime": 1796059656.1175115,
+    "seen": 1796059810.8899722,
+    "ast_hash": "517c28192eca68d55d44f84ee1bd031c",
+    "semantic_hash": ""
+  },
+  "pnpm-lock.yaml": {
+    "mtime": 1796059292.6704059,
+    "seen": 1796059810.8899744,
+    "ast_hash": "ffbba3d4901ddf83d65b2fefb85efaf8",
+>>>>>>> be8ff94 (test)
     "semantic_hash": ""
   }
 }
