@@ -34,8 +34,14 @@ import type {
   CategoryFormData,
   CategoryFilterStatus,
   CategoryFilterType,
+  DashboardStats,
+  EMPTY_DASHBOARD_STATS,
 } from './categoryTypes';
-import { fetchCategoriesPayload } from './categoryTypes';
+import {
+  fetchCategoriesPayload,
+  fetchMainCategoriesPayload,
+  fetchCategoriesDashboard,
+} from './categoryTypes';
 import { useHomeStore } from '@/store/generalStore';
 import FilterSlotContainer from '@/components/productManagement/tableFeatures/FilterSlotContainer';
 import SummuryCards from '@/components/productManagement/tableFeatures/SummuryCards';
@@ -78,6 +84,10 @@ export function CategoriesPage() {
   const [statusFilter, setStatusFilter] = useState<CategoryFilterStatus>('all');
   const [typeFilter, setTypeFilter] = useState<CategoryFilterType>('all');
   const [parentFilter, setParentFilter] = useState<string>('all');
+  const [rootCategories, setRootCategories] = useState<CategoryItem[]>([]);
+  const [dashboardStats, setDashboardStats] =
+    useState<DashboardStats>(EMPTY_DASHBOARD_STATS);
+  const [tableLoading, setTableLoading] = useState<boolean>(false);
   const [refreshing, setRefreshing] = useState<boolean>(false);
   const [selectedRowKeys, setSelectedRowKeys] = useState<React.Key[]>([]);
 
@@ -100,15 +110,14 @@ export function CategoriesPage() {
     signal?: AbortSignal,
   ) {
     setLoading(true);
+    setTableLoading(true);
     setError(null);
-
     try {
       const res = await fetchCategoriesPayload(params, signal);
-      console.log('Test Show Data: ', res);
 
       if (!signal?.aborted) {
-        setData(res?.data?.categories ?? []);
-        setLength(res?.length ?? 0);
+        setData(res?.data ?? []);
+        // setLength(res?.length ?? 0);
       }
     } catch (err) {
       if (!signal?.aborted) {
@@ -119,21 +128,78 @@ export function CategoriesPage() {
     } finally {
       if (!signal?.aborted) {
         setLoading(false);
+        setTableLoading(false);
       }
     }
   }
   useEffect(() => {
     const controller = new AbortController();
+    // const query = `?page=${currentPage}status=${statusFilter}&`
+    const params = {
+      page: currentPage,
+      limit: pageSize,
+      parentName: parentFilter,
+      status: statusFilter,
+      parentCategoryId: typeFilter,
+    };
 
-    void loadCategories(
-      { page: currentPage, limit: pageSize },
-      controller.signal,
-    );
+    void loadCategories(params, controller.signal);
 
     return () => {
       controller.abort();
     };
-  }, [currentPage, pageSize, setLoading]);
+  }, [
+    currentPage,
+    pageSize,
+    setLoading,
+    statusFilter,
+    typeFilter,
+    parentFilter,
+  ]);
+
+  // Keep parent options independent from the filtered/paginated table data.
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function fetchDashboardInfo(signal?: AbortSignal) {
+      try {
+        const dashboard = await fetchCategoriesDashboard(signal);
+        if (!signal?.aborted) {
+          setDashboardStats(dashboard);
+        }
+      } catch (err) {
+        if (!signal?.aborted) {
+          setError(
+            err instanceof Error
+              ? err.message
+              : 'Unable to load dashboard statistics',
+          );
+        }
+      }
+    }
+    void fetchDashboardInfo(controller.signal);
+
+    void fetchMainCategoriesPayload(controller.signal)
+      .then((mainCategories) => {
+        if (!controller.signal.aborted) {
+          setRootCategories(mainCategories);
+        }
+      })
+      .catch((err) => {
+        if (!controller.signal.aborted) {
+          setError(
+            err instanceof Error
+              ? err.message
+              : 'Unable to load parent categories',
+          );
+        }
+      });
+
+    return () => {
+      controller.abort();
+    };
+  }, []);
+
   // Tree view toggle (display as tree vs flat list)
   const [viewMode, setViewMode] = useState<'flat' | 'tree'>('flat');
 
@@ -145,21 +211,6 @@ export function CategoriesPage() {
     INITIAL_CATEGORY_FORM,
   );
   const [editErrors, setEditErrors] = useState<CategoryFormErrors>({});
-
-  // Root / Main Categories for parent selector
-  const rootCategories = useMemo(() => {
-    return data.filter((c) => c.parentCategoryId === null);
-  }, [data]);
-
-  // Statistics calculation
-  const stats = useMemo(() => {
-    const total = data.length;
-    const active = data.filter((c) => c.isActive).length;
-    const inactive = total - active;
-    const mainCount = data.filter((c) => c.parentCategoryId === null).length;
-    const subCount = data.filter((c) => c.parentCategoryId !== null).length;
-    return { total, active, inactive, mainCount, subCount };
-  }, [data]);
 
   // Filtered dataset
   const filteredData = useMemo(() => {
@@ -185,8 +236,9 @@ export function CategoriesPage() {
 
       // 4. Parent category filter
       if (parentFilter !== 'all') {
-        const parentId = Number(parentFilter);
-        if (item.parentCategoryId !== parentId) return false;
+        const selectedParentName = parentFilter.toLowerCase();
+        const itemParentName = (item.parentName ?? '').toLowerCase();
+        if (itemParentName !== selectedParentName) return false;
       }
 
       return true;
@@ -216,7 +268,7 @@ export function CategoriesPage() {
   const handleResetFilters = () => {
     setSearch('');
     setStatusFilter('all');
-    setTypeFilter('all');
+    setTypeFilter(1);
     setParentFilter('all');
   };
 
@@ -633,25 +685,25 @@ export function CategoriesPage() {
             <SummuryCards
               styleType="sky"
               title="Total Categories"
-              value={stats.total}
+              value={dashboardStats?.totalCategories ?? 0}
               icon={<FolderOpenOutlined />}
             />
             <SummuryCards
               styleType="emerald"
               title="Active Categories"
-              value={stats.active}
+              value={dashboardStats?.activeCategories ?? 0}
               icon={<CheckCircleOutlined />}
             />
             <SummuryCards
               styleType="amber"
               title="Main Categories"
-              value={stats.mainCount}
+              value={dashboardStats?.mainCategories ?? 0}
               icon={<AppstoreOutlined />}
             />
             <SummuryCards
               styleType="indigo"
               title="Subcategories"
-              value={stats.subCount}
+              value={dashboardStats?.subCategories ?? 0}
               icon={<BranchesOutlined />}
             />
           </div>
@@ -688,8 +740,8 @@ export function CategoriesPage() {
                 fontSize: 'w-44',
                 options: [
                   { value: 'all', label: 'All Types' },
-                  { value: 'main', label: 'Main Categories' },
-                  { value: 'sub', label: 'Subcategories' },
+                  { value: 1, label: 'Main Categories' },
+                  { value: 0, label: 'Subcategories' },
                 ],
               },
               {
@@ -701,7 +753,7 @@ export function CategoriesPage() {
                 options: [
                   { value: 'all', label: 'All Parents' },
                   ...rootCategories.map((rc) => ({
-                    value: String(rc.id),
+                    value: rc.categoryName,
                     label: rc.categoryName,
                   })),
                 ],
@@ -731,7 +783,7 @@ export function CategoriesPage() {
         }
         // 5. Refresh & Export
         showRefresh={true}
-        loading={refreshing}
+        loading={tableLoading || refreshing}
         onRefresh={handleRefresh}
         exportAction={{
           label: 'Export CSV',
@@ -786,7 +838,7 @@ export function CategoriesPage() {
         pagination={{
           current: currentPage,
           pageSize,
-          total: length,
+          total: dashboardStats?.totalCategories ?? 0,
           showSizeChanger: true,
           pageSizeOptions: ['5', '10', '20'],
           showTotal: (total, range) =>

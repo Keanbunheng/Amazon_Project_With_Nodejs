@@ -4,6 +4,11 @@
 .custom-management-table .ant-table {
   font-size: 14px !important;
   font-family: inherit !important;
+  min-height: 560px !important;
+}
+
+.custom-management-table .ant-table-container {
+  min-height: 470px !important;
 }
 
 .custom-management-table .ant-table-thead > tr > th {

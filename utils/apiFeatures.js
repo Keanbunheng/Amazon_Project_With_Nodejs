@@ -1,4 +1,20 @@
-import { and, asc, desc, eq, gte, ilike, lte, or } from 'drizzle-orm';
+import {
+  and,
+  asc,
+  desc,
+  eq,
+  gt,
+  gte,
+  ilike,
+  inArray,
+  isNotNull,
+  isNull,
+  lt,
+  lte,
+  ne,
+  notInArray,
+  or,
+} from 'drizzle-orm';
 
 export default class APIFeatures {
   constructor(query = {}, columns = {}) {
@@ -26,26 +42,96 @@ export default class APIFeatures {
     return this;
   }
 
-  // Maps query params to Drizzle comparison operators: eq, gte, lte
+  // Maps whitelisted query params to Drizzle comparison operators.
+  // Supported operators: eq, ne, gt, gte, lt, lte, in, notIn,
+  // isNull, isNotNull, and the category-specific parentCategory operator.
   filter(operators = {}) {
-    Object.entries(operators).forEach(([param, op]) => {
+    Object.entries(operators).forEach(([field, config]) => {
+      const filterConfig =
+        typeof config === 'string' ? { op: config, param: field } : config;
+      const param = filterConfig?.param ?? field;
+      const op = filterConfig?.op ?? 'eq';
       const rawVal = this.query[param];
+
       if (rawVal === undefined || rawVal === null) return;
 
       const strVal = String(rawVal).trim();
-      if (strVal === '') return;
+      if (strVal === '' || strVal.toLowerCase() === 'all') return;
 
-      const col = this.columns[param];
+      const col = this.columns[field];
       if (!col) return;
 
-      const numVal = Number(strVal);
-      const val = Number.isNaN(numVal) ? strVal : numVal;
+      if (op === 'parentCategory') {
+        const parentFilter = strVal.toLowerCase();
 
-      if (op === 'eq') this.state.conditions.push(eq(col, val));
+        if (parentFilter === '0') {
+          this.state.conditions.push(isNotNull(col));
+        }
+        if (parentFilter === '1') {
+          this.state.conditions.push(isNull(col));
+        }
+        return;
+      }
+
+      if (op === 'isNull') {
+        this.state.conditions.push(isNull(col));
+        return;
+      }
+
+      if (op === 'isNotNull') {
+        this.state.conditions.push(isNotNull(col));
+        return;
+      }
+
+      const values = String(rawVal)
+        .split(',')
+        .map((value) => value.trim())
+        .filter(Boolean)
+        .map((value) => this.#parseFilterValue(value, filterConfig));
+
+      if (values.length === 0) return;
+
+      const val = values[0];
+
+      if (op === 'eq') {
+        this.state.conditions.push(
+          val === null ? isNull(col) : eq(col, val),
+        );
+      }
+      if (op === 'ne') {
+        this.state.conditions.push(
+          val === null ? isNotNull(col) : ne(col, val),
+        );
+      }
+      if (op === 'gt') this.state.conditions.push(gt(col, val));
       if (op === 'gte') this.state.conditions.push(gte(col, val));
+      if (op === 'lt') this.state.conditions.push(lt(col, val));
       if (op === 'lte') this.state.conditions.push(lte(col, val));
+      if (op === 'in') this.state.conditions.push(inArray(col, values));
+      if (op === 'notIn') {
+        this.state.conditions.push(notInArray(col, values));
+      }
     });
     return this;
+  }
+
+  #parseFilterValue(value, config = {}) {
+    if (config.type === 'string') return value;
+    if (config.type === 'number') {
+      const numberValue = Number(value);
+      return Number.isNaN(numberValue) ? value : numberValue;
+    }
+    if (config.type === 'boolean') {
+      if (value.toLowerCase() === 'true') return true;
+      if (value.toLowerCase() === 'false') return false;
+      return value;
+    }
+    if (value.toLowerCase() === 'null') return null;
+    if (value.toLowerCase() === 'true') return true;
+    if (value.toLowerCase() === 'false') return false;
+
+    const numberValue = Number(value);
+    return Number.isNaN(numberValue) ? value : numberValue;
   }
 
   // Case-insensitive search across specified columns (e.g. ?search=keyboard)
@@ -62,12 +148,10 @@ export default class APIFeatures {
 
   // Supports ?sort=-1 / ?sort=1 (using `default` col) or ?sort=-price / ?sort=price
   sort(sortable = {}) {
-    const fallback = sortable.default ?? this.columns.id;
-    let orderByClause = fallback ? desc(fallback) : undefined;
-
+    const fallback = sortable.id;
+    let orderByClause = fallback ? asc(fallback) : undefined;
     if (typeof this.query.sort === 'string' && this.query.sort.trim() !== '') {
       const sortVal = this.query.sort.trim();
-
       if (sortVal === '-1' && fallback) {
         orderByClause = desc(fallback);
       } else if (sortVal === '1' && fallback) {

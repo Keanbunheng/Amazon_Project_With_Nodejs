@@ -55,62 +55,53 @@ const getAllCategories = getAllFactory(categories, {
 
 // GET /api/v1/categories/category-summary
 const getCategorySummary = catchAsync(async (req, res, next) => {
-  const sc = alias(categories, 'sc');
-  const sc2 = alias(categories, 'sc2');
+  const cat = alias(categories, 'cat');
+  const parent = alias(categories, 'parent');
+  const child = alias(categories, 'child');
 
-  const idExpr = sql`COALESCE(${sc.id}, ${categories.id})`.mapWith(Number);
-  const subCategoryNameExpr = sc.categoryName;
-  const parentNameExpr = categories.categoryName;
-  const descriptionExpr = sql`COALESCE(${sc.description}, ${categories.description})`;
-  const isActiveExpr =
-    sql`COALESCE(${sc.isActive}, ${categories.isActive})`.mapWith(Boolean);
-  const createdAtExpr = sql`COALESCE(${sc.createdAt}, ${categories.createdAt})`;
-  const updatedAtExpr = sql`COALESCE(${sc.updatedAt}, ${categories.updatedAt})`;
+  const parentNameExpr = parent.categoryName;
 
   const productCountExpr = sql`COALESCE((
-    SELECT COUNT(${products.id})::int
-    FROM ${products}
-    WHERE ${products.categoryId} = ${sql`COALESCE(${sc.id}, ${categories.id})`}
-  ), 0)`.mapWith(Number);
+  SELECT COUNT(${products.id})::int
+  FROM ${products}
+  WHERE ${products.categoryId} = ${cat.id}
+), 0)`.mapWith(Number);
 
   const subcategoriesCountExpr = sql`COALESCE((
-  SELECT COUNT(sc2.id)::int
-  FROM ${categories} AS sc2
-  WHERE sc2.parent_category_id = ${categories.id}
+  SELECT COUNT(${child.id})::int
+  FROM ${categories} AS "child"
+  WHERE ${child.parentCategoryId} = ${cat.id}
 ), 0)`.mapWith(Number);
 
   const columns = {
-    id: idExpr,
+    id: cat.id,
+    parentCategoryId: cat.parentCategoryId,
     parentName: parentNameExpr,
-    subCategoryName: subCategoryNameExpr,
-    description: descriptionExpr,
-    isActive: isActiveExpr,
-    parentCategoryId: sc.parentCategoryId,
-    createdAt: createdAtExpr,
-    updatedAt: updatedAtExpr,
+    categoryName: cat.categoryName,
+    slug: cat.slug,
+    description: cat.description,
+    isActive: cat.isActive,
+    createdAt: cat.createdAt,
+    updatedAt: cat.updatedAt,
     productCount: productCountExpr,
     subcategoriesCount: subcategoriesCountExpr,
   };
 
   const builder = new APIFeatures(req.query, columns)
     .filter({
-      isActive: 'boolean',
-      parentCategoryId: 'number',
+      isActive: 'eq',
+      parentCategoryId: 'parentCategory',
+      parentName: 'eq',
     })
-    .search([
-      categories.categoryName,
-      sc.categoryName,
-      categories.description,
-      sc.description,
-    ]);
+    .search([cat.categoryName, parent.categoryName, cat.description]);
 
   const { whereClause, orderByClause, limit, offset, page } = builder
     .sort({
-      id: idExpr,
+      id: cat.id,
       parentName: parentNameExpr,
-      subCategoryName: subCategoryNameExpr,
-      createdAt: createdAtExpr,
-      updatedAt: updatedAtExpr,
+      categoryName: cat.categoryName,
+      createdAt: cat.createdAt,
+      updatedAt: cat.updatedAt,
       productCount: productCountExpr,
       subcategoriesCount: subcategoriesCountExpr,
     })
@@ -119,23 +110,23 @@ const getCategorySummary = catchAsync(async (req, res, next) => {
 
   let query = db
     .select({
-      id: idExpr,
+      id: cat.id,
+      parentCategoryId: cat.parentCategoryId,
       parentName: parentNameExpr,
-      subCategoryName: subCategoryNameExpr,
-      description: descriptionExpr,
-      isActive: isActiveExpr,
-      createdAt: createdAtExpr,
-      updatedAt: updatedAtExpr,
+      categoryName: cat.categoryName,
+      slug: cat.slug,
+      description: cat.description,
+      isActive: cat.isActive,
+      createdAt: cat.createdAt,
+      updatedAt: cat.updatedAt,
       productCount: productCountExpr,
       subcategoriesCount: subcategoriesCountExpr,
     })
-    .from(categories)
-    .leftJoin(sc, eq(categories.id, sc.parentCategoryId))
-    .where(whereClause);
+    .from(cat)
+    .leftJoin(parent, eq(parent.id, cat.parentCategoryId))
+    .where(whereClause)
+    .orderBy(orderByClause ?? asc(cat.id));
 
-  if (orderByClause) {
-    query = query.orderBy(orderByClause);
-  }
   if (limit !== undefined) {
     query = query.limit(limit);
   }
@@ -144,8 +135,32 @@ const getCategorySummary = catchAsync(async (req, res, next) => {
   }
 
   const rows = await query;
+
   return dataResponse(res, 200, 'success', rows, {
     message: 'Data retrieved successfully.',
+    page,
+  });
+});
+
+// GET /api/v1/categories/stats
+const getCategoryStats = catchAsync(async (req, res, next) => {
+  const [stats] = await db
+    .select({
+      totalCategories: sql`COUNT(*)::int`.mapWith(Number),
+      activeCategories: sql`
+        COUNT(*) FILTER (WHERE ${categories.isActive} = true)::int
+      `.mapWith(Number),
+      mainCategories: sql`
+        COUNT(*) FILTER (WHERE ${categories.parentCategoryId} IS NULL)::int
+      `.mapWith(Number),
+      subCategories: sql`
+        COUNT(*) FILTER (WHERE ${categories.parentCategoryId} IS NOT NULL)::int
+      `.mapWith(Number),
+    })
+    .from(categories);
+
+  return dataResponse(res, 200, 'success', stats, {
+    message: 'Category statistics retrieved successfully.',
   });
 });
 
@@ -446,4 +461,5 @@ export {
   updateCategory,
   deleteCategory,
   getCategorySummary,
+  getCategoryStats,
 };

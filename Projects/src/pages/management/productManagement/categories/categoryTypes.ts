@@ -30,38 +30,91 @@ export interface CategoryFormData {
   description?: string;
   isActive: boolean;
 }
-export interface CategoriesPayload {
+
+// export interface CategoriesPayload {
+//   status?: string;
+//   // page?: number;
+//   // limit?: number;
+//   message: string;
+//   results?: number;
+//   data?: {
+//     categories?: CategoryItem[];
+//   };
+// }
+
+interface CategoriesResponse {
   status?: string;
-  page?: number;
-  limit?: number;
+  message?: string;
   results?: number;
-  data?: {
-    categories?: CategoryItem[];
-  };
+  data?: CategoryItem[];
 }
 
-interface WrappedCategoriesResponse {
+interface RequestResponse {
   status?: number;
   message?: string;
-  data?: CategoriesPayload;
+  data?: CategoriesResponse;
+}
+
+export interface DashboardStats {
+  totalCategories: number;
+  activeCategories: number;
+  mainCategories: number;
+  subCategories: number;
+}
+
+export const EMPTY_DASHBOARD_STATS: DashboardStats = {
+  totalCategories: 0,
+  activeCategories: 0,
+  mainCategories: 0,
+  subCategories: 0,
+};
+
+interface DashboardResponse {
+  status?: string;
+  message?: string;
+  data?: DashboardStats;
+}
+
+export async function fetchCategoriesDashboard(
+  signal?: AbortSignal,
+): Promise<DashboardStats> {
+  if (signal?.aborted) {
+    throw new DOMException('Request aborted', 'AbortError');
+  }
+  const res = (await request(
+    'categories/stats',
+    'GET',
+    {},
+    signal,
+  )) as { status?: number; message?: string; data?: DashboardResponse };
+
+  if (signal?.aborted) {
+    throw new DOMException('Request aborted', 'AbortError');
+  }
+
+  if (typeof res?.status === 'number' && res.status >= 400) {
+    throw new Error(
+      res.message || `Failed to fetch categories (${res.status})`,
+    );
+  }
+
+  return res.data?.data ?? EMPTY_DASHBOARD_STATS;
 }
 
 export async function fetchCategoriesPayload(
   params: { page?: number; limit?: number } = {},
   signal?: AbortSignal,
-): Promise<CategoriesPayload | undefined> {
+): Promise<CategoriesResponse | undefined> {
   if (signal?.aborted) {
     throw new DOMException('Request aborted', 'AbortError');
   }
 
-  const res: WrappedCategoriesResponse = await request(
+  const res = (await request(
     'categories/category-summary',
     'GET',
-    {
-      page: params.page ?? 1,
-      limit: params.limit ?? 10,
-    },
-  );
+    params,
+    signal,
+  )) as RequestResponse;
   if (signal?.aborted) {
     throw new DOMException('Request aborted', 'AbortError');
   }
@@ -74,5 +127,32 @@ export async function fetchCategoriesPayload(
   return res.data;
 }
 
+export async function fetchMainCategoriesPayload(
+  signal?: AbortSignal,
+): Promise<CategoryItem[]> {
+  if (signal?.aborted) {
+    throw new DOMException('Request aborted', 'AbortError');
+  }
+
+  const res = (await request(
+    'categories/main',
+    'GET',
+    {},
+    signal,
+  )) as RequestResponse;
+
+  if (signal?.aborted) {
+    throw new DOMException('Request aborted', 'AbortError');
+  }
+
+  if (typeof res?.status === 'number' && res.status >= 400) {
+    throw new Error(
+      res.message || `Failed to load main categories (${res.status})`,
+    );
+  }
+
+  return res.data?.data ?? [];
+}
+
 export type CategoryFilterStatus = 'all' | 'active' | 'inactive';
-export type CategoryFilterType = 'all' | 'main' | 'sub';
+export type CategoryFilterType = 'all' | 1 | 0;

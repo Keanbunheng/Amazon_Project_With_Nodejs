@@ -23,7 +23,12 @@ interface ValidationError {
  * @author HengZinToo
  * @since 05/08/2026
  */
-export const request = async (url: string = "", method: Method = "GET", data: any = {}) => {
+export const request = async (
+  url: string = "",
+  method: Method = "GET",
+  data: any = {},
+  signal?: AbortSignal,
+) => {
   let headers = "application/json";
   if (data instanceof FormData) {
     headers = "multipart/form-data";
@@ -36,6 +41,7 @@ export const request = async (url: string = "", method: Method = "GET", data: an
     url: config.base_url + url,
     method: method,
     [isGet ? 'params' : 'data']: data,
+    signal,
     headers: {
       Accept: "application/json",
       "Content-Type": headers,
@@ -48,6 +54,10 @@ export const request = async (url: string = "", method: Method = "GET", data: an
       };
     })
     .catch((err) => {
+      if (axios.isCancel(err) || err?.code === 'ERR_CANCELED') {
+        throw err;
+      }
+
       const response = err.response;
       console.log("Test Response: ", err);
 
