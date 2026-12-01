@@ -35,7 +35,6 @@ import type {
   CategoryFilterStatus,
   CategoryFilterType,
   DashboardStats,
-  EMPTY_DASHBOARD_STATS,
 } from './categoryTypes';
 import {
   fetchCategoriesPayload,
@@ -85,8 +84,7 @@ export function CategoriesPage() {
   const [typeFilter, setTypeFilter] = useState<CategoryFilterType>('all');
   const [parentFilter, setParentFilter] = useState<string>('all');
   const [rootCategories, setRootCategories] = useState<CategoryItem[]>([]);
-  const [dashboardStats, setDashboardStats] =
-    useState<DashboardStats>(EMPTY_DASHBOARD_STATS);
+  const [dashboardStats, setDashboardStats] = useState<DashboardStats>(null);
   const [tableLoading, setTableLoading] = useState<boolean>(false);
   const [refreshing, setRefreshing] = useState<boolean>(false);
   const [selectedRowKeys, setSelectedRowKeys] = useState<React.Key[]>([]);
@@ -268,8 +266,21 @@ export function CategoriesPage() {
   const handleResetFilters = () => {
     setSearch('');
     setStatusFilter('all');
-    setTypeFilter(1);
+    setTypeFilter('all');
     setParentFilter('all');
+    setCurrentPage(1);
+    setPageSize(10);
+    setSelectedRowKeys([]);
+  };
+
+  const handleParentFilterChange = (value: string) => {
+    setParentFilter(value);
+    setSearch('');
+    setStatusFilter('all');
+    setTypeFilter('all');
+    setCurrentPage(1);
+    setPageSize(10);
+    setSelectedRowKeys([]);
   };
 
   const handleRefresh = () => {
@@ -748,7 +759,7 @@ export function CategoriesPage() {
                 key: 'parent',
                 label: 'Parent:',
                 value: parentFilter,
-                onChange: (val) => setParentFilter(val),
+                onChange: handleParentFilterChange,
                 fontSize: 'w-52',
                 options: [
                   { value: 'all', label: 'All Parents' },

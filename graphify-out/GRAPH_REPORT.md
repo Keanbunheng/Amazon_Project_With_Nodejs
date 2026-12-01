@@ -1,17 +1,17 @@
 # Graph Report - Amazon_Project_With_Nodejs  (2026-12-02)
 
 ## Corpus Check
-- 208 files · ~49,326 words
+- 208 files · ~49,341 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 19 file(s) not represented in the graph (top: (none) 10, .env 3, .drawio 3)
 
 ## Summary
-- 1985 nodes · 2733 edges · 230 communities (106 shown, 124 thin omitted)
+- 1986 nodes · 2733 edges · 230 communities (105 shown, 125 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c153c72d`
+- Built from commit: `0c389c67`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -214,14 +214,14 @@
 - MainLayoutPage.tsx
 - cross-env@^10.1.0
 - vite.config.ts
-- react
+- App.tsx
 - compilerOptions
 - Projects/package.json
 - HeaderComponent.tsx
 - compilerOptions
 - scripts
-- BookShow.tsx
-- ModalBox.tsx
+- FormActions.tsx
+- menuAdmin/MenuComponent.tsx
 - db_20261128042946.js
 - db_20261128043028.js
 - db_20261128043040.js
@@ -239,7 +239,7 @@
 - db_20261128044142.js
 
 ## God Nodes (most connected - your core abstractions)
-1. `CategoriesPage()` - 27 edges
+1. `CategoriesPage()` - 28 edges
 2. `react` - 26 edges
 3. `AppError` - 25 edges
 4. `compilerOptions` - 21 edges
@@ -251,21 +251,21 @@
 10. `rules` - 16 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `loadCategories()` --calls--> `fetchCategoriesPayload()`  [EXTRACTED]
-  Projects/src/pages/management/productManagement/categories/CategoriesPage.tsx → Projects/src/pages/management/productManagement/categories/categoryTypes.ts
-- `fetchDashboardInfo()` --calls--> `fetchCategoriesDashboard()`  [EXTRACTED]
-  Projects/src/pages/management/productManagement/categories/CategoriesPage.tsx → Projects/src/pages/management/productManagement/categories/categoryTypes.ts
 - `getCategorySummary` --calls--> `APIFeatures`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/apiFeatures.js
 - `getAllFactory()` --calls--> `APIFeatures`  [EXTRACTED]
   app/controllers/factoryHandler.js → utils/apiFeatures.js
 - `createCategory` --calls--> `AppError`  [EXTRACTED]
   app/controllers/categoriesController.js → utils/appError.js
+- `deleteCategory` --calls--> `AppError`  [EXTRACTED]
+  app/controllers/categoriesController.js → utils/appError.js
+- `getCategoryById` --calls--> `AppError`  [EXTRACTED]
+  app/controllers/categoriesController.js → utils/appError.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (230 total, 124 thin omitted)
+## Communities (230 total, 125 thin omitted)
 
 ### Community 0 - "package.json"
 Cohesion: 0.14
@@ -540,8 +540,8 @@ Cohesion: 0.32
 Nodes (5): ActionButton(), ActionButtonProps, MainTableContainer(), MainTableContainerProps, PrimaryActionConfig
 
 ### Community 78 - "CategoriesPage.tsx"
-Cohesion: 0.12
-Nodes (21): SwitchToggle(), SwitchToggleProps, TextAreaBox(), TextAreaBoxProps, TextBox(), TextBoxProps, CategoryFormErrors, INITIAL_CATEGORY_FORM (+13 more)
+Cohesion: 0.10
+Nodes (22): ICON_VARIANTS, ModalBox(), ModalBoxProps, ModalIconVariant, SwitchToggle(), SwitchToggleProps, TextAreaBox(), TextAreaBoxProps (+14 more)
 
 ### Community 79 - "compilerOptions"
 Cohesion: 0.08
@@ -552,8 +552,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 83 - "MainLayoutPage.tsx"
-Cohesion: 0.20
-Nodes (7): MenuComponent(), MenuComponentProps, siderStyle, itemsAdmin, itemsUser, MenuItem, antd
+Cohesion: 0.19
+Nodes (6): MenuComponent(), MenuComponentProps, siderStyle, itemsAdmin, itemsUser, MenuItem
 
 ### Community 90 - "repository"
 Cohesion: 0.67
@@ -632,8 +632,8 @@ Cohesion: 0.67
 Nodes (3): repository, type, url
 
 ### Community 192 - "CategoriesPage"
-Cohesion: 0.11
-Nodes (10): FormActions(), FormActionsProps, FormSubmitVariant, SUBMIT_VARIANTS, CategoriesPage(), fetchDashboardInfo(), handleAddSubmit(), handleEditSubmit() (+2 more)
+Cohesion: 0.14
+Nodes (8): CategoriesPage(), fetchDashboardInfo(), handleAddSubmit(), handleEditSubmit(), loadCategories(), validateCategoryForm(), fetchCategoriesDashboard(), fetchCategoriesPayload()
 
 ### Community 193 - "eslint.config.js"
 Cohesion: 0.18
@@ -647,9 +647,9 @@ Nodes (7): App(), bottomAffiliateLinks, mainNavSections, SideBar, MainLayoutPage
 Cohesion: 0.25
 Nodes (6): @tailwindcss/vite@^4.3.5, vite@^8.3.0, @vitejs/plugin-react@^6.1.1, @tailwindcss/vite, vite, @vitejs/plugin-react
 
-### Community 198 - "react"
-Cohesion: 0.19
-Nodes (9): App(), MenuComponent(), MenuComponentProps, columns, HomePage(), ProductItems, NotFoundPage(), react (+1 more)
+### Community 198 - "App.tsx"
+Cohesion: 0.15
+Nodes (14): App(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage(), ProductItems (+6 more)
 
 ### Community 207 - "compilerOptions"
 Cohesion: 0.12
@@ -671,17 +671,13 @@ Nodes (6): compilerOptions, baseUrl, ignoreDeprecations, paths, files, reference
 Cohesion: 0.40
 Nodes (5): scripts, build, dev, lint, preview
 
-### Community 212 - "BookShow.tsx"
-Cohesion: 0.24
-Nodes (6): BookShow(), ProductItems, CardComponent(), CardComponentProps, ErrorResponse, ValidationError
-
-### Community 213 - "ModalBox.tsx"
+### Community 212 - "FormActions.tsx"
 Cohesion: 0.40
-Nodes (4): ICON_VARIANTS, ModalBox(), ModalBoxProps, ModalIconVariant
+Nodes (4): FormActions(), FormActionsProps, FormSubmitVariant, SUBMIT_VARIANTS
 
 ### Community 226 - "FilterSlotContainer.tsx"
-Cohesion: 0.33
-Nodes (6): FilterOption, FilterSlot(), FilterSlotProps, FilterSlotContainer(), FilterSlotContainerProps, FilterSlotItem
+Cohesion: 0.31
+Nodes (7): FilterOption, FilterSlot(), FilterSlotProps, FilterSlotContainer(), FilterSlotContainerProps, FilterSlotItem, react
 
 ### Community 227 - "CategoriesPage.tsx"
 Cohesion: 0.25
@@ -693,8 +689,8 @@ Nodes (3): SelectBox(), SelectBoxOption, SelectBoxProps
 
 ## Knowledge Gaps
 - **21 isolated node(s):** `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended`, `airbnb`, `plugin:node/recommended` (+16 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 776 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **124 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 778 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **125 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -706,10 +702,10 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
 - **Why does `@tailwindcss/vite` connect `vite.config.ts` to `Projects/package.json`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Why does `vite` connect `vite.config.ts` to `Projects/package.json`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Should `productItemsController.js` be split into smaller, more focused modules?**
   _Cohesion score 0.0747871158830063 - nodes in this community are weakly interconnected._
