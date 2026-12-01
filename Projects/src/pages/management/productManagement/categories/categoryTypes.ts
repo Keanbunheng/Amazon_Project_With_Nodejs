@@ -5,7 +5,7 @@
  * - app/controllers/categoriesController.js
  */
 
-import { request } from "@/Utils/request";
+import { request } from '@/Utils/request';
 
 export interface CategoryItem {
   id: number;
@@ -54,16 +54,22 @@ export async function fetchCategoriesPayload(
     throw new DOMException('Request aborted', 'AbortError');
   }
 
-  const res: WrappedCategoriesResponse = await request('categories', 'GET', {
-    page: params.page ?? 1,
-    limit: params.limit ?? 10,
-  });
+  const res: WrappedCategoriesResponse = await request(
+    'categories/category-summary',
+    'GET',
+    {
+      page: params.page ?? 1,
+      limit: params.limit ?? 10,
+    },
+  );
   if (signal?.aborted) {
     throw new DOMException('Request aborted', 'AbortError');
   }
 
   if (typeof res?.status === 'number' && res.status >= 400) {
-    throw new Error(res.message || `Failed to fetch categories (${res.status})`);
+    throw new Error(
+      res.message || `Failed to fetch categories (${res.status})`,
+    );
   }
   return res.data;
 }

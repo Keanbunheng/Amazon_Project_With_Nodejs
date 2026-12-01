@@ -9,7 +9,11 @@ import {
   ConfigProvider,
 } from 'antd';
 import type { TableProps, TablePaginationConfig } from 'antd';
-import type { ColumnsType, TableRowSelection, ExpandableConfig } from 'antd/es/table/interface';
+import type {
+  ColumnsType,
+  TableRowSelection,
+  ExpandableConfig,
+} from 'antd/es/table/interface';
 import {
   SearchOutlined,
   ReloadOutlined,
@@ -20,6 +24,7 @@ import {
   EyeOutlined,
 } from '@ant-design/icons';
 import './MainTableStyle.css';
+import ActionButton from '@/components/productManagement/tableFeatures/ActionButton';
 
 export interface PrimaryActionConfig {
   label: string;
@@ -138,8 +143,11 @@ export function MainTableContainer<T extends object = any>({
   className = '',
   style,
 }: MainTableContainerProps<T>) {
-  const [internalFiltersVisible, setInternalFiltersVisible] = useState<boolean>(true);
-  const [hiddenColumnKeys, setHiddenColumnKeys] = useState<Record<string, boolean>>({});
+  const [internalFiltersVisible, setInternalFiltersVisible] =
+    useState<boolean>(true);
+  const [hiddenColumnKeys, setHiddenColumnKeys] = useState<
+    Record<string, boolean>
+  >({});
 
   // Column visibility toggling
   const visibleColumns = React.useMemo(() => {
@@ -158,8 +166,8 @@ export function MainTableContainer<T extends object = any>({
         typeof col.title === 'string'
           ? col.title
           : typeof (col as any).titleText === 'string'
-          ? (col as any).titleText
-          : `Column ${idx + 1}`;
+            ? (col as any).titleText
+            : `Column ${idx + 1}`;
 
       return {
         key,
@@ -180,7 +188,9 @@ export function MainTableContainer<T extends object = any>({
               onChange={() => {}}
               className="w-4 h-4 rounded text-blue-600 focus:ring-0 cursor-pointer"
             />
-            <span className="truncate max-w-[180px] font-medium">{titleLabel}</span>
+            <span className="truncate max-w-[180px] font-medium">
+              {titleLabel}
+            </span>
           </div>
         ),
       };
@@ -310,19 +320,31 @@ export function MainTableContainer<T extends object = any>({
               {showSearch && (
                 <Input
                   placeholder={searchPlaceholder}
-                  prefix={<SearchOutlined className="text-slate-400 text-base mr-1" />}
+                  prefix={
+                    <SearchOutlined className="text-slate-400 text-base mr-1" />
+                  }
                   allowClear
                   value={searchValue}
                   onChange={(e) => onSearchChange?.(e.target.value)}
-                  onPressEnter={(e) => onSearch?.((e.target as HTMLInputElement).value)}
+                  onPressEnter={(e) =>
+                    onSearch?.((e.target as HTMLInputElement).value)
+                  }
                   className="custom-input-control border-slate-300 hover:border-sky-500 focus:border-sky-500 shadow-2xs px-3.5"
                 />
               )}
 
               {filterSlot && showFilterToggle && (
-                <Tooltip title={internalFiltersVisible ? 'Collapse filters' : 'Expand filters'}>
+                <Tooltip
+                  title={
+                    internalFiltersVisible
+                      ? 'Collapse filters'
+                      : 'Expand filters'
+                  }
+                >
                   <Button
-                    onClick={() => setInternalFiltersVisible(!internalFiltersVisible)}
+                    onClick={() =>
+                      setInternalFiltersVisible(!internalFiltersVisible)
+                    }
                     icon={<FilterOutlined className="text-sm" />}
                     className={`custom-btn-control px-3.5 border-slate-300 transition-all font-medium ${
                       hasActiveFilters
@@ -361,40 +383,38 @@ export function MainTableContainer<T extends object = any>({
                   trigger={['click']}
                   placement="bottomRight"
                 >
-                  <Tooltip title="Toggle Columns">
-                    <Button
+                  <span className="inline-flex">
+                    <ActionButton
+                      title="Toggle Columns"
                       icon={<EyeOutlined className="text-sm" />}
-                      className="custom-btn-control px-3 border-slate-300 text-slate-700 hover:text-slate-900 font-medium"
-                    >
-                      <span className="hidden sm:inline">Columns</span>
-                    </Button>
-                  </Tooltip>
+                      buttonClassName="inline-flex items-center justify-center gap-2 h-[38px] px-3 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-slate-900 transition-colors cursor-pointer"
+                      spanClassName="hidden sm:inline"
+                      spanContent="Columns"
+                    />
+                  </span>
                 </Dropdown>
               )}
 
               {exportAction && (
-                <Tooltip title="Export table data">
-                  <Button
-                    icon={<DownloadOutlined className="text-sm" />}
-                    loading={exportAction.loading}
-                    onClick={exportAction.onClick}
-                    className="custom-btn-control px-3 border-slate-300 text-slate-700 hover:text-sky-600 font-medium"
-                  >
-                    <span className="hidden sm:inline">
-                      {exportAction.label || 'Export CSV'}
-                    </span>
-                  </Button>
-                </Tooltip>
+                <ActionButton
+                  title="Export table data"
+                  icon={<DownloadOutlined className="text-sm" />}
+                  loading={exportAction.loading}
+                  onClick={exportAction.onClick}
+                  buttonClassName="inline-flex items-center justify-center gap-2 h-[38px] px-3 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-700 hover:border-sky-500 hover:text-sky-600 transition-colors disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer"
+                  spanClassName="hidden sm:inline"
+                  spanContent={exportAction.label || 'Export CSV'}
+                />
               )}
 
               {showRefresh && (
-                <Tooltip title="Refresh data">
-                  <Button
-                    icon={<ReloadOutlined spin={loading} className="text-sm" />}
-                    onClick={onRefresh}
-                    className="custom-btn-control w-9 px-0 border-slate-300 text-slate-700 hover:text-sky-600"
-                  />
-                </Tooltip>
+                <ActionButton
+                  title="Refresh data"
+                  icon={<ReloadOutlined spin={loading} className="text-sm" />}
+                  disabled={loading}
+                  onClick={onRefresh}
+                  buttonClassName="inline-flex items-center justify-center h-[38px] w-[38px] p-0 rounded-lg border border-slate-300 bg-white text-slate-700 hover:border-sky-500 hover:text-sky-600 transition-colors disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer"
+                />
               )}
             </div>
           </div>
@@ -412,7 +432,8 @@ export function MainTableContainer<T extends object = any>({
           <div className="flex items-center justify-between px-5 py-3 bg-sky-50 border border-sky-200 rounded-xl text-sky-950 shadow-xs animate-fadeIn">
             <div className="flex items-center gap-3">
               <span className="text-sm font-bold">
-                {selectedRowKeys.length} {selectedRowKeys.length === 1 ? 'record' : 'records'} selected
+                {selectedRowKeys.length}{' '}
+                {selectedRowKeys.length === 1 ? 'record' : 'records'} selected
               </span>
               {onClearSelection && (
                 <Button
@@ -424,7 +445,9 @@ export function MainTableContainer<T extends object = any>({
                 </Button>
               )}
             </div>
-            {bulkActions && <div className="flex items-center gap-2.5">{bulkActions}</div>}
+            {bulkActions && (
+              <div className="flex items-center gap-2.5">{bulkActions}</div>
+            )}
           </div>
         )}
 

@@ -1,7 +1,9 @@
-import { and, asc, eq, isNull } from 'drizzle-orm';
+import { and, asc, eq, isNull, sql } from 'drizzle-orm';
+import { alias } from 'drizzle-orm/gel-core';
 import { db } from '../../database/db.js';
-import { categories } from '../models/index.js';
+import { categories, products } from '../models/index.js';
 import catchAsync from '../../utils/catchAsync.js';
+import APIFeatures from '../../utils/apiFeatures.js';
 import AppError from '../../utils/appError.js';
 import { getAllFactory } from './factoryHandler.js';
 
@@ -49,6 +51,102 @@ const getAllCategories = getAllFactory(categories, {
   },
   defaultLimit: 20,
   maxLimit: 100,
+});
+
+// GET /api/v1/categories/category-summary
+const getCategorySummary = catchAsync(async (req, res, next) => {
+  const sc = alias(categories, 'sc');
+  const sc2 = alias(categories, 'sc2');
+
+  const idExpr = sql`COALESCE(${sc.id}, ${categories.id})`.mapWith(Number);
+  const subCategoryNameExpr = sc.categoryName;
+  const parentNameExpr = categories.categoryName;
+  const descriptionExpr = sql`COALESCE(${sc.description}, ${categories.description})`;
+  const isActiveExpr =
+    sql`COALESCE(${sc.isActive}, ${categories.isActive})`.mapWith(Boolean);
+  const createdAtExpr = sql`COALESCE(${sc.createdAt}, ${categories.createdAt})`;
+  const updatedAtExpr = sql`COALESCE(${sc.updatedAt}, ${categories.updatedAt})`;
+
+  const productCountExpr = sql`COALESCE((
+    SELECT COUNT(${products.id})::int
+    FROM ${products}
+    WHERE ${products.categoryId} = ${sql`COALESCE(${sc.id}, ${categories.id})`}
+  ), 0)`.mapWith(Number);
+
+  const subcategoriesCountExpr = sql`COALESCE((
+  SELECT COUNT(sc2.id)::int
+  FROM ${categories} AS sc2
+  WHERE sc2.parent_category_id = ${categories.id}
+), 0)`.mapWith(Number);
+
+  const columns = {
+    id: idExpr,
+    parentName: parentNameExpr,
+    subCategoryName: subCategoryNameExpr,
+    description: descriptionExpr,
+    isActive: isActiveExpr,
+    parentCategoryId: sc.parentCategoryId,
+    createdAt: createdAtExpr,
+    updatedAt: updatedAtExpr,
+    productCount: productCountExpr,
+    subcategoriesCount: subcategoriesCountExpr,
+  };
+
+  const builder = new APIFeatures(req.query, columns)
+    .filter({
+      isActive: 'boolean',
+      parentCategoryId: 'number',
+    })
+    .search([
+      categories.categoryName,
+      sc.categoryName,
+      categories.description,
+      sc.description,
+    ]);
+
+  const { whereClause, orderByClause, limit, offset, page } = builder
+    .sort({
+      id: idExpr,
+      parentName: parentNameExpr,
+      subCategoryName: subCategoryNameExpr,
+      createdAt: createdAtExpr,
+      updatedAt: updatedAtExpr,
+      productCount: productCountExpr,
+      subcategoriesCount: subcategoriesCountExpr,
+    })
+    .paginate({ defaultLimit: 20, maxLimit: 100 })
+    .build();
+
+  let query = db
+    .select({
+      id: idExpr,
+      parentName: parentNameExpr,
+      subCategoryName: subCategoryNameExpr,
+      description: descriptionExpr,
+      isActive: isActiveExpr,
+      createdAt: createdAtExpr,
+      updatedAt: updatedAtExpr,
+      productCount: productCountExpr,
+      subcategoriesCount: subcategoriesCountExpr,
+    })
+    .from(categories)
+    .leftJoin(sc, eq(categories.id, sc.parentCategoryId))
+    .where(whereClause);
+
+  if (orderByClause) {
+    query = query.orderBy(orderByClause);
+  }
+  if (limit !== undefined) {
+    query = query.limit(limit);
+  }
+  if (offset !== undefined) {
+    query = query.offset(offset);
+  }
+
+  const rows = await query;
+  return dataResponse(res, 200, 'success', rows, {
+    message: 'Data retrieved successfully.',
+  });
 });
 
 // GET /api/categories/main
@@ -347,4 +445,5 @@ export {
   createCategory,
   updateCategory,
   deleteCategory,
+  getCategorySummary,
 };

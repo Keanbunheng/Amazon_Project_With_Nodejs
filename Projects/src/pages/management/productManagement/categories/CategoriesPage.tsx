@@ -3,10 +3,6 @@ import {
   Tag,
   Switch,
   Button,
-  Select,
-  Modal,
-  Form,
-  Input,
   Drawer,
   Popconfirm,
   message,
@@ -35,11 +31,45 @@ import MainTableContainer from '../mainTableContainer/MainTableContainer';
 // import { SAMPLE_CATEGORIES } from './categorySampleData';
 import type {
   CategoryItem,
+  CategoryFormData,
   CategoryFilterStatus,
   CategoryFilterType,
 } from './categoryTypes';
 import { fetchCategoriesPayload } from './categoryTypes';
 import { useHomeStore } from '@/store/generalStore';
+import FilterSlotContainer from '@/components/productManagement/tableFeatures/FilterSlotContainer';
+import SummuryCards from '@/components/productManagement/tableFeatures/SummuryCards';
+import ActiveButton from '@/components/productManagement/tableFeatures/ActiveButton';
+import TextBox from '@/components/productManagement/modelFeatures/TextBox';
+import SelectBox from '@/components/productManagement/modelFeatures/SelectBox';
+import TextAreaBox from '@/components/productManagement/modelFeatures/TextAreaBox';
+import SwitchToggle from '@/components/productManagement/modelFeatures/SwitchToggle';
+import ModalBox from '@/components/productManagement/modelFeatures/ModalBox';
+import FormActions from '@/components/productManagement/modelFeatures/FormActions';
+
+const INITIAL_CATEGORY_FORM: CategoryFormData = {
+  categoryName: '',
+  slug: '',
+  parentCategoryId: null,
+  description: '',
+  isActive: true,
+};
+
+type CategoryFormErrors = Partial<Record<'categoryName' | 'slug', string>>;
+
+function validateCategoryForm(values: CategoryFormData): CategoryFormErrors {
+  const errors: CategoryFormErrors = {};
+  const trimmedName = values.categoryName.trim();
+  if (!trimmedName) {
+    errors.categoryName = 'Please enter category name';
+  } else if (trimmedName.length > 150) {
+    errors.categoryName = 'Maximum 150 characters';
+  }
+  if (!values.slug?.trim()) {
+    errors.slug = 'Please provide slug';
+  }
+  return errors;
+}
 
 export function CategoriesPage() {
   const [data, setData] = useState<CategoryItem[]>([]);
@@ -107,8 +137,14 @@ export function CategoriesPage() {
   // Tree view toggle (display as tree vs flat list)
   const [viewMode, setViewMode] = useState<'flat' | 'tree'>('flat');
 
-  const [form] = Form.useForm();
-  const [editForm] = Form.useForm();
+  const [addFormData, setAddFormData] = useState<CategoryFormData>(
+    INITIAL_CATEGORY_FORM,
+  );
+  const [addErrors, setAddErrors] = useState<CategoryFormErrors>({});
+  const [editFormData, setEditFormData] = useState<CategoryFormData>(
+    INITIAL_CATEGORY_FORM,
+  );
+  const [editErrors, setEditErrors] = useState<CategoryFormErrors>({});
 
   // Root / Main Categories for parent selector
   const rootCategories = useMemo(() => {
@@ -274,14 +310,21 @@ export function CategoriesPage() {
   };
 
   // Add Category Submit
-  const handleAddSubmit = (values: any) => {
-    const parentId = values.parentCategoryId
-      ? Number(values.parentCategoryId)
+  const handleAddSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const errors = validateCategoryForm(addFormData);
+    if (Object.keys(errors).length > 0) {
+      setAddErrors(errors);
+      return;
+    }
+
+    const parentId = addFormData.parentCategoryId
+      ? Number(addFormData.parentCategoryId)
       : null;
     const parentCat = parentId ? data.find((c) => c.id === parentId) : null;
     const slug =
-      values.slug ||
-      values.categoryName
+      addFormData.slug?.trim() ||
+      addFormData.categoryName
         .toLowerCase()
         .replace(/[^a-z0-9]+/g, '-')
         .replace(/^-|-$/g, '');
@@ -289,10 +332,10 @@ export function CategoriesPage() {
     const newCategory: CategoryItem = {
       id: Math.max(...data.map((c) => c.id), 0) + 1,
       parentCategoryId: parentId,
-      categoryName: values.categoryName.trim(),
+      categoryName: addFormData.categoryName.trim(),
       slug,
-      description: values.description?.trim() || null,
-      isActive: values.isActive ?? true,
+      description: addFormData.description?.trim() || null,
+      isActive: addFormData.isActive ?? true,
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString(),
       parentName: parentCat ? parentCat.categoryName : null,
@@ -303,14 +346,23 @@ export function CategoriesPage() {
     setData((prev) => [newCategory, ...prev]);
     message.success('Category added successfully.');
     setIsAddModalOpen(false);
-    form.resetFields();
+    setAddFormData(INITIAL_CATEGORY_FORM);
+    setAddErrors({});
   };
 
   // Edit Category Submit
-  const handleEditSubmit = (values: any) => {
+  const handleEditSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
     if (!editingCategory) return;
-    const parentId = values.parentCategoryId
-      ? Number(values.parentCategoryId)
+
+    const errors = validateCategoryForm(editFormData);
+    if (Object.keys(errors).length > 0) {
+      setEditErrors(errors);
+      return;
+    }
+
+    const parentId = editFormData.parentCategoryId
+      ? Number(editFormData.parentCategoryId)
       : null;
     const parentCat = parentId ? data.find((c) => c.id === parentId) : null;
 
@@ -319,12 +371,12 @@ export function CategoriesPage() {
         item.id === editingCategory.id
           ? {
               ...item,
-              categoryName: values.categoryName.trim(),
-              slug: values.slug?.trim() || item.slug,
+              categoryName: editFormData.categoryName.trim(),
+              slug: editFormData.slug?.trim() || item.slug,
               parentCategoryId: parentId,
               parentName: parentCat ? parentCat.categoryName : null,
-              description: values.description?.trim() || null,
-              isActive: values.isActive,
+              description: editFormData.description?.trim() || null,
+              isActive: editFormData.isActive,
               updatedAt: new Date().toISOString(),
             }
           : item,
@@ -333,6 +385,7 @@ export function CategoriesPage() {
     message.success('Category updated successfully.');
     setIsEditModalOpen(false);
     setEditingCategory(null);
+    setEditErrors({});
   };
 
   // Table Columns Definition
@@ -517,13 +570,14 @@ export function CategoriesPage() {
               }
               onClick={() => {
                 setEditingCategory(record);
-                editForm.setFieldsValue({
+                setEditFormData({
                   categoryName: record.categoryName,
                   slug: record.slug,
                   parentCategoryId: record.parentCategoryId,
-                  description: record.description,
+                  description: record.description ?? '',
                   isActive: record.isActive,
                 });
+                setEditErrors({});
                 setIsEditModalOpen(true);
               }}
             />
@@ -568,69 +622,38 @@ export function CategoriesPage() {
           label: 'Add Category',
           icon: <PlusOutlined className="text-sm" />,
           onClick: () => {
-            form.resetFields();
-            form.setFieldsValue({ isActive: true });
+            setAddFormData(INITIAL_CATEGORY_FORM);
+            setAddErrors({});
             setIsAddModalOpen(true);
           },
         }}
         // 1. KPI Statistics summary cards (clean, compact & elevated)
         statsSlot={
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5 w-full">
-            <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-xs flex items-center justify-between">
-              <div>
-                <p className="text-2xs font-bold text-slate-400 uppercase tracking-wider m-0">
-                  Total Categories
-                </p>
-                <h3 className="text-2xl font-extrabold text-slate-900 m-0 mt-1 tracking-tight">
-                  {stats.total}
-                </h3>
-              </div>
-              <div className="w-10 h-10 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center text-lg border border-sky-100 shadow-2xs">
-                <FolderOpenOutlined />
-              </div>
-            </div>
-
-            <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-xs flex items-center justify-between">
-              <div>
-                <p className="text-2xs font-bold text-slate-400 uppercase tracking-wider m-0">
-                  Active Categories
-                </p>
-                <h3 className="text-2xl font-extrabold text-emerald-600 m-0 mt-1 tracking-tight">
-                  {stats.active}
-                </h3>
-              </div>
-              <div className="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg border border-emerald-100 shadow-2xs">
-                <CheckCircleOutlined />
-              </div>
-            </div>
-
-            <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-xs flex items-center justify-between">
-              <div>
-                <p className="text-2xs font-bold text-slate-400 uppercase tracking-wider m-0">
-                  Main Categories
-                </p>
-                <h3 className="text-2xl font-extrabold text-amber-600 m-0 mt-1 tracking-tight">
-                  {stats.mainCount}
-                </h3>
-              </div>
-              <div className="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center text-lg border border-amber-100 shadow-2xs">
-                <AppstoreOutlined />
-              </div>
-            </div>
-
-            <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-xs flex items-center justify-between">
-              <div>
-                <p className="text-2xs font-bold text-slate-400 uppercase tracking-wider m-0">
-                  Subcategories
-                </p>
-                <h3 className="text-2xl font-extrabold text-indigo-600 m-0 mt-1 tracking-tight">
-                  {stats.subCount}
-                </h3>
-              </div>
-              <div className="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center text-lg border border-indigo-100 shadow-2xs">
-                <BranchesOutlined />
-              </div>
-            </div>
+            <SummuryCards
+              styleType="sky"
+              title="Total Categories"
+              value={stats.total}
+              icon={<FolderOpenOutlined />}
+            />
+            <SummuryCards
+              styleType="emerald"
+              title="Active Categories"
+              value={stats.active}
+              icon={<CheckCircleOutlined />}
+            />
+            <SummuryCards
+              styleType="amber"
+              title="Main Categories"
+              value={stats.mainCount}
+              icon={<AppstoreOutlined />}
+            />
+            <SummuryCards
+              styleType="indigo"
+              title="Subcategories"
+              value={stats.subCount}
+              icon={<BranchesOutlined />}
+            />
           </div>
         }
         // 2. Search Box
@@ -643,54 +666,48 @@ export function CategoriesPage() {
         hasActiveFilters={hasActiveFilters}
         onResetFilters={handleResetFilters}
         filterSlot={
-          <>
-            {/* Status Filter */}
-            <div className="flex items-center gap-2 text-xs text-slate-700">
-              <span className="font-semibold text-slate-600">Status:</span>
-              <Select
-                value={statusFilter}
-                onChange={(val) => setStatusFilter(val)}
-                className="custom-select-control w-36"
-                options={[
+          <FilterSlotContainer
+            filters={[
+              {
+                key: 'status',
+                label: 'Status:',
+                value: statusFilter,
+                onChange: (val) => setStatusFilter(val),
+                fontSize: 'w-36',
+                options: [
                   { value: 'all', label: 'All Status' },
                   { value: 'active', label: 'Active' },
                   { value: 'inactive', label: 'Inactive' },
-                ]}
-              />
-            </div>
-
-            {/* Type Filter */}
-            <div className="flex items-center gap-2 text-xs text-slate-700">
-              <span className="font-semibold text-slate-600">Type:</span>
-              <Select
-                value={typeFilter}
-                onChange={(val) => setTypeFilter(val)}
-                className="custom-select-control w-44"
-                options={[
+                ],
+              },
+              {
+                key: 'type',
+                label: 'Type:',
+                value: typeFilter,
+                onChange: (val) => setTypeFilter(val),
+                fontSize: 'w-44',
+                options: [
                   { value: 'all', label: 'All Types' },
                   { value: 'main', label: 'Main Categories' },
                   { value: 'sub', label: 'Subcategories' },
-                ]}
-              />
-            </div>
-
-            {/* Parent Category Filter */}
-            <div className="flex items-center gap-2 text-xs text-slate-700">
-              <span className="font-semibold text-slate-600">Parent:</span>
-              <Select
-                value={parentFilter}
-                onChange={(val) => setParentFilter(val)}
-                className="custom-select-control w-52"
-                options={[
+                ],
+              },
+              {
+                key: 'parent',
+                label: 'Parent:',
+                value: parentFilter,
+                onChange: (val) => setParentFilter(val),
+                fontSize: 'w-52',
+                options: [
                   { value: 'all', label: 'All Parents' },
                   ...rootCategories.map((rc) => ({
                     value: String(rc.id),
                     label: rc.categoryName,
                   })),
-                ]}
-              />
-            </div>
-          </>
+                ],
+              },
+            ]}
+          />
         }
         // 4. View Mode Segmented Control (Smooth, clean & interactive)
         customToolsSlot={
@@ -729,20 +746,17 @@ export function CategoriesPage() {
         }}
         bulkActions={
           <>
-            <Button
-              size="small"
+            {/* Active Button In table */}
+            <ActiveButton
               onClick={handleBulkActivate}
-              className="custom-btn-control px-3 bg-white text-emerald-600 border-emerald-300 hover:bg-emerald-50 text-xs"
-            >
-              Activate
-            </Button>
-            <Button
-              size="small"
+              content="Activate"
+              styleType="emerald"
+            />
+            <ActiveButton
               onClick={handleBulkDeactivate}
-              className="custom-btn-control px-3 bg-white text-amber-600 border-amber-300 hover:bg-amber-50 text-xs"
-            >
-              Deactivate
-            </Button>
+              content="Deactivate"
+              styleType="amber"
+            />
             <Popconfirm
               title={<span className="text-sm font-bold">Delete Selected</span>}
               description={
@@ -787,266 +801,192 @@ export function CategoriesPage() {
       />
 
       {/* --- ADD CATEGORY MODAL --- */}
-      <Modal
-        title={
-          <div className="flex items-center gap-2.5 py-1">
-            <div className="p-2 rounded-lg bg-sky-50 text-sky-600 text-base">
-              <PlusOutlined />
-            </div>
-            <span className="font-bold text-slate-900 text-lg">
-              Add New Category
-            </span>
-          </div>
-        }
+      <ModalBox
         open={isAddModalOpen}
-        onCancel={() => setIsAddModalOpen(false)}
-        footer={null}
-        destroyOnClose
-        centered
-        width={560}
+        onClose={() => setIsAddModalOpen(false)}
+        title="Add New Category"
+        icon={<PlusOutlined />}
+        iconVariant="sky"
       >
-        <Form
-          form={form}
-          layout="vertical"
-          onFinish={handleAddSubmit}
-          initialValues={{ isActive: true }}
-          className="mt-4 space-y-3"
-        >
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Category Name
-              </span>
-            }
-            name="categoryName"
-            rules={[
-              { required: true, message: 'Please enter category name' },
-              { max: 150, message: 'Maximum 150 characters' },
-            ]}
-          >
-            <Input
-              placeholder="e.g. Smart Home"
-              className="custom-input-control text-sm"
-              onChange={(e) => {
-                const autoSlug = e.target.value
-                  .toLowerCase()
-                  .replace(/[^a-z0-9]+/g, '-')
-                  .replace(/^-|-$/g, '');
-                form.setFieldsValue({ slug: autoSlug });
-              }}
-            />
-          </Form.Item>
+        <form onSubmit={handleAddSubmit} noValidate className="space-y-4">
+          <TextBox
+            label="Category Name"
+            required
+            placeholder="e.g. Smart Home"
+            value={addFormData.categoryName}
+            error={addErrors.categoryName}
+            onChange={(e) => {
+              const categoryName = e.target.value;
+              const autoSlug = categoryName
+                .toLowerCase()
+                .replace(/[^a-z0-9]+/g, '-')
+                .replace(/^-|-$/g, '');
+              setAddFormData((prev) => ({
+                ...prev,
+                categoryName,
+                slug: autoSlug,
+              }));
+              setAddErrors((prev) => ({
+                ...prev,
+                categoryName: undefined,
+                slug: autoSlug ? undefined : prev.slug,
+              }));
+            }}
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Slug (URL identifier)
-              </span>
-            }
-            name="slug"
-            rules={[{ required: true, message: 'Please provide slug' }]}
-            extra={
-              <span className="text-xs text-slate-500">
-                Auto-generated from name. Must be unique.
-              </span>
-            }
-          >
-            <Input
-              placeholder="smart-home"
-              prefix={<span className="text-slate-400 text-sm">/</span>}
-              className="custom-input-control text-sm"
-            />
-          </Form.Item>
+          <TextBox
+            label="Slug (URL identifier)"
+            required
+            readOnly={true}
+            placeholder="smart-home"
+            prefix="/"
+            value={addFormData.slug ?? ''}
+            error={addErrors.slug}
+            extra="Auto-generated from name. Must be unique."
+            onChange={(e) => {
+              const slug = e.target.value;
+              setAddFormData((prev) => ({ ...prev, slug }));
+              setAddErrors((prev) => ({ ...prev, slug: undefined }));
+            }}
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Parent Category
-              </span>
+          <SelectBox
+            label="Parent Category"
+            allowClear
+            placeholder="Select parent category (optional)"
+            extra="Leave empty to create a top-level Main Category"
+            value={addFormData.parentCategoryId}
+            onChange={(val) =>
+              setAddFormData((prev) => ({
+                ...prev,
+                parentCategoryId: val !== null ? Number(val) : null,
+              }))
             }
-            name="parentCategoryId"
-            extra={
-              <span className="text-xs text-slate-500">
-                Leave empty to create a top-level Main Category
-              </span>
-            }
-          >
-            <Select
-              allowClear
-              placeholder="Select parent category (optional)"
-              className="custom-select-control w-full"
-              options={rootCategories.map((rc) => ({
-                value: rc.id,
-                label: `${rc.categoryName} (#${rc.id})`,
-              }))}
-            />
-          </Form.Item>
+            options={rootCategories.map((rc) => ({
+              value: rc.id,
+              label: `${rc.categoryName} (#${rc.id})`,
+            }))}
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Description
-              </span>
+          <TextAreaBox
+            label="Description"
+            rows={3}
+            placeholder="Describe what products belong in this category..."
+            value={addFormData.description ?? ''}
+            onChange={(e) =>
+              setAddFormData((prev) => ({
+                ...prev,
+                description: e.target.value,
+              }))
             }
-            name="description"
-          >
-            <Input.TextArea
-              rows={3}
-              placeholder="Describe what products belong in this category..."
-              className="rounded-lg text-sm p-2.5 border-slate-300"
-            />
-          </Form.Item>
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Initial Status
-              </span>
+          <SwitchToggle
+            label="Initial Status"
+            checked={addFormData.isActive}
+            checkedText="Active"
+            uncheckedText="Inactive"
+            onChange={(checked) =>
+              setAddFormData((prev) => ({ ...prev, isActive: checked }))
             }
-            name="isActive"
-            valuePropName="checked"
-          >
-            <Switch checkedChildren="Active" unCheckedChildren="Inactive" />
-          </Form.Item>
+          />
 
-          <div className="flex justify-end gap-2.5 pt-3 border-t border-slate-100">
-            <Button
-              onClick={() => setIsAddModalOpen(false)}
-              className="custom-btn-control px-4 text-sm font-medium"
-            >
-              Cancel
-            </Button>
-            <Button
-              type="primary"
-              htmlType="submit"
-              className="custom-btn-control px-5 text-sm font-semibold bg-sky-600"
-            >
-              Create Category
-            </Button>
-          </div>
-        </Form>
-      </Modal>
+          <FormActions
+            onCancel={() => setIsAddModalOpen(false)}
+            submitLabel="Create Category"
+            submitVariant="sky"
+          />
+        </form>
+      </ModalBox>
 
       {/* --- EDIT CATEGORY MODAL --- */}
-      <Modal
-        title={
-          <div className="flex items-center gap-2.5 py-1">
-            <div className="p-2 rounded-lg bg-amber-50 text-amber-600 text-base">
-              <EditOutlined />
-            </div>
-            <span className="font-bold text-slate-900 text-lg">
-              Edit Category: {editingCategory?.categoryName}
-            </span>
-          </div>
-        }
+      <ModalBox
         open={isEditModalOpen}
-        onCancel={() => {
+        onClose={() => {
           setIsEditModalOpen(false);
           setEditingCategory(null);
         }}
-        footer={null}
-        destroyOnClose
-        centered
-        width={560}
+        title={`Edit Category: ${editingCategory?.categoryName ?? ''}`}
+        icon={<EditOutlined />}
+        iconVariant="amber"
       >
-        <Form
-          form={editForm}
-          layout="vertical"
-          onFinish={handleEditSubmit}
-          className="mt-4 space-y-3"
-        >
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Category Name
-              </span>
-            }
-            name="categoryName"
-            rules={[{ required: true, message: 'Please enter category name' }]}
-          >
-            <Input className="custom-input-control text-sm" />
-          </Form.Item>
+        <form onSubmit={handleEditSubmit} noValidate className="space-y-4">
+          <TextBox
+            label="Category Name"
+            required
+            value={editFormData.categoryName}
+            error={editErrors.categoryName}
+            onChange={(e) => {
+              const categoryName = e.target.value;
+              setEditFormData((prev) => ({ ...prev, categoryName }));
+              setEditErrors((prev) => ({ ...prev, categoryName: undefined }));
+            }}
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">Slug</span>
-            }
-            name="slug"
-            rules={[{ required: true, message: 'Please provide slug' }]}
-          >
-            <Input
-              prefix={<span className="text-slate-400 text-sm">/</span>}
-              className="custom-input-control text-sm"
-            />
-          </Form.Item>
+          <TextBox
+            label="Slug"
+            required
+            prefix="/"
+            value={editFormData.slug ?? ''}
+            error={editErrors.slug}
+            onChange={(e) => {
+              const slug = e.target.value;
+              setEditFormData((prev) => ({ ...prev, slug }));
+              setEditErrors((prev) => ({ ...prev, slug: undefined }));
+            }}
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Parent Category
-              </span>
+          <SelectBox
+            label="Parent Category"
+            allowClear
+            placeholder="None (Top Level Category)"
+            value={editFormData.parentCategoryId}
+            onChange={(val) =>
+              setEditFormData((prev) => ({
+                ...prev,
+                parentCategoryId: val !== null ? Number(val) : null,
+              }))
             }
-            name="parentCategoryId"
-          >
-            <Select
-              allowClear
-              placeholder="None (Top Level Category)"
-              className="custom-select-control w-full"
-              options={rootCategories
-                .filter((rc) => rc.id !== editingCategory?.id)
-                .map((rc) => ({
-                  value: rc.id,
-                  label: `${rc.categoryName} (#${rc.id})`,
-                }))}
-            />
-          </Form.Item>
+            options={rootCategories
+              .filter((rc) => rc.id !== editingCategory?.id)
+              .map((rc) => ({
+                value: rc.id,
+                label: `${rc.categoryName} (#${rc.id})`,
+              }))}
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Description
-              </span>
+          <TextAreaBox
+            label="Description"
+            rows={3}
+            value={editFormData.description ?? ''}
+            onChange={(e) =>
+              setEditFormData((prev) => ({
+                ...prev,
+                description: e.target.value,
+              }))
             }
-            name="description"
-          >
-            <Input.TextArea
-              rows={3}
-              className="rounded-lg text-sm p-2.5 border-slate-300"
-            />
-          </Form.Item>
+          />
 
-          <Form.Item
-            label={
-              <span className="font-semibold text-slate-800 text-sm">
-                Status
-              </span>
+          <SwitchToggle
+            label="Status"
+            checked={editFormData.isActive}
+            checkedText="Active"
+            uncheckedText="Inactive"
+            onChange={(checked) =>
+              setEditFormData((prev) => ({ ...prev, isActive: checked }))
             }
-            name="isActive"
-            valuePropName="checked"
-          >
-            <Switch checkedChildren="Active" unCheckedChildren="Inactive" />
-          </Form.Item>
+          />
 
-          <div className="flex justify-end gap-2.5 pt-3 border-t border-slate-100">
-            <Button
-              className="custom-btn-control px-4 text-sm font-medium"
-              onClick={() => {
-                setIsEditModalOpen(false);
-                setEditingCategory(null);
-              }}
-            >
-              Cancel
-            </Button>
-            <Button
-              type="primary"
-              htmlType="submit"
-              className="custom-btn-control px-5 text-sm font-semibold bg-sky-600"
-            >
-              Save Changes
-            </Button>
-          </div>
-        </Form>
-      </Modal>
+          <FormActions
+            onCancel={() => {
+              setIsEditModalOpen(false);
+              setEditingCategory(null);
+            }}
+            submitLabel="Save Changes"
+            submitVariant="sky"
+          />
+        </form>
+      </ModalBox>
 
       {/* --- VIEW CATEGORY DRAWER --- */}
       <Drawer

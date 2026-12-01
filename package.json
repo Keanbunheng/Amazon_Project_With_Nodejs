@@ -15,7 +15,7 @@
     "url": "git+https://github.com/Keanbunheng/Amazon_Project_With_Nodejs.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "", 
   "license": "ISC",
   "type": "module",
   "bugs": {

@@ -98,3 +98,29 @@
 		- createProductItems = POST /api/productItem
 		- updateProductItems = PATCH /api/productItem/3
 		- deleteProductItems = DELETE /api/productItem/3
+
+
+**** We need to create new Alias Route called : /api/v1/categories/category-summary
+- add new route call : category-summary
+- add new controller call: getCategorySummary ( line: 56 )
+- raw sql: SELECT
+    c.id,
+    c.category_name,
+    sc.category_name AS sub_category_name,
+    c.description,
+    c.is_active,
+    c.created_at,
+    c.updated_at,
+
+    (SELECT COUNT(p.id)
+     FROM products p
+     WHERE p.category_id = sc.id) AS product_count,
+
+    (SELECT COUNT(sc2.id)
+     FROM categories sc2
+     WHERE sc2.parent_category_id = c.id) AS subcategories_count
+
+FROM categories c
+LEFT JOIN categories sc
+    ON c.id = sc.parent_category_id;
+    

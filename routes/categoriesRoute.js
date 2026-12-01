@@ -8,6 +8,7 @@ import {
   createCategory,
   updateCategory,
   deleteCategory,
+  getCategorySummary,
 } from '../app/controllers/categoriesController.js';
 
 const router = express.Router({ mergeParams: true });
@@ -16,6 +17,7 @@ const router = express.Router({ mergeParams: true });
 router.route('/main').get(getMainCategories);
 router.route('/:id/subCategories').get(getSubCategoriesBasedOnMainCategories);
 router.route('/slug/:slug').get(getCategoryBySlug);
+router.route('/category-summary').get(getCategorySummary);
 
 router.route('/').get(getAllCategories).post(createCategory);
 
