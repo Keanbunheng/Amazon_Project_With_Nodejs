@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="DKu9_q6Ee7yszeUHoqWs">
-    <mxGraphModel dx="2158" dy="1470" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2655" dy="1771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -20,7 +20,7 @@
           <mxGeometry height="60" width="120" x="-1220" y="-980" as="geometry" />
         </mxCell>
         <mxCell id="B7MxSUd1VteCHmVFS4a5-4" parent="1" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;html=1;" value="&lt;span style=&quot;font-weight: 400; white-space: normal;&quot;&gt;Categories&lt;/span&gt;" vertex="1">
-          <mxGeometry height="270" width="180" x="-1220" y="-645" as="geometry" />
+          <mxGeometry height="270" width="180" x="-1230" y="-630" as="geometry" />
         </mxCell>
         <mxCell id="B7MxSUd1VteCHmVFS4a5-5" parent="B7MxSUd1VteCHmVFS4a5-4" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" value="" vertex="1">
           <mxGeometry height="30" width="180" y="30" as="geometry" />

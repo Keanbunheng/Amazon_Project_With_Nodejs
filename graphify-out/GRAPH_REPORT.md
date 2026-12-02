@@ -1,17 +1,17 @@
-# Graph Report - Amazon_Project_With_Nodejs  (2026-12-02)
+# Graph Report - Amazon_Project_With_Nodejs  (2026-12-03)
 
 ## Corpus Check
-- 208 files · ~49,341 words
+- 207 files · ~49,556 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 19 file(s) not represented in the graph (top: (none) 10, .env 3, .drawio 3)
 
 ## Summary
-- 1986 nodes · 2733 edges · 230 communities (105 shown, 125 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.85)
+- 1995 nodes · 2756 edges · 229 communities (104 shown, 125 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 6 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0c389c67`
+- Built from commit: `60441429`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -59,7 +59,7 @@
 - devDependencies
 - devDependencies
 - dependencies
-- db_20261128042926.js
+- ref_dotenv
 - ref_pg
 - ref_app
 - ref_utils_db
@@ -87,8 +87,7 @@
 - app_20261128043527.js
 - app_20261128043529.js
 - app_20261128043531.js
-- dependencies
-- ref_dotenv
+- db_20261128042956.js
 - db_20261128043027.js
 - db_20261128043038.js
 - devDependencies
@@ -208,26 +207,26 @@
 - server_20261128043643.js
 - server_20261128043647.js
 - drizzle-orm@^0.45.4
-- CategoriesPage
 - eslint.config.js
-- mailtrap@^6.2.1
-- MainLayoutPage.tsx
-- cross-env@^10.1.0
 - vite.config.ts
+- mailtrap@^6.2.1
+- Footer.tsx
+- cross-env@^10.1.0
+- ModalBox.tsx
 - App.tsx
 - compilerOptions
 - Projects/package.json
 - HeaderComponent.tsx
 - compilerOptions
 - scripts
-- FormActions.tsx
-- menuAdmin/MenuComponent.tsx
-- db_20261128042946.js
-- db_20261128043028.js
-- db_20261128043040.js
-- db_20261128043436.js
-- db_20261128043447.js
-- db_20261128043813.js
+- db_20261128042953.js
+- db_20261128043039.js
+- db_20261128043104.js
+- db_20261128043243.js
+- db_20261128043432.js
+- db_20261128043446.js
+- db_20261128043448.js
+- SelectBox.tsx
 - dotenv@^18.0.10
 - morgan@^1.12.1
 - node-pg-migrate@^9.0.0
@@ -235,13 +234,13 @@
 - eslint-plugin-node@^11.1.0
 - FilterSlotContainer.tsx
 - CategoriesPage.tsx
-- SelectBox.tsx
-- db_20261128044142.js
+- Projects/package.json
+- SideBarSupportive.ts
 
 ## God Nodes (most connected - your core abstractions)
-1. `CategoriesPage()` - 28 edges
-2. `react` - 26 edges
-3. `AppError` - 25 edges
+1. `CategoriesPage()` - 30 edges
+2. `AppError` - 25 edges
+3. `react` - 25 edges
 4. `compilerOptions` - 21 edges
 5. `rules` - 17 edges
 6. `rules` - 17 edges
@@ -265,7 +264,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (230 total, 125 thin omitted)
+## Communities (229 total, 125 thin omitted)
 
 ### Community 0 - "package.json"
 Cohesion: 0.14
@@ -276,7 +275,7 @@ Cohesion: 0.09
 Nodes (23): devDependencies, eslint@^8.57.1, eslint-config-airbnb@^19.0.4, eslint-config-prettier@^10.1.8, eslint-plugin-import@^2.32.0, eslint-plugin-jsx-a11y@^6.10.2, eslint-plugin-n@^17.0.0, eslint-plugin-prettier@^5.5.7 (+15 more)
 
 ### Community 2 - "productItemsController.js"
-Cohesion: 0.07
+Cohesion: 0.08
 Nodes (48): app, createCategory, dataResponse(), deleteCategory, getAllCategories, getCategoryById, getCategoryBySlug, getCategoryStats (+40 more)
 
 ### Community 3 - "rules"
@@ -439,9 +438,9 @@ Nodes (19): devDependencies, cross-env@^10.1.0, eslint-config-airbnb@^19.0.4, es
 Cohesion: 0.11
 Nodes (19): dependencies, bcryptjs@^3.0.3, drizzle-orm@^0.45.4, express@^5.3.0, express-rate-limit@^8.7.5, helmet@^8.3.0, jsonwebtoken@^9.0.3, mailtrap@^6.2.1 (+11 more)
 
-### Community 43 - "db_20261128042926.js"
-Cohesion: 0.40
-Nodes (4): db, dotenv, { drizzle }, pool
+### Community 43 - "ref_dotenv"
+Cohesion: 0.11
+Nodes (12): db, dotenv, { drizzle }, pool, db, pool, db, pool (+4 more)
 
 ### Community 44 - "ref_pg"
 Cohesion: 0.12
@@ -523,14 +522,6 @@ Nodes (5): db, dotenv, { drizzle }, pg, pool
 Cohesion: 0.40
 Nodes (4): db, dotenv, { drizzle }, pool
 
-### Community 71 - "dependencies"
-Cohesion: 0.09
-Nodes (22): dependencies, @ant-design/cssinjs@^2.2.0, @ant-design/icons@^6.3.4, antd@^6.6.5, cn@^0.4.0, @fontsource-variable/geist@^5.3.0, lucide-react@^1.47.0, react@^19.2.8 (+14 more)
-
-### Community 72 - "ref_dotenv"
-Cohesion: 0.12
-Nodes (10): db, pool, db, pool, db, pool, db, pool (+2 more)
-
 ### Community 75 - "devDependencies"
 Cohesion: 0.12
 Nodes (17): devDependencies, eslint@^10.10.0, eslint-plugin-react-hooks@^7.1.1, tailwindcss@^4.3.5, @types/node@^24.13.6, @types/react@^19.3.0, @types/react-dom@^19.2.7, @types/react-router-dom@^5.3.3 (+9 more)
@@ -540,8 +531,8 @@ Cohesion: 0.32
 Nodes (5): ActionButton(), ActionButtonProps, MainTableContainer(), MainTableContainerProps, PrimaryActionConfig
 
 ### Community 78 - "CategoriesPage.tsx"
-Cohesion: 0.10
-Nodes (22): ICON_VARIANTS, ModalBox(), ModalBoxProps, ModalIconVariant, SwitchToggle(), SwitchToggleProps, TextAreaBox(), TextAreaBoxProps (+14 more)
+Cohesion: 0.07
+Nodes (31): FormActions(), FormActionsProps, FormSubmitVariant, SUBMIT_VARIANTS, SwitchToggle(), SwitchToggleProps, TextAreaBox(), TextAreaBoxProps (+23 more)
 
 ### Community 79 - "compilerOptions"
 Cohesion: 0.08
@@ -552,8 +543,8 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 83 - "MainLayoutPage.tsx"
-Cohesion: 0.19
-Nodes (6): MenuComponent(), MenuComponentProps, siderStyle, itemsAdmin, itemsUser, MenuItem
+Cohesion: 0.12
+Nodes (16): AntMenuItem, isMenuItem(), MenuComponent(), MenuComponentProps, MenuLevel, normalizeItems(), SidebarMenuItem, SideBar (+8 more)
 
 ### Community 90 - "repository"
 Cohesion: 0.67
@@ -631,33 +622,33 @@ Nodes (3): scripts, start, start:prod
 Cohesion: 0.67
 Nodes (3): repository, type, url
 
-### Community 192 - "CategoriesPage"
-Cohesion: 0.14
-Nodes (8): CategoriesPage(), fetchDashboardInfo(), handleAddSubmit(), handleEditSubmit(), loadCategories(), validateCategoryForm(), fetchCategoriesDashboard(), fetchCategoriesPayload()
-
-### Community 193 - "eslint.config.js"
+### Community 192 - "eslint.config.js"
 Cohesion: 0.18
 Nodes (8): @eslint/js@^10.0.1, eslint-plugin-react-refresh@^0.5.6, globals@^17.12.0, typescript-eslint@^8.69.0, @eslint/js, eslint-plugin-react-refresh, globals, typescript-eslint
 
-### Community 195 - "MainLayoutPage.tsx"
-Cohesion: 0.16
-Nodes (7): App(), bottomAffiliateLinks, mainNavSections, SideBar, MainLayoutPage(), HomeStore, useHomeStore
-
-### Community 197 - "vite.config.ts"
+### Community 193 - "vite.config.ts"
 Cohesion: 0.25
 Nodes (6): @tailwindcss/vite@^4.3.5, vite@^8.3.0, @vitejs/plugin-react@^6.1.1, @tailwindcss/vite, vite, @vitejs/plugin-react
 
+### Community 195 - "Footer.tsx"
+Cohesion: 0.33
+Nodes (3): App(), bottomAffiliateLinks, mainNavSections
+
+### Community 197 - "ModalBox.tsx"
+Cohesion: 0.40
+Nodes (4): ICON_VARIANTS, ModalBox(), ModalBoxProps, ModalIconVariant
+
 ### Community 198 - "App.tsx"
-Cohesion: 0.15
-Nodes (14): App(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage(), ProductItems (+6 more)
+Cohesion: 0.16
+Nodes (15): App(), MainLayoutPage(), BookShow(), ProductItems, CardComponent(), CardComponentProps, columns, HomePage() (+7 more)
 
 ### Community 207 - "compilerOptions"
 Cohesion: 0.12
 Nodes (16): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+8 more)
 
 ### Community 208 - "Projects/package.json"
-Cohesion: 0.15
-Nodes (12): axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, react-dom@^19.2.8, name, private, type, version (+4 more)
+Cohesion: 0.09
+Nodes (22): dependencies, @ant-design/cssinjs@^2.2.0, @ant-design/icons@^6.3.4, antd@^6.6.5, cn@^0.4.0, @fontsource-variable/geist@^5.3.0, lucide-react@^1.47.0, react@^19.2.8 (+14 more)
 
 ### Community 209 - "HeaderComponent.tsx"
 Cohesion: 0.21
@@ -671,41 +662,45 @@ Nodes (6): compilerOptions, baseUrl, ignoreDeprecations, paths, files, reference
 Cohesion: 0.40
 Nodes (5): scripts, build, dev, lint, preview
 
-### Community 212 - "FormActions.tsx"
+### Community 220 - "SelectBox.tsx"
 Cohesion: 0.40
-Nodes (4): FormActions(), FormActionsProps, FormSubmitVariant, SUBMIT_VARIANTS
+Nodes (3): SelectBox(), SelectBoxOption, SelectBoxProps
 
 ### Community 226 - "FilterSlotContainer.tsx"
-Cohesion: 0.31
-Nodes (7): FilterOption, FilterSlot(), FilterSlotProps, FilterSlotContainer(), FilterSlotContainerProps, FilterSlotItem, react
+Cohesion: 0.33
+Nodes (6): FilterOption, FilterSlot(), FilterSlotProps, FilterSlotContainer(), FilterSlotContainerProps, FilterSlotItem
 
 ### Community 227 - "CategoriesPage.tsx"
 Cohesion: 0.25
 Nodes (8): ActiveButton(), ActiveButtonProps, STYLE_VARIANTS, STYLE_VARIANTS, SummuryCards(), SummuryCardsProps, ActiveButtonStyleType, SummuryCards
 
-### Community 228 - "SelectBox.tsx"
-Cohesion: 0.40
-Nodes (3): SelectBox(), SelectBoxOption, SelectBoxProps
+### Community 228 - "Projects/package.json"
+Cohesion: 0.15
+Nodes (12): axios@^1.20.0, @base-ui/react@^1.8.0, class-variance-authority@^0.7.1, react-dom@^19.2.8, name, private, type, version (+4 more)
+
+### Community 229 - "SideBarSupportive.ts"
+Cohesion: 0.22
+Nodes (7): CategoryItem, CategoryWithSubcategories, ProductItem, RequestResponse, ResponseFormat, ErrorResponse, ValidationError
 
 ## Knowledge Gaps
 - **21 isolated node(s):** `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended`, `airbnb`, `plugin:node/recommended` (+16 more)
-  These have ≤1 connection - possible missing edges. (Counts symbols only; 778 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges. (Counts symbols only; 780 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **125 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `cors` connect `dependencies` to `package.json`, `productItemsController.js`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **What connects `airbnb`, `plugin:node/recommended`, `plugin:prettier/recommended` to the rest of the system?**
   _21 weakly-connected nodes found - possible missing edges._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Why does `@tailwindcss/vite` connect `vite.config.ts` to `Projects/package.json`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
+- **Why does `react` connect `App.tsx` to `FilterSlotContainer.tsx`, `CategoriesPage.tsx`, `Projects/package.json`, `ModalBox.tsx`, `CategoriesPage.tsx`, `CategoriesPage.tsx`, `Projects/package.json`, `HeaderComponent.tsx`, `MainLayoutPage.tsx`, `SelectBox.tsx`?**
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
-- **Why does `vite` connect `vite.config.ts` to `Projects/package.json`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
+- **Why does `@tailwindcss/vite` connect `vite.config.ts` to `Projects/package.json`?**
+  _High betweenness centrality (0.018) - this node is a cross-community bridge._
 - **Should `productItemsController.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.0747871158830063 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07552758237689744 - nodes in this community are weakly interconnected._

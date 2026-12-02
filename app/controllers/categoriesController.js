@@ -177,9 +177,16 @@ const getMainCategories = catchAsync(
     const rows = await db.query.categories.findMany({
       where: and(...conditions),
       with: {
-        children: includeInactive
-          ? true
-          : { where: eq(categories.isActive, true) },
+        children: {
+          where: includeInactive ? undefined : eq(categories.isActive, true),
+          with: {
+            products: {
+              with: {
+                items: true,
+              },
+            },
+          },
+        },
       },
       orderBy: [asc(categories.categoryName)],
     });

@@ -11,8 +11,14 @@ interface CategoryItem {
   updatedAt: string;
 }
 
+interface ProductItem {
+  id: number;
+  name: string;
+  brand?: string | null;
+}
+
 export interface CategoryWithSubcategories extends CategoryItem {
-  subCategories?: CategoryItem[];
+  children?: Array<CategoryItem & { products?: ProductItem[] }>;
 }
 
 interface ResponseFormat {
@@ -21,9 +27,13 @@ interface ResponseFormat {
   data: CategoryWithSubcategories[];
 }
 
+interface RequestResponse {
+  data: ResponseFormat;
+}
+
 export async function getMainCategories(): Promise<ResponseFormat | null> {
   try {
-    const res = (await request('categories/main', 'GET')) as ResponseFormat;
+    const res = (await request('categories/main', 'GET')) as RequestResponse;
     console.log(res);
     return res.data;
   } catch (err) {

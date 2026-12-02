@@ -804,9 +804,9 @@
     "semantic_hash": ""
   },
   "Projects/src/Data/sideBarData/SideBarData.ts": {
-    "mtime": 1796060990.1882873,
-    "seen": 1796157907.406596,
-    "ast_hash": "25e265f2d8274c00c43f8317a7754a20",
+    "mtime": 1796233546.7621484,
+    "seen": 1796233869.074525,
+    "ast_hash": "d9dae79ff24a4b0bdb2b3eb5fdfcffb2",
     "semantic_hash": ""
   },
   "Projects/src/Utils/config.ts": {
@@ -816,9 +816,9 @@
     "semantic_hash": ""
   },
   "Projects/src/Utils/request.ts": {
-    "mtime": 1796161852.3493981,
-    "seen": 1796161867.786987,
-    "ast_hash": "1a64ed41fddf48eb4680e9d7e9063804",
+    "mtime": 1796233546.7641468,
+    "seen": 1796233869.074531,
+    "ast_hash": "21112e972d8aad25731c9393298db0dc",
     "semantic_hash": ""
   },
   "Projects/src/components/content/Content.tsx": {
@@ -840,21 +840,15 @@
     "semantic_hash": ""
   },
   "Projects/src/components/sidebar/SideBar.tsx": {
-    "mtime": 1796060990.190705,
-    "seen": 1796157907.4066384,
-    "ast_hash": "06ec90a2d8c7a0a7f74bcfc2ae0bef6d",
+    "mtime": 1796238743.6158338,
+    "seen": 1796240099.8876863,
+    "ast_hash": "91ba02a46532bcac502cc39c0936ae33",
     "semantic_hash": ""
   },
   "Projects/src/components/sidebar/menuAdmin/MenuComponent.tsx": {
-    "mtime": 1796060990.1927044,
-    "seen": 1796157907.4066424,
-    "ast_hash": "1596fbda4daefed9f1cfb8305963d611",
-    "semantic_hash": ""
-  },
-  "Projects/src/components/sidebar/menuComponent/MenuComponent.tsx": {
-    "mtime": 1796060990.1947846,
-    "seen": 1796157907.4066465,
-    "ast_hash": "f7e1765d0dfb2bc558af001e6e678ed6",
+    "mtime": 1796238021.1521468,
+    "seen": 1796238046.745648,
+    "ast_hash": "8bfa789b89e6e4227ba7b4f9071ef2d8",
     "semantic_hash": ""
   },
   "Projects/src/lib/utils.ts": {
@@ -894,21 +888,21 @@
     "semantic_hash": ""
   },
   "Projects/src/pages/management/productManagement/categories/CategoriesPage.tsx": {
-    "mtime": 1796163293.7426572,
-    "seen": 1796163307.5056517,
+    "mtime": 1796163430.8647707,
+    "seen": 1796233869.0746157,
     "ast_hash": "9e999bff5900cc3f4d8b6ed35bdc2f84",
     "semantic_hash": ""
   },
   "Projects/src/pages/management/productManagement/categories/categoryTypes.ts": {
-    "mtime": 1796163128.5666118,
-    "seen": 1796163307.5056548,
-    "ast_hash": "b126f966bbe38c39c9be86d1e4b8333a",
+    "mtime": 1796233546.7751474,
+    "seen": 1796233869.074618,
+    "ast_hash": "d849ae16ecb227d7c8d7f0a9aeaabb18",
     "semantic_hash": ""
   },
   "Projects/src/pages/management/productManagement/mainTableContainer/MainTableContainer.tsx": {
-    "mtime": 1796130340.131088,
-    "seen": 1796157907.4066718,
-    "ast_hash": "f21e08ff387e24340df5812673a8a4b7",
+    "mtime": 1796233546.7761471,
+    "seen": 1796233869.0746205,
+    "ast_hash": "f81744badf2260f772b51136dd0e1958",
     "semantic_hash": ""
   },
   "Projects/src/pages/notFoundPage/NotFoundPage.tsx": {
@@ -954,9 +948,9 @@
     "semantic_hash": ""
   },
   "app/controllers/categoriesController.js": {
-    "mtime": 1796161558.427491,
-    "seen": 1796161569.8982675,
-    "ast_hash": "3f57b2741906b94856a1693082c13017",
+    "mtime": 1796235409.8224938,
+    "seen": 1796235906.513206,
+    "ast_hash": "2368ca8eaea121d5c64e2293fe27603d",
     "semantic_hash": ""
   },
   "app/controllers/errorControllerHandler.js": {
@@ -978,9 +972,9 @@
     "semantic_hash": ""
   },
   "app/controllers/productsController.js": {
-    "mtime": 1795988539.1918204,
-    "seen": 1796157907.4067004,
-    "ast_hash": "4647645255ea131f8a99735c79986804",
+    "mtime": 1796233546.780149,
+    "seen": 1796233869.0746646,
+    "ast_hash": "1dc2f98626f21354a231b35f3aa05d09",
     "semantic_hash": ""
   },
   "app/models/categoriesModel.js": {
@@ -1080,21 +1074,21 @@
     "semantic_hash": ""
   },
   "routes/categoriesRoute.js": {
-    "mtime": 1796161556.7489436,
-    "seen": 1796161569.8983173,
-    "ast_hash": "4b5d7c4538d9f2036749166d06d21c84",
+    "mtime": 1796233546.7811456,
+    "seen": 1796233869.0747077,
+    "ast_hash": "0d853efc34a0c73e815e37e66e076d58",
     "semantic_hash": ""
   },
   "routes/productItemRoute.js": {
-    "mtime": 1795988610.8108552,
-    "seen": 1796157907.406737,
-    "ast_hash": "acac7e1548975a00239f1e826f60b8e5",
+    "mtime": 1796233546.7831473,
+    "seen": 1796233869.0747101,
+    "ast_hash": "f647ada38574172bf6d328ace0a0675c",
     "semantic_hash": ""
   },
   "routes/productsRoute.js": {
-    "mtime": 1795988931.3152876,
-    "seen": 1796157907.406739,
-    "ast_hash": "8791714923ae06a3782dd1df2fcabc6f",
+    "mtime": 1796233546.7851455,
+    "seen": 1796233869.0747118,
+    "ast_hash": "9c863b5ee91353880f9b9f5ae5a18d1a",
     "semantic_hash": ""
   },
   "server.js": {
@@ -1164,9 +1158,9 @@
     "semantic_hash": ""
   },
   "activity_to_do_list/1_Step_BackEnd/Api.txt": {
-    "mtime": 1796161143.4242961,
-    "seen": 1796161569.8983524,
-    "ast_hash": "5e7e8ce6e7d61bb883c75f7d83f75dac",
+    "mtime": 1796233546.7771468,
+    "seen": 1796233869.0747478,
+    "ast_hash": "4a895db819f232098ce50ed6db6579ec",
     "semantic_hash": ""
   },
   "database/seeders/seeders.md": {
@@ -1218,20 +1212,14 @@
     "semantic_hash": ""
   },
   "Projects/src/components/sidebar/SideBarStyle.css": {
-    "mtime": 1796060990.1917057,
-    "seen": 1796157907.4066403,
-    "ast_hash": "79b9dc1f3696dcd5448703c9632d2a9f",
+    "mtime": 1796236631.0433116,
+    "seen": 1796236677.0964718,
+    "ast_hash": "6a829f1b196855acab80b6f11ada850d",
     "semantic_hash": ""
   },
   "Projects/src/components/sidebar/menuAdmin/MenuStyle.css": {
     "mtime": 1796060990.193704,
     "seen": 1796157907.4066448,
-    "ast_hash": "4a28d4bc87c398a63121708fc73e3dc0",
-    "semantic_hash": ""
-  },
-  "Projects/src/components/sidebar/menuComponent/MenuStyle.css": {
-    "mtime": 1796060990.1957848,
-    "seen": 1796157907.4066486,
     "ast_hash": "4a28d4bc87c398a63121708fc73e3dc0",
     "semantic_hash": ""
   },
@@ -1329,6 +1317,18 @@
     "mtime": 1796130340.1115708,
     "seen": 1796157907.4067595,
     "ast_hash": "852f64d834233ec601576986cbdfbf58",
+    "semantic_hash": ""
+  },
+  "Projects/src/components/sidebar/SideBarSupportive.ts": {
+    "mtime": 1796235921.7548904,
+    "seen": 1796235938.716215,
+    "ast_hash": "78ee67c8685344113da5a5e42210168c",
+    "semantic_hash": ""
+  },
+  "Projects/project_plan/CategoriesSideBar_Listing.md": {
+    "mtime": 1796233546.7611475,
+    "seen": 1796233869.07474,
+    "ast_hash": "d8e5038da3a908e6e5114772390a3f0c",
     "semantic_hash": ""
   }
 }
