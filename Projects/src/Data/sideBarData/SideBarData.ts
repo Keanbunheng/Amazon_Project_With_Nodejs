@@ -2,7 +2,7 @@ import type { MenuProps } from 'antd';
 
 type MenuItem = Required<MenuProps>['items'][number];
 
-function getItem(
+export function getItem(
   label: React.ReactNode,
   key: React.Key,
   children?: MenuItem[],
@@ -329,7 +329,7 @@ export const itemsUser: MenuItem[] = [
     getItem('Sign in', 'sign_in'),
   ]),
 ];
-const adminRoute = 'admin/';
+export const adminRoute = 'admin/';
 export const itemsAdmin: MenuItem[] = [
   getItem('Statistics Overview', adminRoute + 'statisticsOverview', [
     getItem('Overviews', adminRoute + 'overviews'),
@@ -340,6 +340,7 @@ export const itemsAdmin: MenuItem[] = [
     getItem('Products', adminRoute + 'products'),
     getItem('Product Items', adminRoute + 'productItem'),
   ]),
+  getItem('Store Item Exist', adminRoute + 'store_items', []),
   getItem('Help & Settings', 'help_settings', [
     getItem('Switch Sidebar', 'user', undefined, '/'),
     getItem('Your Account', adminRoute + 'your_account'),

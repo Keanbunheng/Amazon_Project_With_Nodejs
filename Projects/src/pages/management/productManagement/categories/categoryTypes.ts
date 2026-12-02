@@ -81,12 +81,11 @@ export async function fetchCategoriesDashboard(
   if (signal?.aborted) {
     throw new DOMException('Request aborted', 'AbortError');
   }
-  const res = (await request(
-    'categories/stats',
-    'GET',
-    {},
-    signal,
-  )) as { status?: number; message?: string; data?: DashboardResponse };
+  const res = (await request('categories/stats', 'GET', {}, signal)) as {
+    status?: number;
+    message?: string;
+    data?: DashboardResponse;
+  };
 
   if (signal?.aborted) {
     throw new DOMException('Request aborted', 'AbortError');

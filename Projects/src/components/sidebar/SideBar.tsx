@@ -1,9 +1,20 @@
-import React, { type Dispatch, type SetStateAction } from 'react';
+import React, {
+  useEffect,
+  useMemo,
+  useState,
+  type Dispatch,
+  type SetStateAction,
+} from 'react';
 import { Drawer, Flex } from 'antd';
 import { useLocation } from 'react-router-dom';
 import MenuComponent from '@/components/sidebar/menuComponent/MenuComponent';
-import { itemsUser, itemsAdmin } from '@/Data/sideBarData/SideBarData';
+import { itemsUser, itemsAdmin, getItem } from '@/Data/sideBarData/SideBarData';
 import './SideBarStyle.css';
+import { request } from '@/Utils/request';
+import {
+  getMainCategories,
+  type CategoryWithSubcategories,
+} from './SideBarSupportive';
 const siderStyle: React.CSSProperties = {
   position: 'absolute',
   top: 0,
@@ -28,8 +39,13 @@ const SideBar: React.FC<SideBar> = ({ open, setOpen }) => {
     curr_menu_item: [],
   });
   const isAdminDashboard = pathname.startsWith('/admin');
-  const interfaceMenu = isAdminDashboard ? itemsAdmin : itemsUser;
-  const dashboardTitle = isAdminDashboard ? 'Admin Dashboard' : 'User Dashboard';
+  // const interfaceMenu =
+  const [interfaceMenu, setInterfaceMenu] = useState(
+    isAdminDashboard ? itemsAdmin : itemsUser,
+  );
+  const dashboardTitle = isAdminDashboard
+    ? 'Admin Dashboard'
+    : 'User Dashboard';
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const handleShowSubListItem = (sub_item: any, key: string, label: any) => {
     setIsMainMenu(false);
@@ -47,6 +63,34 @@ const SideBar: React.FC<SideBar> = ({ open, setOpen }) => {
   const onClose = () => {
     setOpen?.(false);
   };
+
+  /**Loading Data into admin Dashboard */
+  // const [categories, setCategories] = useState<CategoryWithSubcategories[]>([]);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function fetchCategories() {
+      const res = await getMainCategories();
+      if (cancelled || !res?.data) return;
+      const testData = itemsAdmin[2];
+      res?.data.map((ele) => {
+        testData.children.push(getItem(ele.categoryName, ele.slug));
+      });
+      // console.log();
+      setInterfaceMenu(testData);
+    }
+    if (dashboardTitle == 'Admin Dashboard') {
+      fetchCategories();
+    } else {
+      return;
+    }
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
   return (
     // <div className="sidebar-container">
     <Drawer
@@ -80,7 +124,7 @@ const SideBar: React.FC<SideBar> = ({ open, setOpen }) => {
           className="menu-list dashboard-menu-transition"
           vertical
         >
-          {interfaceMenu.map((ele, index) => (
+          {interfaceMenu?.map((ele, index) => (
             <MenuComponent
               // eslint-disable-next-line @typescript-eslint/no-explicit-any
               items={(ele as any)?.children}

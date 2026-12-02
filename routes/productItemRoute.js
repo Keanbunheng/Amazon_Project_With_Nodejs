@@ -28,6 +28,8 @@ router.get('/:value', (req, res, next) => {
   req.params.sku = req.params.value;
   return getProductItemBySku(req, res, next);
 });
+
+
 router.route('/:id').patch(updateProductItems).delete(deleteProductItems);
 
 export default router;

@@ -56,6 +56,9 @@ const MenuComponent: React.FC<MenuComponentProps> = ({
           <li
             className={`menu-sidebar-items menu-sidebar-item${index} m_p25`}
             onClick={() => {
+              // if(ele?.key == 'admin'){
+
+              // }
               if (isMainMenu && !ele?.route) {
                 // eslint-disable-next-line @typescript-eslint/no-explicit-any
                 onClick?.(ele, (ele as any)?.key, (ele as any)?.label);

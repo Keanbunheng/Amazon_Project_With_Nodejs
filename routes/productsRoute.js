@@ -12,7 +12,6 @@ import {
 const router = express.Router({ mergeParams: true });
 
 router.route('/').get(getAllProducts).post(createProduct);
-router.get('/:productId/product-items', getProductItemOfProduct);
 
 // /:id and /:brand have the same URL shape. Numeric values are IDs;
 // nonnumeric values are treated as brands.

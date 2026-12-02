@@ -1,6 +1,6 @@
-import config from "./config.ts";
-import axios from "axios";
-import type { AxiosResponse, Method } from "axios";
+import config from './config.ts';
+import axios from 'axios';
+import type { AxiosResponse, Method } from 'axios';
 // import { UserStore } from "../Storages/userStore/UserStore.jsx";
 
 interface ErrorResponse {
@@ -24,18 +24,18 @@ interface ValidationError {
  * @since 05/08/2026
  */
 export const request = async (
-  url: string = "",
-  method: Method = "GET",
+  url: string = '',
+  method: Method = 'GET',
   data: any = {},
   signal?: AbortSignal,
 ) => {
-  let headers = "application/json";
+  let headers = 'application/json';
   if (data instanceof FormData) {
-    headers = "multipart/form-data";
+    headers = 'multipart/form-data';
   }
 
   // Check if the method is GET (case-insensitive)
-  const isGet = method.toUpperCase() === "GET";
+  const isGet = method.toUpperCase() === 'GET';
 
   return axios({
     url: config.base_url + url,
@@ -43,8 +43,8 @@ export const request = async (
     [isGet ? 'params' : 'data']: data,
     signal,
     headers: {
-      Accept: "application/json",
-      "Content-Type": headers,
+      Accept: 'application/json',
+      'Content-Type': headers,
     },
   })
     .then((res: AxiosResponse) => {
@@ -59,7 +59,7 @@ export const request = async (
       }
 
       const response = err.response;
-      console.log("Test Response: ", err);
+      console.log('Test Response: ', err);
 
       const errorData: ErrorResponse = response?.data;
       console.log(errorData);
@@ -69,7 +69,7 @@ export const request = async (
           return {
             message: response.data?.message || response.statusText,
             status: response.status,
-            type: "error",
+            type: 'error',
           };
         }
         case 422: {
@@ -88,13 +88,13 @@ export const request = async (
         }
         case 500: {
           return {
-            message: "Please contact Admin",
+            message: 'Please contact Admin',
             status: response.status,
           };
         }
         default: {
           return {
-            message: errorData?.message || "An unexpected error occurred",
+            message: errorData?.message || 'An unexpected error occurred',
             status: response?.status || 500,
           };
         }

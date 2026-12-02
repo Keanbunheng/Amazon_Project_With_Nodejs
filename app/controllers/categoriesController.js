@@ -247,10 +247,10 @@ const getCategoryById = catchAsync(
   },
 );
 
-// GET /api/categories/slug/:slug
+// GET /api/categories/:categorySlug
 const getCategoryBySlug = catchAsync(
   async function getCategoryBySlug(req, res, next) {
-    const slug = String(req.params.slug || '')
+    const slug = String(req.params.categorySlug || '')
       .trim()
       .toLowerCase();
     if (!slug) {
@@ -267,10 +267,7 @@ const getCategoryBySlug = catchAsync(
     const category = await db.query.categories.findFirst({
       where: and(...conditions),
       with: {
-        parent: true,
-        children: includeInactive
-          ? true
-          : { where: eq(categories.isActive, true) },
+        products: true,
       },
     });
 

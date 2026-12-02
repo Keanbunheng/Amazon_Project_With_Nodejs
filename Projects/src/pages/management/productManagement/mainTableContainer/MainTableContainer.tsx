@@ -465,6 +465,7 @@ export function MainTableContainer<T extends object = any>({
                 : {
                     pageSize: 10,
                     showSizeChanger: true,
+                    placement: ['topEnd'],
                     pageSizeOptions: ['5', '10', '20', '50'],
                     showTotal: (total, range) => (
                       <span className="text-xs font-medium text-slate-500">

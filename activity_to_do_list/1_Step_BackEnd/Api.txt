@@ -130,3 +130,34 @@ FROM categories cat
 LEFT JOIN categories parent
     ON parent.id = cat.parent_category_id
 ORDER BY cat.id;
+
+- Create new route for get information for dashboard categoriesPage.tsx (2026-12-01)
+  Ex route: /api/v1/categories/stats
+  api route: /api/v1/categories/stats
+
+  - Get Controller: getCategoryStats
+
+
+
++ Requirement:  (2026-12-02)
+- Use a route to get the product of a subcategory
+   by slug (/categories/headphones-earbuds)
+   
+  - route location: CategoriesController
+  - purpose: 
+     this route will provide us the product that existing in 
+     each subCategories
+
+- create new route to handle after that route
+  Ex route: /api/v1/categories/dash-cameras-electronics/products/3/items
+  api route: /api/v1/categories/:categorySlug/products/:productId/items
+
+  - Get Controller: getProductBySubcategorySlug
+  - route location: ProductsController
+  - route declare : router
+  .route('/:categorySlug/products/:productId/items')
+  .get(getProductItemOfProduct);
+    - at categoriesRoutes.js
+  - purpose: 
+      use this when we click on a product then it will show the 
+      product_items to us.
