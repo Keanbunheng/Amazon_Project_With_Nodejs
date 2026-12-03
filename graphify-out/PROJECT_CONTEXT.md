@@ -1,12 +1,29 @@
 # Project Context
 
-Last reviewed: 2026-11-29
+Last reviewed: 2026-12-03
 
 This file is a durable working summary of the repository. A code graph is available in `graphify-out/graph.json` and is refreshed with Graphify after code changes.
 
 ## Project purpose
 
-This is an Amazon-style ecommerce backend built with Node.js, Express, PostgreSQL, and Drizzle ORM.
+This repository contains an Amazon-style ecommerce application with two connected parts:
+
+- The Node.js API at the repository root, built with Express, PostgreSQL, and Drizzle ORM.
+- The React UI in `Projects/`, built with React, TypeScript, Vite, Ant Design, Zustand, Axios, and React Router.
+
+The UI uses the current Node.js API as its backend; API integration must preserve the API's `/api/v1` route contracts and run against `http://localhost:3000` during local development.
+
+The project is a learning exercise for building an Amazon-inspired e-commerce application **piece by piece**. Match useful e-commerce behavior and information structure without copying Amazon branding or proprietary implementation.
+
+## Learning roadmap
+
+1. Product discovery: categories, subcategories, products, variants, search, filtering, and product-detail pages.
+2. Shopping cart: variant selection, Zustand state, guest/authenticated carts, quantities, totals, and later database persistence.
+3. Authentication: registration, login, secure sessions or JWT, protected customer/admin routes, and roles.
+4. Checkout and orders: addresses, checkout, order records, inventory updates, customer history, and admin order management.
+5. Production quality: validation, tests, loading/error states, pagination, indexes, environment configuration, and deployment.
+
+The preferred milestone sequence is to implement complete vertical slices: migration/model -> API -> React types/request helper -> UI -> tests.
 
 ## Runtime flow
 
@@ -27,6 +44,7 @@ server.js
 
 ## Repository areas
 
+- `Projects/`: React + TypeScript ecommerce UI. It is a separate Vite/pnpm package and communicates with the Node.js API.
 - `app/models/`: Drizzle table definitions and relations.
 - `app/controllers/`: request handlers and error handling.
 - `routes/`: Express routers.
@@ -36,6 +54,31 @@ server.js
 - `project_architechture/`: Draw.io database diagram and API design notes.
 - `activity_to_do_list/`: personal implementation plan and progress tracker.
 - `graphify-out/`: project knowledge and future graphify outputs.
+
+Frontend-specific context is available at `Projects/graphify-out/PROJECT_CONTEXT.md`.
+
+## React UI area
+
+`Projects/` is the frontend application for this repository. It is not a separate backend or unrelated demo:
+
+- Entry point: `Projects/src/main.tsx`
+- Application routes: `Projects/src/App.tsx`
+- Shared layout: `Projects/src/mainLayoutPage/MainLayoutPage.tsx`
+- Header, sidebar, footer, and content components: `Projects/src/components/`
+- Page implementations: `Projects/src/pages/`
+- Zustand shared state: `Projects/src/store/generalStore.ts`
+- API configuration: `Projects/src/Utils/config.ts`
+- Shared Axios wrapper: `Projects/src/Utils/request.ts`
+
+The frontend uses `Projects/src/Utils/request.ts` to send requests to `config.base_url`, which is currently `http://localhost:3000/api/v1/`. API routes currently include:
+
+- `/api/v1/categories`
+- `/api/v1/products`
+- `/api/v1/productItem`
+
+The Vite development server runs in `Projects/`, while the Express API runs from the repository root on port `3000`. CORS in `app.js` includes localhost ports `5173`, `5174`, and `3001` for local UI development.
+
+Frontend changes must keep UI types and request payloads aligned with the Drizzle models and Express controllers. In particular, category UI types in `Projects/src/pages/management/productManagement/categories/categoryTypes.ts` align with `app/models/categoriesModel.js` and `app/controllers/categoriesController.js`.
 
 ## Database model
 
@@ -110,5 +153,9 @@ The category router registers the collection, main-category, subcategory, slug l
 - Use `catchAsync` for async Express handlers.
 - Use `AppError` for operational errors that should reach the global error middleware.
 - Keep database schema changes in migrations and mirror them in Drizzle models.
+- Treat `Projects/` as the React + TypeScript UI for the Node.js API at the repository root.
+- Update shared API types and request code together when backend endpoint contracts change.
+- Run frontend package commands inside `Projects/` with `pnpm`.
+- Run backend package commands from the repository root.
 - Update the activity list when a feature is completed.
 - Update the architecture diagrams when relationships or API flows change.

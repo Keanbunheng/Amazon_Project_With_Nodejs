@@ -1,5 +1,5 @@
 {
-  "0": "package.json",
+  "0": "devDependencies",
   "1": "MainLayoutPage.tsx",
   "2": "dependencies",
   "3": "SideBar.tsx",
@@ -12,5 +12,15 @@
   "10": "scripts",
   "11": "React + TypeScript + Vite",
   "12": "HomePage_Planning.md",
-  "13": "Content.tsx"
+  "13": "Content.tsx",
+  "14": "CategoriesPage.tsx",
+  "15": "package.json",
+  "16": "ActiveButton.tsx",
+  "17": "MainTableContainer.tsx",
+  "18": "FilterSlotContainer.tsx",
+  "19": "vite.config.ts",
+  "20": "zustand",
+  "21": "typescript@~6.0.2",
+  "22": "AdminSideBar_Listing.md",
+  "23": "CategoriesFetchData.md"
 }
