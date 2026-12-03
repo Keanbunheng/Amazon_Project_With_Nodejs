@@ -7,7 +7,7 @@
    - use slug field for product_filtering
 3. Use the children information to fetch the products records.
    - Use API route:
-     api/v1/categories/main
-     api/v1/categories/:categorySlug
-     api/v1/categories/:categorySlug/products/:productId/items
+     1. api/v1/categories/main
+     2. api/v1/categories/:categorySlug
+     3. api/v1/categories/:categorySlug/products/:productId/items
    - reference: D:\BMU\Bmu_Web\New_Team_Project_With_Nodejs\activity_to_do_list\1_Step_BackEnd\Api.txt
