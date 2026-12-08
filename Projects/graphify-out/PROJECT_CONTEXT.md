@@ -16,10 +16,9 @@ The frontend roadmap is product discovery, shopping cart, authentication, checko
 - TypeScript
 - Vite
 - React Router
-- Ant Design
 - Zustand
 - Axios
-- Tailwind CSS
+- Tailwind CSS v4 (`antd` is legacy only—do not use it for new or updated UI)
 - pnpm
 
 ## API integration
@@ -49,8 +48,8 @@ When backend routes or response shapes change, update the frontend request helpe
 
 ## Agent conventions
 
-- Read this file and `GRAPH_REPORT.md` before modifying the frontend.
-- Run Graphify queries before source searches for architecture or relationship questions.
+- Read this file when planning new frontend features or checking conventions; read `GRAPH_REPORT.md` only for broad architecture reviews.
+- Use Graphify queries before source searches for cross-file or relationship questions; skip Graphify for single-file edits.
 - Run package commands inside `Projects/` with `pnpm`, never with `npm`.
 - Preserve current route contracts and API response handling.
 - Update this context and `Projects/graphify-out/` after structural frontend changes.

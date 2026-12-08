@@ -22,5 +22,6 @@
   "20": "zustand",
   "21": "typescript@~6.0.2",
   "22": "AdminSideBar_Listing.md",
-  "23": "CategoriesFetchData.md"
+  "23": "CategoriesFetchData.md",
+  "24": "Product_Cards_API_Fetching.md"
 }

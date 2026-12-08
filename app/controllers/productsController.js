@@ -106,42 +106,48 @@ const getProductItemOfProduct = catchAsync(async (req, res, next) => {
   });
 });
 
-// GET /api/v1/categories/:slug/:product_id
-// const getProductBySubcategorySlug = catchAsync(
-//   async function getProductBySubcategorySlug(req, res, next) {
-//     const slug = String(req.params.slug || '')
-//       .trim()
-//       .toLowerCase();
-//     if (!slug) {
-//       next(new AppError('Category slug is required', 400));
-//     }
+// GET /api/v1/product/:product_id/:product_item_id
+const getProductCard = catchAsync(
+  async function getProductCard(req, res, next) {
+    const { productId, productItemId } = req.params;
+    if (!productId || !productItemId) {
+      next(new AppError('Product Id and Product Item Id are required.', 400));
+    }
+    const hasItemId = productItemId !== undefined && productItemId !== '';
+    const filters = [eq(productItems.productId, productId)];
+    if (hasItemId) {
+      filters.push(eq(productItems.id, productItemId));
+    }
+    const rows = await db
+      .select({
+        product_item_id: productItems.id,
+        product_name: products.name,
+        brand: products.brand,
+        description: products.description,
+        original_price: productItems.originalPrice,
+        price: productItems.price,
+        qty_in_stock: productItems.qtyInStock,
+        product_image: productItems.productImage,
+        attributes: productItems.attributes,
+        weight_grams: productItems.weightGrams,
+        is_default: productItems.isDefault,
+        category_name: categories.categoryName,
+      })
+      .from(categories)
+      .innerJoin(products, eq(categories.id, products.categoryId))
+      .innerJoin(productItems, eq(products.id, productItems.productId))
+      .where(and(...filters));
+    const product = hasItemId ? (rows[0] ?? null) : rows;
 
-//     const includeInactive = req.query.includeInactive === 'true';
+    if (!product) {
+      next(new AppError('Product not found', 404));
+    }
 
-//     const conditions = [eq(categories.slug, slug)];
-//     if (!includeInactive) {
-//       conditions.push(eq(categories.isActive, true));
-//     }
-
-//     const category = await db.query.categories.findFirst({
-//       where: and(...conditions),
-//       with: {
-//         parent: true,
-//         children: includeInactive
-//           ? true
-//           : { where: eq(categories.isActive, true) },
-//       },
-//     });
-
-//     if (!category) {
-//       next(new AppError('Category not found', 404));
-//     }
-
-//     return dataResponse(res, 200, 'success', category, {
-//       message: 'Category retrieved successfully.',
-//     });
-//   },
-// );
+    return dataResponse(res, 200, 'success', product, {
+      message: 'Product retrieved successfully.',
+    });
+  },
+);
 
 const createProduct = catchAsync(async (req, res, next) => {
   const {
@@ -248,6 +254,7 @@ export {
   getProduct,
   getProductByBrand,
   getProductItemOfProduct,
+  getProductCard,
   createProduct,
   updateProduct,
   deleteProduct,

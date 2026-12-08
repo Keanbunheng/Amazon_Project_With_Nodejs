@@ -7,9 +7,12 @@ import {
   getProductByBrand,
   getProductItemOfProduct,
   updateProduct,
+  getProductCard,
 } from '../app/controllers/productsController.js';
 
 const router = express.Router({ mergeParams: true });
+
+router.route('/:productId/:productItemId').get(getProductCard);
 
 router.route('/').get(getAllProducts).post(createProduct);
 

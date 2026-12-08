@@ -6,6 +6,7 @@ import HomePage from './pages/homePage/HomePage';
 import NotFoundPage from './pages/notFoundPage/NotFoundPage';
 import BookShow from './pages/bookShow/BookShow';
 import CategoriesPage from './pages/management/productManagement/categories/CategoriesPage';
+import ProductShowPage from './pages/management/ShowCards/ProductShowPage';
 
 function App() {
   return (
@@ -15,9 +16,12 @@ function App() {
           <Route path="/" element={<BookShow />} />
           <Route path="/all_videos" element={<HomePage />} />
           <Route path="/included_with_prime" element={<BookShow />} />
-
           {/* Admin Route */}
           <Route path="/admin/categories" element={<CategoriesPage />} />
+          <Route
+            path="/admin/:category/:sub_category/:product_id/:product_item_id"
+            element={<ProductShowPage />}
+          />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

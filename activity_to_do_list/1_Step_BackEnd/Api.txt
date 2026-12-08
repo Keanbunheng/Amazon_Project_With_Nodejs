@@ -161,3 +161,7 @@ ORDER BY cat.id;
   - purpose: 
       use this when we click on a product then it will show the 
       product_items to us.
+
+***** Create new route *************
+Controller: getProductCard
+Route: GET /api/v1/product/:product_id/:product_item_id

@@ -5,7 +5,7 @@
     "price": "22.98",
     "originalPrice": null,
     "qtyInStock": 16,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-001.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -20,7 +20,7 @@
     "price": "41.48",
     "originalPrice": null,
     "qtyInStock": 33,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-002.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -35,7 +35,7 @@
     "price": "29.98",
     "originalPrice": null,
     "qtyInStock": 27,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-003.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -50,7 +50,7 @@
     "price": "48.48",
     "originalPrice": "58.18",
     "qtyInStock": 44,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-004.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -65,7 +65,7 @@
     "price": "36.98",
     "originalPrice": "44.38",
     "qtyInStock": 38,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-005.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -80,7 +80,7 @@
     "price": "55.48",
     "originalPrice": null,
     "qtyInStock": 55,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-006.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -95,7 +95,7 @@
     "price": "43.98",
     "originalPrice": null,
     "qtyInStock": 49,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-007.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -110,7 +110,7 @@
     "price": "62.48",
     "originalPrice": null,
     "qtyInStock": 66,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-008.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -125,7 +125,7 @@
     "price": "50.98",
     "originalPrice": null,
     "qtyInStock": 60,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-009.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -140,7 +140,7 @@
     "price": "69.48",
     "originalPrice": "83.38",
     "qtyInStock": 77,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-010.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -155,7 +155,7 @@
     "price": "57.98",
     "originalPrice": "69.58",
     "qtyInStock": 71,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-011.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -170,7 +170,7 @@
     "price": "76.48",
     "originalPrice": null,
     "qtyInStock": 88,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-012.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -185,7 +185,7 @@
     "price": "64.98",
     "originalPrice": null,
     "qtyInStock": 82,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-013.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -200,7 +200,7 @@
     "price": "83.48",
     "originalPrice": null,
     "qtyInStock": 99,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-014.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -215,7 +215,7 @@
     "price": "71.98",
     "originalPrice": null,
     "qtyInStock": 93,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-015.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -230,7 +230,7 @@
     "price": "90.48",
     "originalPrice": "108.58",
     "qtyInStock": 110,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-016.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -245,7 +245,7 @@
     "price": "78.98",
     "originalPrice": "94.78",
     "qtyInStock": 104,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-017.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -260,7 +260,7 @@
     "price": "97.48",
     "originalPrice": null,
     "qtyInStock": 121,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-018.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -275,7 +275,7 @@
     "price": "85.98",
     "originalPrice": null,
     "qtyInStock": 115,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-019.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -290,7 +290,7 @@
     "price": "104.48",
     "originalPrice": null,
     "qtyInStock": 12,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-020.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -305,7 +305,7 @@
     "price": "92.98",
     "originalPrice": null,
     "qtyInStock": 6,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-021.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -320,7 +320,7 @@
     "price": "111.48",
     "originalPrice": "133.78",
     "qtyInStock": 23,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-022.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -335,7 +335,7 @@
     "price": "99.98",
     "originalPrice": "119.98",
     "qtyInStock": 17,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-023.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -350,7 +350,7 @@
     "price": "118.48",
     "originalPrice": null,
     "qtyInStock": 34,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-024.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -365,7 +365,7 @@
     "price": "106.98",
     "originalPrice": null,
     "qtyInStock": 28,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-025.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
     "attributes": {
       "color": "white",
       "capacity": "512GB",
@@ -380,7 +380,7 @@
     "price": "125.48",
     "originalPrice": null,
     "qtyInStock": 45,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-026.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
     "attributes": {
       "color": "silver",
       "capacity": "1TB",
@@ -395,7 +395,7 @@
     "price": "113.98",
     "originalPrice": null,
     "qtyInStock": 39,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-027.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp",
     "attributes": {
       "color": "silver",
       "capacity": "1TB",
@@ -410,7 +410,7 @@
     "price": "132.48",
     "originalPrice": "158.98",
     "qtyInStock": 56,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-028.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp",
     "attributes": {
       "color": "navy",
       "capacity": "2TB",
@@ -425,7 +425,7 @@
     "price": "120.98",
     "originalPrice": "145.18",
     "qtyInStock": 50,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-029.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp",
     "attributes": {
       "color": "navy",
       "capacity": "2TB",
@@ -440,7 +440,7 @@
     "price": "139.48",
     "originalPrice": null,
     "qtyInStock": 67,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-030.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp",
     "attributes": {
       "color": "slate_gray",
       "capacity": "256GB",
@@ -455,7 +455,7 @@
     "price": "127.98",
     "originalPrice": null,
     "qtyInStock": 61,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-031.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
     "attributes": {
       "color": "slate_gray",
       "capacity": "256GB",
@@ -470,7 +470,7 @@
     "price": "146.48",
     "originalPrice": null,
     "qtyInStock": 78,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-032.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
     "attributes": {
       "color": "forest_green",
       "capacity": "512GB",
@@ -485,7 +485,7 @@
     "price": "134.98",
     "originalPrice": null,
     "qtyInStock": 72,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-033.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
     "attributes": {
       "color": "forest_green",
       "capacity": "512GB",
@@ -500,7 +500,7 @@
     "price": "153.48",
     "originalPrice": "184.18",
     "qtyInStock": 89,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-034.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
     "attributes": {
       "color": "black",
       "capacity": "1TB",
@@ -515,7 +515,7 @@
     "price": "141.98",
     "originalPrice": "170.38",
     "qtyInStock": 83,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-035.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
     "attributes": {
       "color": "black",
       "capacity": "1TB",
@@ -530,7 +530,7 @@
     "price": "160.48",
     "originalPrice": null,
     "qtyInStock": 100,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-036.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
     "attributes": {
       "color": "white",
       "capacity": "2TB",
@@ -545,7 +545,7 @@
     "price": "148.98",
     "originalPrice": null,
     "qtyInStock": 94,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-037.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
     "attributes": {
       "color": "white",
       "capacity": "2TB",
@@ -560,7 +560,7 @@
     "price": "167.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-038.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
     "attributes": {
       "color": "silver",
       "capacity": "256GB",
@@ -575,7 +575,7 @@
     "price": "155.98",
     "originalPrice": null,
     "qtyInStock": 105,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-039.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
     "attributes": {
       "color": "silver",
       "capacity": "256GB",
@@ -590,7 +590,7 @@
     "price": "174.48",
     "originalPrice": "209.38",
     "qtyInStock": 122,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-040.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
     "attributes": {
       "color": "navy",
       "capacity": "512GB",
@@ -605,7 +605,7 @@
     "price": "162.98",
     "originalPrice": "195.58",
     "qtyInStock": 116,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-041.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
     "attributes": {
       "color": "navy",
       "capacity": "512GB",
@@ -620,7 +620,7 @@
     "price": "181.48",
     "originalPrice": null,
     "qtyInStock": 13,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-042.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
     "attributes": {
       "color": "slate_gray",
       "capacity": "1TB",
@@ -635,7 +635,7 @@
     "price": "169.98",
     "originalPrice": null,
     "qtyInStock": 7,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-043.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp",
     "attributes": {
       "color": "slate_gray",
       "capacity": "1TB",
@@ -650,7 +650,7 @@
     "price": "188.48",
     "originalPrice": null,
     "qtyInStock": 24,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-044.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp",
     "attributes": {
       "color": "forest_green",
       "capacity": "2TB",
@@ -665,7 +665,7 @@
     "price": "176.98",
     "originalPrice": null,
     "qtyInStock": 18,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-045.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
     "attributes": {
       "color": "forest_green",
       "capacity": "2TB",
@@ -680,7 +680,7 @@
     "price": "195.48",
     "originalPrice": "234.58",
     "qtyInStock": 35,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-046.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
     "attributes": {
       "color": "black",
       "capacity": "256GB",
@@ -695,7 +695,7 @@
     "price": "183.98",
     "originalPrice": "220.78",
     "qtyInStock": 29,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-047.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp",
     "attributes": {
       "color": "black",
       "capacity": "256GB",
@@ -710,7 +710,7 @@
     "price": "202.48",
     "originalPrice": null,
     "qtyInStock": 46,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-048.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp",
     "attributes": {
       "color": "white",
       "capacity": "512GB",
@@ -725,7 +725,7 @@
     "price": "190.98",
     "originalPrice": null,
     "qtyInStock": 40,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-049.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp",
     "attributes": {
       "color": "white",
       "capacity": "512GB",
@@ -740,7 +740,7 @@
     "price": "209.48",
     "originalPrice": null,
     "qtyInStock": 57,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-050.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp",
     "attributes": {
       "color": "silver",
       "capacity": "1TB",
@@ -755,7 +755,7 @@
     "price": "197.98",
     "originalPrice": null,
     "qtyInStock": 51,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-051.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
     "attributes": {
       "color": "silver",
       "capacity": "1TB",
@@ -770,7 +770,7 @@
     "price": "216.48",
     "originalPrice": "259.78",
     "qtyInStock": 68,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-052.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
     "attributes": {
       "color": "navy",
       "capacity": "2TB",
@@ -785,7 +785,7 @@
     "price": "204.98",
     "originalPrice": "245.98",
     "qtyInStock": 62,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-053.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
     "attributes": {
       "color": "navy",
       "capacity": "2TB",
@@ -800,7 +800,7 @@
     "price": "223.48",
     "originalPrice": null,
     "qtyInStock": 79,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-054.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
     "attributes": {
       "color": "slate_gray",
       "capacity": "256GB",
@@ -815,7 +815,7 @@
     "price": "211.98",
     "originalPrice": null,
     "qtyInStock": 73,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-055.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp",
     "attributes": {
       "color": "slate_gray",
       "capacity": "256GB",
@@ -830,7 +830,7 @@
     "price": "230.48",
     "originalPrice": null,
     "qtyInStock": 90,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-056.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp",
     "attributes": {
       "color": "forest_green",
       "capacity": "512GB",
@@ -845,7 +845,7 @@
     "price": "218.98",
     "originalPrice": null,
     "qtyInStock": 84,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-057.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -859,7 +859,7 @@
     "price": "237.48",
     "originalPrice": "284.98",
     "qtyInStock": 101,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-058.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -873,7 +873,7 @@
     "price": "225.98",
     "originalPrice": "271.18",
     "qtyInStock": 95,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-059.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -887,7 +887,7 @@
     "price": "244.48",
     "originalPrice": null,
     "qtyInStock": 112,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-060.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -901,7 +901,7 @@
     "price": "232.98",
     "originalPrice": null,
     "qtyInStock": 106,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-061.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -915,7 +915,7 @@
     "price": "251.48",
     "originalPrice": null,
     "qtyInStock": 123,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-062.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -929,7 +929,7 @@
     "price": "239.98",
     "originalPrice": null,
     "qtyInStock": 117,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-063.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -943,7 +943,7 @@
     "price": "258.48",
     "originalPrice": "310.18",
     "qtyInStock": 14,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-064.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -957,7 +957,7 @@
     "price": "246.98",
     "originalPrice": "296.38",
     "qtyInStock": 8,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-065.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -971,7 +971,7 @@
     "price": "265.48",
     "originalPrice": null,
     "qtyInStock": 25,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-066.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -985,7 +985,7 @@
     "price": "253.98",
     "originalPrice": null,
     "qtyInStock": 19,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-067.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -999,7 +999,7 @@
     "price": "272.48",
     "originalPrice": null,
     "qtyInStock": 36,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-068.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -1013,7 +1013,7 @@
     "price": "260.98",
     "originalPrice": null,
     "qtyInStock": 30,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-069.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -1027,7 +1027,7 @@
     "price": "279.48",
     "originalPrice": "335.38",
     "qtyInStock": 47,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-070.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -1041,7 +1041,7 @@
     "price": "267.98",
     "originalPrice": "321.58",
     "qtyInStock": 41,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-071.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -1055,7 +1055,7 @@
     "price": "286.48",
     "originalPrice": null,
     "qtyInStock": 58,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-072.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -1069,7 +1069,7 @@
     "price": "274.98",
     "originalPrice": null,
     "qtyInStock": 52,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-073.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -1083,7 +1083,7 @@
     "price": "293.48",
     "originalPrice": null,
     "qtyInStock": 69,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-074.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -1097,7 +1097,7 @@
     "price": "281.98",
     "originalPrice": null,
     "qtyInStock": 63,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-075.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -1111,7 +1111,7 @@
     "price": "15.48",
     "originalPrice": "18.58",
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-076.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -1125,7 +1125,7 @@
     "price": "288.98",
     "originalPrice": "346.78",
     "qtyInStock": 74,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-077.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -1139,7 +1139,7 @@
     "price": "22.48",
     "originalPrice": null,
     "qtyInStock": 91,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-078.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -1153,7 +1153,7 @@
     "price": "295.98",
     "originalPrice": null,
     "qtyInStock": 85,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-079.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -1167,7 +1167,7 @@
     "price": "29.48",
     "originalPrice": null,
     "qtyInStock": 102,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-080.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -1181,7 +1181,7 @@
     "price": "17.98",
     "originalPrice": null,
     "qtyInStock": 96,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-081.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -1195,7 +1195,7 @@
     "price": "36.48",
     "originalPrice": "43.78",
     "qtyInStock": 113,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-082.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -1209,7 +1209,7 @@
     "price": "24.98",
     "originalPrice": "29.98",
     "qtyInStock": 107,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-083.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -1223,7 +1223,7 @@
     "price": "43.48",
     "originalPrice": null,
     "qtyInStock": 124,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-084.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -1237,7 +1237,7 @@
     "price": "31.98",
     "originalPrice": null,
     "qtyInStock": 118,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-085.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -1251,7 +1251,7 @@
     "price": "50.48",
     "originalPrice": null,
     "qtyInStock": 15,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-086.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -1265,7 +1265,7 @@
     "price": "38.98",
     "originalPrice": null,
     "qtyInStock": 9,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-087.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -1279,7 +1279,7 @@
     "price": "57.48",
     "originalPrice": "68.98",
     "qtyInStock": 26,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-088.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -1293,7 +1293,7 @@
     "price": "45.98",
     "originalPrice": "55.18",
     "qtyInStock": 20,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-089.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -1307,7 +1307,7 @@
     "price": "64.48",
     "originalPrice": null,
     "qtyInStock": 37,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-090.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -1321,7 +1321,7 @@
     "price": "52.98",
     "originalPrice": null,
     "qtyInStock": 31,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-091.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -1335,7 +1335,7 @@
     "price": "71.48",
     "originalPrice": null,
     "qtyInStock": 48,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-092.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -1349,7 +1349,7 @@
     "price": "59.98",
     "originalPrice": null,
     "qtyInStock": 42,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-093.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -1363,7 +1363,7 @@
     "price": "78.48",
     "originalPrice": "94.18",
     "qtyInStock": 59,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-094.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -1377,7 +1377,7 @@
     "price": "66.98",
     "originalPrice": "80.38",
     "qtyInStock": 53,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-095.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -1391,7 +1391,7 @@
     "price": "85.48",
     "originalPrice": null,
     "qtyInStock": 70,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-096.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -1405,7 +1405,7 @@
     "price": "73.98",
     "originalPrice": null,
     "qtyInStock": 64,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-097.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -1419,7 +1419,7 @@
     "price": "92.48",
     "originalPrice": null,
     "qtyInStock": 81,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-098.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -1433,7 +1433,7 @@
     "price": "80.98",
     "originalPrice": null,
     "qtyInStock": 75,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-099.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -1447,7 +1447,7 @@
     "price": "99.48",
     "originalPrice": "119.38",
     "qtyInStock": 92,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-100.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -1461,7 +1461,7 @@
     "price": "87.98",
     "originalPrice": "105.58",
     "qtyInStock": 86,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-101.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -1475,7 +1475,7 @@
     "price": "106.48",
     "originalPrice": null,
     "qtyInStock": 103,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-102.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -1489,7 +1489,7 @@
     "price": "94.98",
     "originalPrice": null,
     "qtyInStock": 97,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-103.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -1503,7 +1503,7 @@
     "price": "113.48",
     "originalPrice": null,
     "qtyInStock": 114,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-104.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -1517,7 +1517,7 @@
     "price": "101.98",
     "originalPrice": null,
     "qtyInStock": 108,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-105.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -1531,7 +1531,7 @@
     "price": "120.48",
     "originalPrice": "144.58",
     "qtyInStock": 5,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-106.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -1545,7 +1545,7 @@
     "price": "108.98",
     "originalPrice": "130.78",
     "qtyInStock": 119,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-107.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -1559,7 +1559,7 @@
     "price": "127.48",
     "originalPrice": null,
     "qtyInStock": 16,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-108.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -1573,7 +1573,7 @@
     "price": "115.98",
     "originalPrice": null,
     "qtyInStock": 10,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-109.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -1587,7 +1587,7 @@
     "price": "134.48",
     "originalPrice": null,
     "qtyInStock": 27,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-110.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -1601,7 +1601,7 @@
     "price": "122.98",
     "originalPrice": null,
     "qtyInStock": 21,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-111.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -1615,7 +1615,7 @@
     "price": "141.48",
     "originalPrice": "169.78",
     "qtyInStock": 38,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-112.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -1629,7 +1629,7 @@
     "price": "129.98",
     "originalPrice": "155.98",
     "qtyInStock": 32,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-113.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -1643,7 +1643,7 @@
     "price": "148.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-114.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -1657,7 +1657,7 @@
     "price": "136.98",
     "originalPrice": null,
     "qtyInStock": 43,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-115.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -1671,7 +1671,7 @@
     "price": "155.48",
     "originalPrice": null,
     "qtyInStock": 60,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-116.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -1685,7 +1685,7 @@
     "price": "143.98",
     "originalPrice": null,
     "qtyInStock": 54,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-117.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -1699,7 +1699,7 @@
     "price": "162.48",
     "originalPrice": "194.98",
     "qtyInStock": 71,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-118.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -1713,7 +1713,7 @@
     "price": "150.98",
     "originalPrice": "181.18",
     "qtyInStock": 65,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-119.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -1727,7 +1727,7 @@
     "price": "169.48",
     "originalPrice": null,
     "qtyInStock": 82,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-120.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -1741,7 +1741,7 @@
     "price": "157.98",
     "originalPrice": null,
     "qtyInStock": 76,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-121.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -1755,7 +1755,7 @@
     "price": "176.48",
     "originalPrice": null,
     "qtyInStock": 93,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-122.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -1769,7 +1769,7 @@
     "price": "164.98",
     "originalPrice": null,
     "qtyInStock": 87,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-123.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -1783,7 +1783,7 @@
     "price": "183.48",
     "originalPrice": "220.18",
     "qtyInStock": 104,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-124.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -1797,7 +1797,7 @@
     "price": "171.98",
     "originalPrice": "206.38",
     "qtyInStock": 98,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-125.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -1811,7 +1811,7 @@
     "price": "190.48",
     "originalPrice": null,
     "qtyInStock": 115,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-126.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -1825,7 +1825,7 @@
     "price": "178.98",
     "originalPrice": null,
     "qtyInStock": 109,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-127.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -1839,7 +1839,7 @@
     "price": "197.48",
     "originalPrice": null,
     "qtyInStock": 6,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-128.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -1853,7 +1853,7 @@
     "price": "185.98",
     "originalPrice": null,
     "qtyInStock": 120,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-129.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -1867,7 +1867,7 @@
     "price": "204.48",
     "originalPrice": "245.38",
     "qtyInStock": 17,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-130.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -1881,7 +1881,7 @@
     "price": "192.98",
     "originalPrice": "231.58",
     "qtyInStock": 11,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-131.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -1895,7 +1895,7 @@
     "price": "211.48",
     "originalPrice": null,
     "qtyInStock": 28,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-132.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/300-touring/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -1909,7 +1909,7 @@
     "price": "199.98",
     "originalPrice": null,
     "qtyInStock": 22,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-133.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -1923,7 +1923,7 @@
     "price": "218.48",
     "originalPrice": null,
     "qtyInStock": 39,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-134.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -1937,7 +1937,7 @@
     "price": "206.98",
     "originalPrice": null,
     "qtyInStock": 33,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-135.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -1951,7 +1951,7 @@
     "price": "225.48",
     "originalPrice": "270.58",
     "qtyInStock": 50,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-136.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -1965,7 +1965,7 @@
     "price": "213.98",
     "originalPrice": "256.78",
     "qtyInStock": 44,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-137.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -1979,7 +1979,7 @@
     "price": "232.48",
     "originalPrice": null,
     "qtyInStock": 61,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-138.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -1993,7 +1993,7 @@
     "price": "220.98",
     "originalPrice": null,
     "qtyInStock": 55,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-139.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -2007,7 +2007,7 @@
     "price": "239.48",
     "originalPrice": null,
     "qtyInStock": 72,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-140.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -2021,7 +2021,7 @@
     "price": "227.98",
     "originalPrice": null,
     "qtyInStock": 66,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-141.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -2035,7 +2035,7 @@
     "price": "246.48",
     "originalPrice": "295.78",
     "qtyInStock": 83,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-142.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -2049,7 +2049,7 @@
     "price": "234.98",
     "originalPrice": "281.98",
     "qtyInStock": 77,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-143.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -2063,7 +2063,7 @@
     "price": "253.48",
     "originalPrice": null,
     "qtyInStock": 94,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-144.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -2077,7 +2077,7 @@
     "price": "241.98",
     "originalPrice": null,
     "qtyInStock": 88,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-145.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp",
     "attributes": {
       "color": "white",
       "size": "M",
@@ -2092,7 +2092,7 @@
     "price": "260.48",
     "originalPrice": null,
     "qtyInStock": 105,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-146.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp",
     "attributes": {
       "color": "navy",
       "size": "L",
@@ -2107,7 +2107,7 @@
     "price": "248.98",
     "originalPrice": null,
     "qtyInStock": 99,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-147.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/1.webp",
     "attributes": {
       "color": "silver",
       "size": "L",
@@ -2122,7 +2122,7 @@
     "price": "267.48",
     "originalPrice": "320.98",
     "qtyInStock": 116,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-148.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/1.webp",
     "attributes": {
       "color": "slate_gray",
       "size": "XL",
@@ -2137,7 +2137,7 @@
     "price": "255.98",
     "originalPrice": "307.18",
     "qtyInStock": 110,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-149.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp",
     "attributes": {
       "color": "navy",
       "size": "XL",
@@ -2152,7 +2152,7 @@
     "price": "274.48",
     "originalPrice": null,
     "qtyInStock": 7,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-150.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp",
     "attributes": {
       "color": "forest_green",
       "size": "S",
@@ -2167,7 +2167,7 @@
     "price": "262.98",
     "originalPrice": null,
     "qtyInStock": 121,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-151.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp",
     "attributes": {
       "color": "slate_gray",
       "size": "S",
@@ -2182,7 +2182,7 @@
     "price": "281.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-152.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp",
     "attributes": {
       "color": "black",
       "size": "M",
@@ -2197,7 +2197,7 @@
     "price": "269.98",
     "originalPrice": null,
     "qtyInStock": 12,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-153.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
     "attributes": {
       "color": "forest_green",
       "size": "M",
@@ -2212,7 +2212,7 @@
     "price": "288.48",
     "originalPrice": "346.18",
     "qtyInStock": 29,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-154.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
     "attributes": {
       "color": "white",
       "size": "L",
@@ -2227,7 +2227,7 @@
     "price": "276.98",
     "originalPrice": "332.38",
     "qtyInStock": 23,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-155.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
     "attributes": {
       "color": "black",
       "size": "L",
@@ -2242,7 +2242,7 @@
     "price": "295.48",
     "originalPrice": null,
     "qtyInStock": 40,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-156.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
     "attributes": {
       "color": "silver",
       "size": "XL",
@@ -2257,7 +2257,7 @@
     "price": "283.98",
     "originalPrice": null,
     "qtyInStock": 34,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-157.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
     "attributes": {
       "color": "white",
       "size": "XL",
@@ -2272,7 +2272,7 @@
     "price": "17.48",
     "originalPrice": null,
     "qtyInStock": 51,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-158.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
     "attributes": {
       "color": "navy",
       "size": "S",
@@ -2287,7 +2287,7 @@
     "price": "290.98",
     "originalPrice": null,
     "qtyInStock": 45,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-159.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
     "attributes": {
       "color": "silver",
       "size": "S",
@@ -2302,7 +2302,7 @@
     "price": "24.48",
     "originalPrice": "29.38",
     "qtyInStock": 62,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-160.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
     "attributes": {
       "color": "slate_gray",
       "size": "M",
@@ -2317,7 +2317,7 @@
     "price": "297.98",
     "originalPrice": "357.58",
     "qtyInStock": 56,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-161.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp",
     "attributes": {
       "color": "navy",
       "size": "M",
@@ -2332,7 +2332,7 @@
     "price": "31.48",
     "originalPrice": null,
     "qtyInStock": 73,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-162.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp",
     "attributes": {
       "color": "forest_green",
       "size": "L",
@@ -2347,7 +2347,7 @@
     "price": "19.98",
     "originalPrice": null,
     "qtyInStock": 67,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-163.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
     "attributes": {
       "color": "slate_gray",
       "size": "L",
@@ -2362,7 +2362,7 @@
     "price": "38.48",
     "originalPrice": null,
     "qtyInStock": 84,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-164.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
     "attributes": {
       "color": "black",
       "size": "XL",
@@ -2377,7 +2377,7 @@
     "price": "26.98",
     "originalPrice": null,
     "qtyInStock": 78,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-165.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
     "attributes": {
       "color": "forest_green",
       "size": "XL",
@@ -2392,7 +2392,7 @@
     "price": "45.48",
     "originalPrice": "54.58",
     "qtyInStock": 95,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-166.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
     "attributes": {
       "color": "white",
       "size": "S",
@@ -2407,7 +2407,7 @@
     "price": "33.98",
     "originalPrice": "40.78",
     "qtyInStock": 89,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-167.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
     "attributes": {
       "color": "black",
       "size": "S",
@@ -2422,7 +2422,7 @@
     "price": "52.48",
     "originalPrice": null,
     "qtyInStock": 106,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-168.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
     "attributes": {
       "color": "silver",
       "size": "M",
@@ -2437,7 +2437,7 @@
     "price": "40.98",
     "originalPrice": null,
     "qtyInStock": 100,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-169.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -2451,7 +2451,7 @@
     "price": "59.48",
     "originalPrice": null,
     "qtyInStock": 117,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-170.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -2465,7 +2465,7 @@
     "price": "47.98",
     "originalPrice": null,
     "qtyInStock": 111,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-171.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -2479,7 +2479,7 @@
     "price": "66.48",
     "originalPrice": "79.78",
     "qtyInStock": 8,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-172.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -2493,7 +2493,7 @@
     "price": "54.98",
     "originalPrice": "65.98",
     "qtyInStock": 122,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-173.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -2507,7 +2507,7 @@
     "price": "73.48",
     "originalPrice": null,
     "qtyInStock": 19,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-174.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -2521,7 +2521,7 @@
     "price": "61.98",
     "originalPrice": null,
     "qtyInStock": 13,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-175.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -2535,7 +2535,7 @@
     "price": "80.48",
     "originalPrice": null,
     "qtyInStock": 30,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-176.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -2549,7 +2549,7 @@
     "price": "68.98",
     "originalPrice": null,
     "qtyInStock": 24,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-177.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -2563,7 +2563,7 @@
     "price": "87.48",
     "originalPrice": "104.98",
     "qtyInStock": 41,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-178.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -2577,7 +2577,7 @@
     "price": "75.98",
     "originalPrice": "91.18",
     "qtyInStock": 35,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-179.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -2591,7 +2591,7 @@
     "price": "94.48",
     "originalPrice": null,
     "qtyInStock": 52,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-180.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -2605,7 +2605,7 @@
     "price": "82.98",
     "originalPrice": null,
     "qtyInStock": 46,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-181.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -2619,7 +2619,7 @@
     "price": "101.48",
     "originalPrice": null,
     "qtyInStock": 63,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-182.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -2633,7 +2633,7 @@
     "price": "89.98",
     "originalPrice": null,
     "qtyInStock": 57,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-183.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -2647,7 +2647,7 @@
     "price": "108.48",
     "originalPrice": "130.18",
     "qtyInStock": 74,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-184.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -2661,7 +2661,7 @@
     "price": "96.98",
     "originalPrice": "116.38",
     "qtyInStock": 68,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-185.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -2675,7 +2675,7 @@
     "price": "115.48",
     "originalPrice": null,
     "qtyInStock": 85,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-186.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -2689,7 +2689,7 @@
     "price": "103.98",
     "originalPrice": null,
     "qtyInStock": 79,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-187.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -2703,7 +2703,7 @@
     "price": "122.48",
     "originalPrice": null,
     "qtyInStock": 96,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-188.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -2717,7 +2717,7 @@
     "price": "110.98",
     "originalPrice": null,
     "qtyInStock": 90,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-189.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -2731,7 +2731,7 @@
     "price": "129.48",
     "originalPrice": "155.38",
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-190.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -2745,7 +2745,7 @@
     "price": "117.98",
     "originalPrice": "141.58",
     "qtyInStock": 101,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-191.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -2759,7 +2759,7 @@
     "price": "136.48",
     "originalPrice": null,
     "qtyInStock": 118,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-192.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -2773,7 +2773,7 @@
     "price": "124.98",
     "originalPrice": null,
     "qtyInStock": 112,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-193.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -2787,7 +2787,7 @@
     "price": "143.48",
     "originalPrice": null,
     "qtyInStock": 9,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-194.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -2801,7 +2801,7 @@
     "price": "131.98",
     "originalPrice": null,
     "qtyInStock": 123,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-195.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -2815,7 +2815,7 @@
     "price": "150.48",
     "originalPrice": "180.58",
     "qtyInStock": 20,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-196.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -2829,7 +2829,7 @@
     "price": "138.98",
     "originalPrice": "166.78",
     "qtyInStock": 14,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-197.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -2843,7 +2843,7 @@
     "price": "157.48",
     "originalPrice": null,
     "qtyInStock": 31,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-198.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -2857,7 +2857,7 @@
     "price": "145.98",
     "originalPrice": null,
     "qtyInStock": 25,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-199.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -2871,7 +2871,7 @@
     "price": "164.48",
     "originalPrice": null,
     "qtyInStock": 42,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-200.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -2885,7 +2885,7 @@
     "price": "152.98",
     "originalPrice": null,
     "qtyInStock": 36,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-201.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -2899,7 +2899,7 @@
     "price": "171.48",
     "originalPrice": "205.78",
     "qtyInStock": 53,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-202.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -2913,7 +2913,7 @@
     "price": "159.98",
     "originalPrice": "191.98",
     "qtyInStock": 47,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-203.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -2927,7 +2927,7 @@
     "price": "178.48",
     "originalPrice": null,
     "qtyInStock": 64,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-204.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -2941,7 +2941,7 @@
     "price": "166.98",
     "originalPrice": null,
     "qtyInStock": 58,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-205.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -2955,7 +2955,7 @@
     "price": "185.48",
     "originalPrice": null,
     "qtyInStock": 75,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-206.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -2969,7 +2969,7 @@
     "price": "173.98",
     "originalPrice": null,
     "qtyInStock": 69,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-207.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -2983,7 +2983,7 @@
     "price": "192.48",
     "originalPrice": "230.98",
     "qtyInStock": 86,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-208.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -2997,7 +2997,7 @@
     "price": "180.98",
     "originalPrice": "217.18",
     "qtyInStock": 80,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-209.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -3011,7 +3011,7 @@
     "price": "199.48",
     "originalPrice": null,
     "qtyInStock": 97,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-210.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -3025,7 +3025,7 @@
     "price": "187.98",
     "originalPrice": null,
     "qtyInStock": 91,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-211.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -3039,7 +3039,7 @@
     "price": "206.48",
     "originalPrice": null,
     "qtyInStock": 108,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-212.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -3053,7 +3053,7 @@
     "price": "194.98",
     "originalPrice": null,
     "qtyInStock": 102,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-213.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -3067,7 +3067,7 @@
     "price": "213.48",
     "originalPrice": "256.18",
     "qtyInStock": 119,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-214.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -3081,7 +3081,7 @@
     "price": "201.98",
     "originalPrice": "242.38",
     "qtyInStock": 113,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-215.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -3095,7 +3095,7 @@
     "price": "220.48",
     "originalPrice": null,
     "qtyInStock": 10,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-216.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -3109,7 +3109,7 @@
     "price": "208.98",
     "originalPrice": null,
     "qtyInStock": 124,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-217.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -3123,7 +3123,7 @@
     "price": "227.48",
     "originalPrice": null,
     "qtyInStock": 21,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-218.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -3137,7 +3137,7 @@
     "price": "215.98",
     "originalPrice": null,
     "qtyInStock": 15,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-219.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -3151,7 +3151,7 @@
     "price": "234.48",
     "originalPrice": "281.38",
     "qtyInStock": 32,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-220.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -3165,7 +3165,7 @@
     "price": "222.98",
     "originalPrice": "267.58",
     "qtyInStock": 26,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-221.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -3179,7 +3179,7 @@
     "price": "241.48",
     "originalPrice": null,
     "qtyInStock": 43,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-222.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -3193,7 +3193,7 @@
     "price": "229.98",
     "originalPrice": null,
     "qtyInStock": 37,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-223.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -3207,7 +3207,7 @@
     "price": "248.48",
     "originalPrice": null,
     "qtyInStock": 54,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-224.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -3221,7 +3221,7 @@
     "price": "236.98",
     "originalPrice": null,
     "qtyInStock": 48,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-225.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -3235,7 +3235,7 @@
     "price": "255.48",
     "originalPrice": "306.58",
     "qtyInStock": 65,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-226.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -3249,7 +3249,7 @@
     "price": "243.98",
     "originalPrice": "292.78",
     "qtyInStock": 59,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-227.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -3263,7 +3263,7 @@
     "price": "262.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-228.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -3277,7 +3277,7 @@
     "price": "250.98",
     "originalPrice": null,
     "qtyInStock": 70,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-229.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -3291,7 +3291,7 @@
     "price": "269.48",
     "originalPrice": null,
     "qtyInStock": 87,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-230.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -3305,7 +3305,7 @@
     "price": "257.98",
     "originalPrice": null,
     "qtyInStock": 81,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-231.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -3319,7 +3319,7 @@
     "price": "276.48",
     "originalPrice": "331.78",
     "qtyInStock": 98,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-232.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -3333,7 +3333,7 @@
     "price": "264.98",
     "originalPrice": "317.98",
     "qtyInStock": 92,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-233.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -3347,7 +3347,7 @@
     "price": "283.48",
     "originalPrice": null,
     "qtyInStock": 109,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-234.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -3361,7 +3361,7 @@
     "price": "271.98",
     "originalPrice": null,
     "qtyInStock": 103,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-235.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -3375,7 +3375,7 @@
     "price": "290.48",
     "originalPrice": null,
     "qtyInStock": 120,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-236.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -3389,7 +3389,7 @@
     "price": "278.98",
     "originalPrice": null,
     "qtyInStock": 114,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-237.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -3403,7 +3403,7 @@
     "price": "297.48",
     "originalPrice": "356.98",
     "qtyInStock": 11,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-238.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -3417,7 +3417,7 @@
     "price": "285.98",
     "originalPrice": "343.18",
     "qtyInStock": 5,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-239.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -3431,7 +3431,7 @@
     "price": "19.48",
     "originalPrice": null,
     "qtyInStock": 22,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-240.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -3445,7 +3445,7 @@
     "price": "292.98",
     "originalPrice": null,
     "qtyInStock": 16,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-241.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -3459,7 +3459,7 @@
     "price": "26.48",
     "originalPrice": null,
     "qtyInStock": 33,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-242.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -3473,7 +3473,7 @@
     "price": "299.98",
     "originalPrice": null,
     "qtyInStock": 27,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-243.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -3487,7 +3487,7 @@
     "price": "33.48",
     "originalPrice": "40.18",
     "qtyInStock": 44,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-244.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -3501,7 +3501,7 @@
     "price": "21.98",
     "originalPrice": "26.38",
     "qtyInStock": 38,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-245.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -3515,7 +3515,7 @@
     "price": "40.48",
     "originalPrice": null,
     "qtyInStock": 55,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-246.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -3529,7 +3529,7 @@
     "price": "28.98",
     "originalPrice": null,
     "qtyInStock": 49,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-247.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -3543,7 +3543,7 @@
     "price": "47.48",
     "originalPrice": null,
     "qtyInStock": 66,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-248.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -3557,7 +3557,7 @@
     "price": "35.98",
     "originalPrice": null,
     "qtyInStock": 60,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-249.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -3571,7 +3571,7 @@
     "price": "54.48",
     "originalPrice": "65.38",
     "qtyInStock": 77,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-250.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -3585,7 +3585,7 @@
     "price": "42.98",
     "originalPrice": "51.58",
     "qtyInStock": 71,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-251.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -3599,7 +3599,7 @@
     "price": "61.48",
     "originalPrice": null,
     "qtyInStock": 88,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-252.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -3613,7 +3613,7 @@
     "price": "49.98",
     "originalPrice": null,
     "qtyInStock": 82,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-253.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -3627,7 +3627,7 @@
     "price": "68.48",
     "originalPrice": null,
     "qtyInStock": 99,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-254.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -3641,7 +3641,7 @@
     "price": "56.98",
     "originalPrice": null,
     "qtyInStock": 93,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-255.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -3655,7 +3655,7 @@
     "price": "75.48",
     "originalPrice": "90.58",
     "qtyInStock": 110,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-256.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -3669,7 +3669,7 @@
     "price": "63.98",
     "originalPrice": "76.78",
     "qtyInStock": 104,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-257.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -3683,7 +3683,7 @@
     "price": "82.48",
     "originalPrice": null,
     "qtyInStock": 121,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-258.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -3697,7 +3697,7 @@
     "price": "70.98",
     "originalPrice": null,
     "qtyInStock": 115,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-259.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -3711,7 +3711,7 @@
     "price": "89.48",
     "originalPrice": null,
     "qtyInStock": 12,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-260.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -3725,7 +3725,7 @@
     "price": "77.98",
     "originalPrice": null,
     "qtyInStock": 6,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-261.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -3739,7 +3739,7 @@
     "price": "96.48",
     "originalPrice": "115.78",
     "qtyInStock": 23,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-262.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -3753,7 +3753,7 @@
     "price": "84.98",
     "originalPrice": "101.98",
     "qtyInStock": 17,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-263.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -3767,7 +3767,7 @@
     "price": "103.48",
     "originalPrice": null,
     "qtyInStock": 34,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-264.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -3781,7 +3781,7 @@
     "price": "91.98",
     "originalPrice": null,
     "qtyInStock": 28,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-265.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -3795,7 +3795,7 @@
     "price": "110.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-266.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -3809,7 +3809,7 @@
     "price": "98.98",
     "originalPrice": null,
     "qtyInStock": 39,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-267.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -3823,7 +3823,7 @@
     "price": "117.48",
     "originalPrice": "140.98",
     "qtyInStock": 56,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-268.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -3837,7 +3837,7 @@
     "price": "105.98",
     "originalPrice": "127.18",
     "qtyInStock": 50,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-269.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -3851,7 +3851,7 @@
     "price": "124.48",
     "originalPrice": null,
     "qtyInStock": 67,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-270.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -3865,7 +3865,7 @@
     "price": "112.98",
     "originalPrice": null,
     "qtyInStock": 61,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-271.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -3879,7 +3879,7 @@
     "price": "131.48",
     "originalPrice": null,
     "qtyInStock": 78,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-272.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -3893,7 +3893,7 @@
     "price": "119.98",
     "originalPrice": null,
     "qtyInStock": 72,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-273.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -3907,7 +3907,7 @@
     "price": "138.48",
     "originalPrice": "166.18",
     "qtyInStock": 89,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-274.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -3921,7 +3921,7 @@
     "price": "126.98",
     "originalPrice": "152.38",
     "qtyInStock": 83,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-275.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -3935,7 +3935,7 @@
     "price": "145.48",
     "originalPrice": null,
     "qtyInStock": 100,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-276.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -3949,7 +3949,7 @@
     "price": "133.98",
     "originalPrice": null,
     "qtyInStock": 94,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-277.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -3963,7 +3963,7 @@
     "price": "152.48",
     "originalPrice": null,
     "qtyInStock": 111,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-278.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -3977,7 +3977,7 @@
     "price": "140.98",
     "originalPrice": null,
     "qtyInStock": 105,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-279.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -3991,7 +3991,7 @@
     "price": "159.48",
     "originalPrice": "191.38",
     "qtyInStock": 122,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-280.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -4005,7 +4005,7 @@
     "price": "147.98",
     "originalPrice": "177.58",
     "qtyInStock": 116,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-281.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -4020,7 +4020,7 @@
     "price": "166.48",
     "originalPrice": null,
     "qtyInStock": 13,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-282.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -4035,7 +4035,7 @@
     "price": "154.98",
     "originalPrice": null,
     "qtyInStock": 7,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-283.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -4050,7 +4050,7 @@
     "price": "173.48",
     "originalPrice": null,
     "qtyInStock": 24,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-284.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -4065,7 +4065,7 @@
     "price": "161.98",
     "originalPrice": null,
     "qtyInStock": 18,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-285.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -4080,7 +4080,7 @@
     "price": "180.48",
     "originalPrice": "216.58",
     "qtyInStock": 35,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-286.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -4095,7 +4095,7 @@
     "price": "168.98",
     "originalPrice": "202.78",
     "qtyInStock": 29,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-287.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -4110,7 +4110,7 @@
     "price": "187.48",
     "originalPrice": null,
     "qtyInStock": 46,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-288.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -4125,7 +4125,7 @@
     "price": "175.98",
     "originalPrice": null,
     "qtyInStock": 40,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-289.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -4140,7 +4140,7 @@
     "price": "194.48",
     "originalPrice": null,
     "qtyInStock": 57,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-290.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -4155,7 +4155,7 @@
     "price": "182.98",
     "originalPrice": null,
     "qtyInStock": 51,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-291.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -4170,7 +4170,7 @@
     "price": "201.48",
     "originalPrice": "241.78",
     "qtyInStock": 68,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-292.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -4185,7 +4185,7 @@
     "price": "189.98",
     "originalPrice": "227.98",
     "qtyInStock": 62,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-293.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -4200,7 +4200,7 @@
     "price": "208.48",
     "originalPrice": null,
     "qtyInStock": 79,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-294.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -4215,7 +4215,7 @@
     "price": "196.98",
     "originalPrice": null,
     "qtyInStock": 73,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-295.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -4230,7 +4230,7 @@
     "price": "215.48",
     "originalPrice": null,
     "qtyInStock": 90,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-296.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -4245,7 +4245,7 @@
     "price": "203.98",
     "originalPrice": null,
     "qtyInStock": 84,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-297.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -4260,7 +4260,7 @@
     "price": "222.48",
     "originalPrice": "266.98",
     "qtyInStock": 101,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-298.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -4275,7 +4275,7 @@
     "price": "210.98",
     "originalPrice": "253.18",
     "qtyInStock": 95,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-299.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -4290,7 +4290,7 @@
     "price": "229.48",
     "originalPrice": null,
     "qtyInStock": 112,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-300.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -4305,7 +4305,7 @@
     "price": "217.98",
     "originalPrice": null,
     "qtyInStock": 106,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-301.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -4320,7 +4320,7 @@
     "price": "236.48",
     "originalPrice": null,
     "qtyInStock": 123,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-302.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -4335,7 +4335,7 @@
     "price": "224.98",
     "originalPrice": null,
     "qtyInStock": 117,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-303.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp",
     "attributes": {
       "color": "silver",
       "connectivity": "Dual-Mode",
@@ -4350,7 +4350,7 @@
     "price": "243.48",
     "originalPrice": "292.18",
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-304.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -4365,7 +4365,7 @@
     "price": "231.98",
     "originalPrice": "278.38",
     "qtyInStock": 8,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-305.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
     "attributes": {
       "color": "navy",
       "connectivity": "Wireless / Bluetooth",
@@ -4380,7 +4380,7 @@
     "price": "250.48",
     "originalPrice": null,
     "qtyInStock": 25,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-306.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -4395,7 +4395,7 @@
     "price": "238.98",
     "originalPrice": null,
     "qtyInStock": 19,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-307.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
     "attributes": {
       "color": "slate_gray",
       "connectivity": "Wired USB-C",
@@ -4410,7 +4410,7 @@
     "price": "257.48",
     "originalPrice": null,
     "qtyInStock": 36,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-308.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -4425,7 +4425,7 @@
     "price": "245.98",
     "originalPrice": null,
     "qtyInStock": 30,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-309.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp",
     "attributes": {
       "color": "forest_green",
       "connectivity": "Dual-Mode",
@@ -4440,7 +4440,7 @@
     "price": "264.48",
     "originalPrice": "317.38",
     "qtyInStock": 47,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-310.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -4455,7 +4455,7 @@
     "price": "252.98",
     "originalPrice": "303.58",
     "qtyInStock": 41,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-311.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp",
     "attributes": {
       "color": "black",
       "connectivity": "Wireless / Bluetooth",
@@ -4470,7 +4470,7 @@
     "price": "271.48",
     "originalPrice": null,
     "qtyInStock": 58,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-312.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp",
     "attributes": {
       "color": "white",
       "connectivity": "Wired USB-C",
@@ -4485,7 +4485,7 @@
     "price": "259.98",
     "originalPrice": null,
     "qtyInStock": 52,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-313.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -4499,7 +4499,7 @@
     "price": "278.48",
     "originalPrice": null,
     "qtyInStock": 69,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-314.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -4513,7 +4513,7 @@
     "price": "266.98",
     "originalPrice": null,
     "qtyInStock": 63,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-315.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -4527,7 +4527,7 @@
     "price": "285.48",
     "originalPrice": "342.58",
     "qtyInStock": 80,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-316.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -4541,7 +4541,7 @@
     "price": "273.98",
     "originalPrice": "328.78",
     "qtyInStock": 74,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-317.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -4555,7 +4555,7 @@
     "price": "292.48",
     "originalPrice": null,
     "qtyInStock": 91,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-318.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -4569,7 +4569,7 @@
     "price": "280.98",
     "originalPrice": null,
     "qtyInStock": 85,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-319.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -4583,7 +4583,7 @@
     "price": "299.48",
     "originalPrice": null,
     "qtyInStock": 102,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-320.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -4597,7 +4597,7 @@
     "price": "287.98",
     "originalPrice": null,
     "qtyInStock": 96,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-321.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -4611,7 +4611,7 @@
     "price": "21.48",
     "originalPrice": "25.78",
     "qtyInStock": 113,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-322.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -4625,7 +4625,7 @@
     "price": "294.98",
     "originalPrice": "353.98",
     "qtyInStock": 107,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-323.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -4639,7 +4639,7 @@
     "price": "28.48",
     "originalPrice": null,
     "qtyInStock": 124,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-324.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -4653,7 +4653,7 @@
     "price": "16.98",
     "originalPrice": null,
     "qtyInStock": 118,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-325.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -4667,7 +4667,7 @@
     "price": "35.48",
     "originalPrice": null,
     "qtyInStock": 15,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-326.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -4681,7 +4681,7 @@
     "price": "23.98",
     "originalPrice": null,
     "qtyInStock": 9,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-327.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -4695,7 +4695,7 @@
     "price": "42.48",
     "originalPrice": "50.98",
     "qtyInStock": 26,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-328.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -4709,7 +4709,7 @@
     "price": "30.98",
     "originalPrice": "37.18",
     "qtyInStock": 20,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-329.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -4723,7 +4723,7 @@
     "price": "49.48",
     "originalPrice": null,
     "qtyInStock": 37,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-330.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -4737,7 +4737,7 @@
     "price": "37.98",
     "originalPrice": null,
     "qtyInStock": 31,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-331.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -4751,7 +4751,7 @@
     "price": "56.48",
     "originalPrice": null,
     "qtyInStock": 48,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-332.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -4765,7 +4765,7 @@
     "price": "44.98",
     "originalPrice": null,
     "qtyInStock": 42,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-333.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -4779,7 +4779,7 @@
     "price": "63.48",
     "originalPrice": "76.18",
     "qtyInStock": 59,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-334.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -4793,7 +4793,7 @@
     "price": "51.98",
     "originalPrice": "62.38",
     "qtyInStock": 53,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-335.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -4807,7 +4807,7 @@
     "price": "70.48",
     "originalPrice": null,
     "qtyInStock": 70,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-336.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -4821,7 +4821,7 @@
     "price": "58.98",
     "originalPrice": null,
     "qtyInStock": 64,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-337.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -4835,7 +4835,7 @@
     "price": "77.48",
     "originalPrice": null,
     "qtyInStock": 81,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-338.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -4849,7 +4849,7 @@
     "price": "65.98",
     "originalPrice": null,
     "qtyInStock": 75,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-339.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -4863,7 +4863,7 @@
     "price": "84.48",
     "originalPrice": "101.38",
     "qtyInStock": 92,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-340.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -4877,7 +4877,7 @@
     "price": "72.98",
     "originalPrice": "87.58",
     "qtyInStock": 86,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-341.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -4891,7 +4891,7 @@
     "price": "91.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-342.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -4905,7 +4905,7 @@
     "price": "79.98",
     "originalPrice": null,
     "qtyInStock": 97,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-343.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -4919,7 +4919,7 @@
     "price": "98.48",
     "originalPrice": null,
     "qtyInStock": 114,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-344.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -4933,7 +4933,7 @@
     "price": "86.98",
     "originalPrice": null,
     "qtyInStock": 108,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-345.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -4947,7 +4947,7 @@
     "price": "105.48",
     "originalPrice": "126.58",
     "qtyInStock": 5,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-346.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -4961,7 +4961,7 @@
     "price": "93.98",
     "originalPrice": "112.78",
     "qtyInStock": 119,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-347.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -4975,7 +4975,7 @@
     "price": "112.48",
     "originalPrice": null,
     "qtyInStock": 16,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-348.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -4989,7 +4989,7 @@
     "price": "100.98",
     "originalPrice": null,
     "qtyInStock": 10,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-349.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -5003,7 +5003,7 @@
     "price": "119.48",
     "originalPrice": null,
     "qtyInStock": 27,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-350.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -5017,7 +5017,7 @@
     "price": "107.98",
     "originalPrice": null,
     "qtyInStock": 21,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-351.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -5031,7 +5031,7 @@
     "price": "126.48",
     "originalPrice": "151.78",
     "qtyInStock": 38,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-352.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -5045,7 +5045,7 @@
     "price": "114.98",
     "originalPrice": "137.98",
     "qtyInStock": 32,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-353.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -5059,7 +5059,7 @@
     "price": "133.48",
     "originalPrice": null,
     "qtyInStock": 49,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-354.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -5073,7 +5073,7 @@
     "price": "121.98",
     "originalPrice": null,
     "qtyInStock": 43,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-355.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -5087,7 +5087,7 @@
     "price": "140.48",
     "originalPrice": null,
     "qtyInStock": 60,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-356.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -5101,7 +5101,7 @@
     "price": "128.98",
     "originalPrice": null,
     "qtyInStock": 54,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-357.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -5115,7 +5115,7 @@
     "price": "147.48",
     "originalPrice": "176.98",
     "qtyInStock": 71,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-358.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -5129,7 +5129,7 @@
     "price": "135.98",
     "originalPrice": "163.18",
     "qtyInStock": 65,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-359.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -5143,7 +5143,7 @@
     "price": "154.48",
     "originalPrice": null,
     "qtyInStock": 82,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-360.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -5157,7 +5157,7 @@
     "price": "142.98",
     "originalPrice": null,
     "qtyInStock": 76,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-361.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -5171,7 +5171,7 @@
     "price": "161.48",
     "originalPrice": null,
     "qtyInStock": 93,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-362.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -5185,7 +5185,7 @@
     "price": "149.98",
     "originalPrice": null,
     "qtyInStock": 87,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-363.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -5199,7 +5199,7 @@
     "price": "168.48",
     "originalPrice": "202.18",
     "qtyInStock": 104,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-364.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -5213,7 +5213,7 @@
     "price": "156.98",
     "originalPrice": "188.38",
     "qtyInStock": 98,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-365.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -5227,7 +5227,7 @@
     "price": "175.48",
     "originalPrice": null,
     "qtyInStock": 115,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-366.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -5241,7 +5241,7 @@
     "price": "163.98",
     "originalPrice": null,
     "qtyInStock": 109,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-367.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -5255,7 +5255,7 @@
     "price": "182.48",
     "originalPrice": null,
     "qtyInStock": 6,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-368.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -5269,7 +5269,7 @@
     "price": "170.98",
     "originalPrice": null,
     "qtyInStock": 120,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-369.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -5283,7 +5283,7 @@
     "price": "189.48",
     "originalPrice": "227.38",
     "qtyInStock": 17,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-370.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -5297,7 +5297,7 @@
     "price": "177.98",
     "originalPrice": "213.58",
     "qtyInStock": 11,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-371.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -5311,7 +5311,7 @@
     "price": "196.48",
     "originalPrice": null,
     "qtyInStock": 28,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-372.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -5325,7 +5325,7 @@
     "price": "184.98",
     "originalPrice": null,
     "qtyInStock": 22,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-373.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -5339,7 +5339,7 @@
     "price": "203.48",
     "originalPrice": null,
     "qtyInStock": 39,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-374.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -5353,7 +5353,7 @@
     "price": "191.98",
     "originalPrice": null,
     "qtyInStock": 33,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-375.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -5367,7 +5367,7 @@
     "price": "210.48",
     "originalPrice": "252.58",
     "qtyInStock": 50,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-376.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -5381,7 +5381,7 @@
     "price": "198.98",
     "originalPrice": "238.78",
     "qtyInStock": 44,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-377.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -5395,7 +5395,7 @@
     "price": "217.48",
     "originalPrice": null,
     "qtyInStock": 61,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-378.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -5409,7 +5409,7 @@
     "price": "205.98",
     "originalPrice": null,
     "qtyInStock": 55,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-379.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -5423,7 +5423,7 @@
     "price": "224.48",
     "originalPrice": null,
     "qtyInStock": 0,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-380.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -5437,7 +5437,7 @@
     "price": "212.98",
     "originalPrice": null,
     "qtyInStock": 66,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-381.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -5451,7 +5451,7 @@
     "price": "231.48",
     "originalPrice": "277.78",
     "qtyInStock": 83,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-382.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -5465,7 +5465,7 @@
     "price": "219.98",
     "originalPrice": "263.98",
     "qtyInStock": 77,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-383.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -5479,7 +5479,7 @@
     "price": "238.48",
     "originalPrice": null,
     "qtyInStock": 94,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-384.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -5493,7 +5493,7 @@
     "price": "226.98",
     "originalPrice": null,
     "qtyInStock": 88,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-385.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -5507,7 +5507,7 @@
     "price": "245.48",
     "originalPrice": null,
     "qtyInStock": 105,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-386.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -5521,7 +5521,7 @@
     "price": "233.98",
     "originalPrice": null,
     "qtyInStock": 99,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-387.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -5535,7 +5535,7 @@
     "price": "252.48",
     "originalPrice": "302.98",
     "qtyInStock": 116,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-388.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
@@ -5549,7 +5549,7 @@
     "price": "240.98",
     "originalPrice": "289.18",
     "qtyInStock": 110,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-389.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "Single"
@@ -5563,7 +5563,7 @@
     "price": "259.48",
     "originalPrice": null,
     "qtyInStock": 7,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-390.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "2-Pack"
@@ -5577,7 +5577,7 @@
     "price": "247.98",
     "originalPrice": null,
     "qtyInStock": 121,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-391.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
     "attributes": {
       "color": "slate_gray",
       "packSize": "Single"
@@ -5591,7 +5591,7 @@
     "price": "266.48",
     "originalPrice": null,
     "qtyInStock": 18,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-392.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "2-Pack"
@@ -5605,7 +5605,7 @@
     "price": "254.98",
     "originalPrice": null,
     "qtyInStock": 12,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-393.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
     "attributes": {
       "color": "forest_green",
       "packSize": "Single"
@@ -5619,7 +5619,7 @@
     "price": "273.48",
     "originalPrice": "328.18",
     "qtyInStock": 29,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-394.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "2-Pack"
@@ -5633,7 +5633,7 @@
     "price": "261.98",
     "originalPrice": "314.38",
     "qtyInStock": 23,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-395.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp",
     "attributes": {
       "color": "black",
       "packSize": "Single"
@@ -5647,7 +5647,7 @@
     "price": "280.48",
     "originalPrice": null,
     "qtyInStock": 40,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-396.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/vehicle/dodge-hornet-gt-plus/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "2-Pack"
@@ -5661,7 +5661,7 @@
     "price": "268.98",
     "originalPrice": null,
     "qtyInStock": 34,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-397.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
     "attributes": {
       "color": "white",
       "packSize": "Single"
@@ -5675,7 +5675,7 @@
     "price": "287.48",
     "originalPrice": null,
     "qtyInStock": 51,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-398.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "2-Pack"
@@ -5689,7 +5689,7 @@
     "price": "275.98",
     "originalPrice": null,
     "qtyInStock": 45,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-399.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
     "attributes": {
       "color": "silver",
       "packSize": "Single"
@@ -5703,7 +5703,7 @@
     "price": "294.48",
     "originalPrice": "353.38",
     "qtyInStock": 62,
-    "productImage": "https://cdn.example.com/amazon-seed/items/item-400.jpg",
+    "productImage": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
     "attributes": {
       "color": "navy",
       "packSize": "2-Pack"
