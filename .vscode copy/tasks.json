@@ -1,0 +1,57 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "sqlproj: Build Library_management_Web",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "build",
+        "d:/BMU/Web_App/Day4_Library_Completion/Library_management_Web/Library_management_Web.sqlproj"
+      ],
+      "problemMatcher": "$sqlproj-problem-matcher",
+      "isBackground": true,
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "Builds the Library_management_Web SQL project"
+    },
+    {
+      "label": "Run React",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/Library_management_System"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Laravel Serve",
+      "type": "shell",
+      "command": "php artisan serve",
+      "options": {
+        "cwd": "${workspaceFolder}/laravel-api"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Laravel Reverb",
+      "type": "shell",
+      "command": "php artisan reverb:start",
+      "options": {
+        "cwd": "${workspaceFolder}/laravel-api"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run All Dev Servers",
+      "dependsOn": [
+        "Run React",
+        "Run Laravel Serve",
+        "Run Laravel Reverb"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

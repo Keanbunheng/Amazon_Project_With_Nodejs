@@ -1,0 +1,82 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Frontend",
+      "type": "process",
+      "command": "pnpm",
+      "args": [
+        "run",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\Projects"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "Runs the Projects TypeScript check and Vite production build"
+    },
+    {
+      "label": "Run Frontend Dev Server",
+      "type": "process",
+      "command": "pnpm",
+      "args": [
+        "run",
+        "dev"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\Projects"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "custom",
+        "pattern": {
+          "regexp": "^.*$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^.*$",
+          "endsPattern": "ready in \\d+ ms"
+        }
+      },
+      "detail": "Starts the Vite frontend at http://localhost:5173"
+    },
+    {
+      "label": "Run Backend Dev Server",
+      "type": "process",
+      "command": "pnpm",
+      "args": [
+        "run",
+        "start"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "custom",
+        "pattern": {
+          "regexp": "^.*$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^.*$",
+          "endsPattern": "App running on port \\d+\\.\\.\\."
+        }
+      },
+      "detail": "Starts the Express backend at http://localhost:3000"
+    },
+    {
+      "label": "Run All Dev Servers",
+      "dependsOn": [
+        "Run Frontend Dev Server",
+        "Run Backend Dev Server"
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
+    }
+  ]
+}
