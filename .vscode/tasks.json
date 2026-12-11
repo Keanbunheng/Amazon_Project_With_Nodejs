@@ -28,7 +28,7 @@
         "dev"
       ],
       "options": {
-        "cwd": "${workspaceFolder}\\Projects"
+        "cwd": "${workspaceFolder}/Projects"
       },
       "isBackground": true,
       "problemMatcher": {
